@@ -1,0 +1,65 @@
+{
+  "slug": "bournemouth-extend-winning-run-to-11-with-2-1-win-over-fulham-2026-11-29",
+  "title": "Bournemouth Extend Winning Run to 11 With 2-1 Win Over Fulham",
+  "body": "Bournemouth made it 11 straight wins in all competitions with a 2-1 victory over Fulham [S1].\n\nThe match report credited Marco Rose's substitutions for changing the game [S1]. That detail matters because it points to depth rather than one star performer. BBC Sport told the story with a different count, describing a ninth successive win and highlighting Evanilson's part in the run under the new manager [S2].\n\nThe league form backs up the hype. Bournemouth's last five league matches brought five wins, 15 points, 11 goals scored and one conceded [ST1]. Fulham have been far less ruthless: two wins and three draws from their last five, with five goals scored and three conceded [ST2]. Those draws are the story on the other side. The side has been hard to beat but short of the killer instinct needed to pull clear.\n\nThe real test is not beating a team that has been drawing lately. It is whether the streak survives a run of harder opponents. The word \"ruthless\" fits only if it keeps going when the fixtures get tougher, and a side that wins with changes from the bench clearly has more than one plan.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Bournemouth",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-bournemouth/report/559558",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9d102k4mdo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Ruthless Bournemouth make it 11 in a row with Fulham victory. Bournemouth's incredible winning run extended to 11 games in all competitions as Marco Rose's inspired substitutions led them to a 2-1 win over Fulham.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-bournemouth/report/559558"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Nine wins in a row - Bournemouth & Evanilson continue to make history. With a ninth successive win, Bournemouth continue to make history under new manager Marco Rose.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9d102k4mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Bournemouth last 5 league matches in Football-Data.co.uk results: 5 wins, 0 draws, 0 defeats, 15 points, 11 goals scored, 1 conceded (sequence WWWWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 5 goals scored, 3 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-29T16:23:21+00:00",
+  "draft_id": "d10486542a",
+  "story_ids": [
+    "9579ec779ab9"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
