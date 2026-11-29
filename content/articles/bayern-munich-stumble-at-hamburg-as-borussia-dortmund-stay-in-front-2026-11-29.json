@@ -1,0 +1,46 @@
+{
+  "slug": "bayern-munich-stumble-at-hamburg-as-borussia-dortmund-stay-in-front-2026-11-29",
+  "title": "Bayern Munich Stumble at Hamburg as Borussia Dortmund Stay in Front",
+  "body": "Bayern Munich were held to a goalless draw at Hamburg in the Bundesliga on Saturday, and they spent most of it a man down after Joshua Kimmich was dismissed before the break [S1]. The offence was a hair pull [S1]. A stalemate with ten men is the kind of afternoon that drains a side's momentum without anyone scoring.\n\nThe point leaves them one behind Borussia Dortmund, who host Bayer Leverkusen on Sunday, and it is their second draw in two league games [S1]. Elsewhere, Schalke were hammered 8-1 at Paderborn, a reminder of how fast a bad weekend can become a crisis [S1]. The gap at the top is still small, but the cushion has gone.\n\nBayern lost 2-1 to Lille on Wednesday [S2]. Two stumbles in a few days would worry any dressing room, and a red card only adds to the sense that things are slipping.\n\nThere is also a louder story off the pitch. Kimmich has publicly attacked how the club has handled Jamal Musiala, defending his teammate's neurological condition, which causes seizures [S2]. A senior player speaking that bluntly does not suggest a group pulling in one direction.\n\nHere is the pundit's view: the red card will dominate the replays, but the bigger problem is the noise coming out of the building.\n\nThe Touchline Take: a goalless draw that reads harmlessly on paper but hides a side with a red card to explain, a rival still in front, and an argument spilling into the open.",
+  "article_type": "match_report",
+  "league": "Serie A",
+  "teams": [
+    "Bayern Munich",
+    "Borussia Dortmund"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/26/bayern-munich-joshua-kimmich-jamal-musiala",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week. Munich captain sent off in 0-0 at Hamburg. Lazio beat Torino to maintain Serie A title charge. Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: ‘Not Bayern-like’: Joshua Kimmich fumes at club’s treatment of Jamal Musiala. Bundesliga champions lost 2-1 to Lille on Wednesday. Kimmich defends Musiala’s neurological condition. The Bayern Munich midfielder Joshua Kimmich has launched a stinging attack on the club’s “not Bayern-like” treatment of his teammate Jamal Musiala, who has a condition which causes seizures.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/26/bayern-munich-joshua-kimmich-jamal-musiala"
+    }
+  ],
+  "published_at": "2026-11-29T00:43:49+00:00",
+  "draft_id": "c3ffc89fec",
+  "story_ids": [
+    "bedab88a87f9"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
