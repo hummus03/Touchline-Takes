@@ -1,0 +1,45 @@
+{
+  "slug": "celtic-s-duran-saga-loyalty-talk-meets-premier-league-noise-2026-11-29",
+  "title": "Celtic's Duran Saga: Loyalty Talk Meets Premier League Noise",
+  "body": "Camilo Duran is reportedly not expecting to leave Celtic any time soon, despite rumoured Premier League interest [S1]. That is the headline, but the story is more layered than one name, and the fans reading it deserve more than a quote.\n\nThe wider picture is busier. BBC Sport linked Celtic's pair of Duran and Nygren with interest from elsewhere [S2]. A Premier League club is reportedly keeping an eye on a Celtic summer signing, while Serie A sides are monitoring the champion's Swedish midfielder [S2].\n\nWithout form numbers or match predictions to lean on, these stories rest on reporting and whispers rather than hard evidence. That matters. A player saying he is settled is one thing, and a club accepting an offer is another. The first costs nothing to say and the second is what counts.\n\nThe smart money is on patience.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d71gjnznz2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: 'Duran committed to Celtic despite Premier League interest' - gossip. Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Celtic duo Duran and Nygren attract interest - gossip. Premier League club keep an eye on Celtic summer signing as Serie A sides monitor the champion's Swedish midfielder...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d71gjnznz2o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-29T16:23:17+00:00",
+  "draft_id": "f79e1f1b61",
+  "story_ids": [
+    "a8c666c7243f"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
