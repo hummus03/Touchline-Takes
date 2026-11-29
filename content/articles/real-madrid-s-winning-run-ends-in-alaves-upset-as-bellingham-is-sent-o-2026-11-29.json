@@ -1,0 +1,45 @@
+{
+  "slug": "real-madrid-s-winning-run-ends-in-alaves-upset-as-bellingham-is-sent-o-2026-11-29",
+  "title": "Real Madrid's Winning Run Ends in Alavés Upset as Bellingham Is Sent Off",
+  "body": "Madrid's winning run across all competitions stopped at ten, and it ended in a 2-1 loss to Alavés, their first home defeat of the season [S1].\n\nKylian Mbappé pulled one back for the side coached by José Mourinho [S1]. Jude Bellingham was also sent off for diving [S1], which left the team chasing the game with one fewer player.\n\nThat is a serious matter in its own right, and it deserves more attention than a results column gives it.\n\nA run that long looks imposing on paper, but this defeat shows how quickly momentum can drain away. One moment of theatrics cost the side a player and its grip on the match. That is the kind of lapse that decides title races. Pressure grows with a streak like that, and the response to losing it will say more than the streak itself did.\n\nThe Touchline Take: a dented run, a red card, and questions for the coach, so keep this one on the watchlist.",
+  "article_type": "explainer",
+  "league": "La Liga",
+  "teams": [
+    "Real Madrid"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés. Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga, ⁠their 10-game ⁠winning ​run in all competitions ending with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the second before Kylian Mbappé ‌pulled a goal back for José Mourinho’s side.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man convicted for racist abuse of Real Madrid's Mbappe. A man has been convicted of a hate crime after directing racist insults at Real Madrid forward Kylian Mbappe during a La Liga match at Real Oviedo in 2025.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn504vweneyo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-29T00:44:03+00:00",
+  "draft_id": "89bc234e63",
+  "story_ids": [
+    "5e73ad5219e5"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
