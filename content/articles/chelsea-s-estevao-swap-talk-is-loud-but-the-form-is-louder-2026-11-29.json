@@ -1,0 +1,46 @@
+{
+  "slug": "chelsea-s-estevao-swap-talk-is-loud-but-the-form-is-louder-2026-11-29",
+  "title": "Chelsea's Estevao swap talk is loud, but the form is louder",
+  "body": "Chelsea are reportedly weighing a swap that would send Estevao Willian out and bring Barcelona's Fermin Lopez in [S1].\n\nThe same gossip roundup links Aston Villa with a possible early end to Alejandro Garnacho's loan, and says Fulham are trying to keep hold of Calvin Bassey [S1]. These are reported links, not completed business, so they tell us what the market is chewing on rather than what will happen.\n\nThe league record is the harder fact to ignore. Across the last five league matches, Chelsea have won two, lost three and picked up six points, scoring five and conceding seven [ST1]. The run reads WLWLL [ST1]. That is a side conceding more than it scores, and no attacking swap headline fixes a back line that keeps leaking.\n\nThe smart money is on patience, because rushed deals rarely age well. If a move like this goes through, it will say plenty about the direction the club wants to take, but that verdict only means something once the full picture is on the table, not one gossip column.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Barcelona"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Chelsea eye Estevao swap with Barca - Sunday's gossip. Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 5 goals scored, 7 conceded (sequence WLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-29T00:43:59+00:00",
+  "draft_id": "3eb27fe0bf",
+  "story_ids": [
+    "198b537aa0b4"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
