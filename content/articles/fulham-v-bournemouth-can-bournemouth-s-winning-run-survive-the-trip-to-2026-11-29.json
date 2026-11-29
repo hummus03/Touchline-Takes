@@ -1,0 +1,82 @@
+{
+  "slug": "fulham-v-bournemouth-can-bournemouth-s-winning-run-survive-the-trip-to-2026-11-29",
+  "title": "Fulham v Bournemouth: Can Bournemouth's winning run survive the trip to Fulham?",
+  "body": "Fulham host Bournemouth in the Premier League on 2026-11-29 [F1], and the visitors arrive on a streak that is hard to ignore. BBC Sport describes a ninth successive win under new manager Marco Rose [S1].\n\nThe last meeting in our results finished Fulham 0-1 Bournemouth on 2026-05-09 [ST3]. BBC Sport's coverage also puts Evanilson at the centre of the streak [S1]. One result from earlier shows who took a single game, but it tells you little about who is in better shape now.\n\nThe recent numbers point in different directions. Fulham's last five league games brought two wins, three draws and no defeats, with nine points from a WWDDD sequence [ST1]. Bournemouth have won all five of their last league games, collecting 15 points and conceding just one goal [ST2]. Our model makes the visitors slight favourites at 36%, with Fulham and the draw each at 32% [M1]. That is a narrow margin, and a single lapse could wipe it out.\n\nForm matters, but big games have a habit of ignoring the spreadsheet. Anyone backing the run to continue is trusting that momentum survives a tight, cagey opening and a team that will be determined to stop it. Fulham's three draws and no defeats in five games point to a side that is hard to beat, even if it rarely wins [ST1]. That kind of quiet resilience deserves more respect than it usually gets.\n\nThe Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Fulham",
+    "Bournemouth"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9d102k4mdo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Fulham v Bournemouth, Premier League, 2026-11-29.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Fulham win 32%, draw 32%, Bournemouth win 36%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 5 goals scored, 3 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Bournemouth last 5 league matches in Football-Data.co.uk results: 5 wins, 0 draws, 0 defeats, 15 points, 11 goals scored, 1 conceded (sequence WWWWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-09, Fulham 0-1 Bournemouth.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Nine wins in a row - Bournemouth & Evanilson continue to make history. With a ninth successive win, Bournemouth continue to make history under new manager Marco Rose.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6p9d102k4mdo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-29T00:44:07+00:00",
+  "draft_id": "a58bf15127",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
