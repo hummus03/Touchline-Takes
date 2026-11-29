@@ -1,0 +1,53 @@
+{
+  "slug": "tottenham-2-0-sunderland-maddison-s-corner-goal-sinks-the-black-cats-2026-11-29",
+  "title": "Tottenham 2-0 Sunderland: Maddison's Corner Goal Sinks the Black Cats",
+  "body": "Sunderland were already a man short when they lost 2-0 to Tottenham [S1]. James Maddison got both goals, and one of them went straight in from a corner [S1]. The result leaves Sunderland in the relegation zone [S1], and the manner of the defeat will sting as much as the scoreline.\n\nThe numbers behind the result are just as stark. Sunderland have taken five points from their last five league games, scoring two and conceding five [ST2]. Tottenham have won four of those five, scoring nine and conceding two [ST1]. Their recent sequences read WWWLW for Spurs [ST1] and LDLWD for Sunderland [ST2].\n\nThose figures show two sides going in opposite directions. One is scoring freely and keeping the door shut. The other is leaking goals and struggling to find a way back into games [ST1][ST2].\n\nForm tables are only a snapshot, but this is the kind of snapshot that shows where confidence is living. Results like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room, and the side on the wrong end will have to work hard to shake it off.\n\nThe Touchline Take: Tottenham earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Maddison scores direct from a corner as Spurs win at 10-man Sunderland. James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 9 goals scored, 2 conceded (sequence WWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 5 conceded (sequence LDLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-29T16:23:12+00:00",
+  "draft_id": "9206bc88ff",
+  "story_ids": [
+    "a5563d14f86f"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
