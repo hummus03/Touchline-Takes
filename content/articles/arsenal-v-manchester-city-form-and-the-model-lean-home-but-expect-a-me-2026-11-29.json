@@ -1,0 +1,82 @@
+{
+  "slug": "arsenal-v-manchester-city-form-and-the-model-lean-home-but-expect-a-me-2026-11-29",
+  "title": "Arsenal v Manchester City: Form and the model lean home, but expect a mess",
+  "body": "Arsenal host Manchester City in the Premier League on 2026-11-29 [F1]. BBC Sport has already called it a title showdown that may not matter in the end [S1].\n\nThe last meeting is the one to remember. Manchester City beat Arsenal 2-1 on 2026-04-19 [ST3]. That is the sort of finish that sticks around. These two rarely meet without the stakes feeling bigger than the scoreline, and that tension is the real draw here.\n\nThe form table leans one way. Arsenal have 13 points from their last five league games, with four wins and a draw, scoring 7 and conceding 2 [ST1]. Manchester City have 4 points from their last five, with one win, one draw and three defeats, conceding 9 [ST2]. Our model gives Arsenal a 49% chance to win, the draw 32% and Manchester City 19% [M1].\n\nStill, the spreadsheet only tells half the story. Expect nerves early, because nobody wants to make the first mistake in a game this loud. Once the first goal goes in, the match should open up and the freedom kicks in. Form matters, but big games have a habit of ignoring it.\n\nThe Touchline Take: back the side the model fancies, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Arsenal v Manchester City, Premier League, 2026-11-29.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Arsenal win 49%, draw 32%, Manchester City win 19%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 4 wins, 1 draw, 0 defeats, 13 points, 7 goals scored, 2 conceded (sequence WWWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 6 goals scored, 9 conceded (sequence WLLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-04-19, Manchester City 2-1 Arsenal.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal v Man City: The title showdown that probably doesn't matter. Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-29T16:23:25+00:00",
+  "draft_id": "493554ee2a",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
