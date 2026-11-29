@@ -1,0 +1,65 @@
+{
+  "slug": "ipswich-2-2-aston-villa-davis-rescues-a-point-as-ipswich-twice-hit-bac-2026-11-29",
+  "title": "Ipswich 2-2 Aston Villa: Davis Rescues a Point as Ipswich Twice Hit Back",
+  "body": "Ipswich came from behind twice to earn a 2-2 draw with Aston Villa [S1][S2]. Villa had controlled a one-sided first half and went in front twice, through Alysson and João Gomes [S1]. Emersonn's smart close-range finish gave the hosts a lifeline [S1].\n\nUnai Emery insisted Villa are heading in the right direction, but admitted he was \"a little bit worried\" about another lead thrown away [S1]. The draw extended Villa's winless run to seven matches [S1], while Sky Sports framed the same night as an unbeaten run of eight in the Premier League [S2]. Davis's goal earned Ipswich a vital point [S1].\n\nThe form guide shows how different the two sides have looked. Ipswich's last five league games have brought two points, no wins, and ten goals conceded [ST1]. Villa's last five have produced nine points from two wins and three draws, with no defeats [ST2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The side that came back twice will leave with more belief than the side that led twice and still could not close it out.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich",
+    "Aston Villa"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Davis earns Ipswich vital point as they recover twice to draw with Aston Villa. Unai Emery remains adamant that Aston Villa are going in the right direction, but acknowledged he was “a little bit worried” about another lead thrown away in their entertaining 2-2 draw at Ipswich. The result extended Villa’s winless run to seven matches. Villa deservedly went in front twice through Alysson and João Gomes during a one-sided first half, but Emersonn’s smart close-range finish provided a lifeline for the hosts.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich twice fight back in exciting draw with Villa. Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 6 goals scored, 10 conceded (sequence LDDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 8 goals scored, 6 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-29T00:43:54+00:00",
+  "draft_id": "61d3df9e0d",
+  "story_ids": [
+    "51009d0ddaa1"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
