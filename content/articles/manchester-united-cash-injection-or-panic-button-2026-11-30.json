@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-cash-injection-or-panic-button-2026-11-30",
+  "title": "Manchester United: Cash Injection or Panic Button?",
+  "body": "Manchester United are ready to open the chequebook in January, with more money made available to strengthen the squad [S1]. The stated aim is to stave off a Premier League relegation battle [S1].\n\nThe side are second bottom and have not won since August [S2]. That coverage goes further and asks the question nobody at the club wants to hear: what happens if they go down [S2]? It also centres on tactics and financial fears, which suggests the worry runs beyond the pitch [S2].\n\nThe form backs up that fear. Across their last five league matches they have won none, drawn one and lost four, collecting a single point [ST1]. In that run they have scored four and conceded 17, with the sequence reading LLDLL [ST1].\n\nThis does not look like a club planning a push up the table. It looks like one reaching for funds because the alarm bells have already started ringing. If this one goes through, it says plenty about where the club thinks it is heading.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Man Utd to boost transfer funds in January to avoid relegation fight. Manchester United are ready to intensify their January transfer plans and make more money available to strengthen the squad - in a determined effort to stave off a Premier League relegation battle.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618357/man-utd-transfer-news-united-to-release-funds-in-january-to-help-avoid-relegation-battle-after-disastrous-start-to-season"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Tactics, January spending and financial fears as Man Utd face relegation fight. Manchester United are second bottom of the Premier League and haven't won since August - it is time to start thinking about what would happen if they went down?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 4 goals scored, 17 conceded (sequence LLDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-30T20:21:41+00:00",
+  "draft_id": "0e1b070977",
+  "story_ids": [
+    "a276ffa26e9e"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
