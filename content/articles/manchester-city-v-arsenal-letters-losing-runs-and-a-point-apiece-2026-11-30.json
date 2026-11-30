@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-v-arsenal-letters-losing-runs-and-a-point-apiece-2026-11-30",
+  "title": "Manchester City v Arsenal: Letters, Losing Runs and a Point Apiece",
+  "body": "Manchester City and Arsenal drew 2-2 in a match played on Sunday [S1][S2]. The football has been overtaken by the fallout, because Manchester City have complained about five separate incidents from the draw in a formal letter to Pro Ref [S1].\n\nThe letter was sent on Monday and asks for an explanation of those five incidents from the Premier League's referees' body [S1][S2]. BBC Sport ran the story under the same angle, framing it as City contacting Pro Ref over the incidents [S2].\n\nThe form guide sharpens the picture. Manchester City have won none of their last five league games, drawing two and losing three, for two points [ST1]. Arsenal have won three of their last five and drawn the other two, collecting 11 points [ST2]. Those numbers point one way: the side in the slump is the one reaching for the complaints.\n\nResults like this shape a season far more than any press conference ever will. When a side is sliding, every incident starts to feel like a conspiracy, and that is a dangerous place for a dressing room to sit. A letter will not turn a losing run into points.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Man City complain about five incidents in draw at Arsenal. Manchester City have complained about five separate incidents from their 2-2 draw at Arsenal in a formal letter written to Pro Ref on Monday, Sky Sports News understands.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618539/man-city-complain-to-pro-ref-about-five-separate-incidents-in-controversial-arsenal-draw"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man City contact Pro Ref over five incidents in Arsenal draw. Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 5 goals scored, 9 conceded (sequence LLLDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 8 goals scored, 4 conceded (sequence WWWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-30T20:21:34+00:00",
+  "draft_id": "c19c466f5a",
+  "story_ids": [
+    "d961f4fc0e4a"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
