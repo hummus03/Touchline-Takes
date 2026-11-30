@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Firebase config: kept out of git (EAS builds read it from the GOOGLE_SERVICES_INFOPLIST file variable)
+GoogleService-Info.plist
+google-services.json

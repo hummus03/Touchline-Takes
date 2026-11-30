@@ -1,12 +1,16 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { Tabs } from 'expo-router';
+import { router, Tabs } from 'expo-router';
+import { useEffect } from 'react';
 
+import { onAlertOpened } from '../../lib/push';
 import { useStore } from '../../lib/store';
 import { fonts, useColors } from '../../lib/theme';
 
 export default function TabsLayout() {
   const c = useColors();
   const { newForMe } = useStore();
+  // Tapping a push alert opens its article (also when the alert launched the app).
+  useEffect(() => onAlertOpened((slug) => router.push({ pathname: '/article/[slug]', params: { slug } })), []);
   return (
     <Tabs
       screenOptions={{
