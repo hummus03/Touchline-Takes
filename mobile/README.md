@@ -55,12 +55,28 @@ npx tsc --noEmit
 npx expo-doctor
 ```
 
-## Next steps
+## Push alerts
 
-1. **Push alerts for followed clubs.** These need a paid Apple Developer account ($99 a
-   year) and a development build. The plan is Firebase Cloud Messaging topics (free): the
-   phone subscribes to a topic per followed club, and the deploy job sends to that topic
-   when a take about the club is published, so we never store device tokens.
-2. **App Store.** Build and submit with EAS (`npx eas-cli@latest build -p ios`, then
-   `submit`). The App Store listing needs screenshots, a privacy policy URL
-   (https://touchlinetakes.com/privacy/) and a support URL.
+Following a club subscribes the phone to that club's Firebase Cloud Messaging topic
+(`club-<slug>`), so no device tokens are stored anywhere. After each deploy,
+`scripts/post_social.py --network push` sends every new article once to the followers of
+its clubs, and tapping the alert opens the article.
+
+They work only in real builds (TestFlight or the App Store), not in Expo Go. Setup:
+
+1. **Firebase project** (free) with an iOS app for bundle ID `com.touchlinetakes.app`.
+2. **APNs key** from developer.apple.com (Keys, with Apple Push Notifications service),
+   uploaded in Firebase under Project settings, Cloud Messaging.
+3. **GoogleService-Info.plist** from Firebase, added on expo.dev as a **File** environment
+   variable named `GOOGLE_SERVICES_INFOPLIST` (production). It stays out of git; a local
+   copy in this folder also works for local builds.
+4. **Service account key** (Firebase Project settings, Service accounts): its JSON goes in
+   the GitHub secret `FIREBASE_SERVICE_ACCOUNT`, which the deploy workflow uses to send.
+
+The first send run marks every existing article as already sent, so only new takes alert.
+
+## App Store
+
+Build and submit with EAS (`npx eas-cli@latest build -p ios --profile production
+--auto-submit`). The App Store listing needs screenshots, a privacy policy URL
+(https://touchlinetakes.com/privacy/) and a support URL.

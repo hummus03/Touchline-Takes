@@ -4,9 +4,12 @@ Run after the site deploys (see .github/workflows/deploy-site.yml):
 
     python scripts/post_social.py --network bluesky --state .social/bluesky_posted.json
     python scripts/post_social.py --network x --state .social/x_posted.json
+    python scripts/post_social.py --network push --state .social/push_sent.json
 
 Bluesky (free): BLUESKY_HANDLE and BLUESKY_APP_PASSWORD. X (paid per post):
-X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN and X_ACCESS_SECRET. Without its credentials
+X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN and X_ACCESS_SECRET. App push alerts (free,
+Firebase Cloud Messaging): FIREBASE_SERVICE_ACCOUNT, the service account key's JSON.
+Without its credentials
 a network is skipped. The state file records every article already posted (or present
 when posting was switched on, so the back catalogue isn't posted all at once). A failed
 post is logged and retried next time; it never fails the deploy.
@@ -26,10 +29,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 # pylint: disable=wrong-import-position
 from touchline_takes.tools.bluesky import BlueskyClient, BlueskyError, BlueskyPoster
+from touchline_takes.tools.push import FCMClient, PushError, PushPoster, ServiceAccount
 from touchline_takes.tools.x_poster import XClient, XCredentials, XError, XPoster
 
 LOGGER = logging.getLogger("post_social")
-POST_ERRORS = (XError, BlueskyError)
+POST_ERRORS = (XError, BlueskyError, PushError)
 SHARE_IMAGE = Path(__file__).resolve().parent.parent / "touchline_takes/web/static/og-image.png"
 
 
@@ -95,6 +99,9 @@ def build_poster(network: str, site_url: str):
     env = {k: os.environ.get(k, "").strip() for k in (
         "BLUESKY_HANDLE", "BLUESKY_APP_PASSWORD", "X_API_KEY", "X_API_SECRET",
         "X_ACCESS_TOKEN", "X_ACCESS_SECRET")}
+    if network == "push":
+        key = os.environ.get("FIREBASE_SERVICE_ACCOUNT", "").strip()
+        return PushPoster(FCMClient(ServiceAccount.from_json(key)), site_url) if key else None
     if network == "bluesky":
         if not (env["BLUESKY_HANDLE"] and env["BLUESKY_APP_PASSWORD"]):
             return None
@@ -108,7 +115,7 @@ def build_poster(network: str, site_url: str):
 def main(argv: list[str] | None = None) -> int:
     """Command-line entry point."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n", 1)[0])
-    parser.add_argument("--network", choices=("bluesky", "x"), required=True)
+    parser.add_argument("--network", choices=("bluesky", "x", "push"), required=True)
     parser.add_argument("--content", default="content/articles")
     parser.add_argument("--state", default="")
     parser.add_argument("--site-url", default=os.environ.get("SITE_URL",

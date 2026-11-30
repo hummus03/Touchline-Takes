@@ -1,6 +1,7 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link, useFocusEffect } from 'expo-router';
 import { useCallback } from 'react';
-import { FlatList, Pressable, RefreshControl, Text, View } from 'react-native';
+import { FlatList, Linking, Pressable, RefreshControl, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { ArticleCard, Notice, SectionTitle } from '../../components/ui';
@@ -9,7 +10,7 @@ import { fonts, useColors } from '../../lib/theme';
 
 export default function MyClubsScreen() {
   const c = useColors();
-  const { follows, myArticles, seenAt, markSeen, loading, refresh, offline } = useStore();
+  const { follows, myArticles, seenAt, markSeen, loading, refresh, offline, alerts, enableAlerts } = useStore();
 
   // "New" badges stay while you're looking; leaving the tab marks them as seen.
   useFocusEffect(useCallback(() => () => markSeen(), [markSeen]));
@@ -47,6 +48,25 @@ export default function MyClubsScreen() {
             <Text style={{ fontFamily: fonts.regular, fontSize: 14, color: c.muted, marginBottom: 14 }}>
               {follows.join(' · ')}
             </Text>
+            {alerts !== 'unsupported' ? (
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: c.card,
+                borderColor: c.line, borderWidth: 1, borderRadius: 4, padding: 12, marginBottom: 14 }}>
+                <Ionicons name={alerts === 'on' ? 'notifications' : 'notifications-off-outline'} size={20}
+                  color={alerts === 'on' ? c.gold : c.muted} />
+                <Text style={{ flex: 1, fontFamily: fonts.regular, fontSize: 14, color: c.ink }}>
+                  {alerts === 'on' ? "Alerts are on. You'll get a notification when there's a new take about your clubs."
+                    : alerts === 'off' ? 'Alerts are off for this app.' : 'Get a notification when there\'s a new take about your clubs.'}
+                </Text>
+                {alerts !== 'on' ? (
+                  <Pressable onPress={() => (alerts === 'off' ? Linking.openSettings() : enableAlerts())}
+                    style={{ backgroundColor: c.gold, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 2 }}>
+                    <Text style={{ fontFamily: fonts.bold, fontSize: 13, color: '#2B1A10' }}>
+                      {alerts === 'off' ? 'Settings' : 'Turn on'}
+                    </Text>
+                  </Pressable>
+                ) : null}
+              </View>
+            ) : null}
             {offline ? <Notice text="You're offline. Showing the takes saved on this phone." /> : null}
             <SectionTitle>Latest for you</SectionTitle>
           </View>

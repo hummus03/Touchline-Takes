@@ -90,6 +90,7 @@ jobs:
       X_API_SECRET: ${{ secrets.X_API_SECRET }}
       X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
       X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
     steps:
       - uses: actions/checkout@v5
 
@@ -113,6 +114,10 @@ jobs:
         if: vars.X_AUTO_POST == 'true'
         continue-on-error: true
         run: python scripts/post_social.py --network x --state .social/x_posted.json
+
+      - name: Send app alerts to followers of the article's clubs
+        continue-on-error: true
+        run: python scripts/post_social.py --network push --state .social/push_sent.json
 
       - name: Save what has been posted
         run: scripts/newsroom_state.sh save

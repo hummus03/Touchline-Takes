@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
 import { fetchArticles, fetchClubs, type ArticleSummary, type Club } from './api';
+import { alertStatus, requestAlerts, setClubAlerts, syncClubAlerts, type AlertStatus } from './push';
 
 // Followed clubs and "last seen" live only on this phone: no accounts, nothing sent to us.
 const FOLLOWS_KEY = 'follows:v1';
@@ -21,6 +22,8 @@ type Store = {
   newForMe: number;
   seenAt: string;
   markSeen: () => void;
+  alerts: AlertStatus; // push alerts for followed clubs: on, off, unknown (not asked yet), unsupported
+  enableAlerts: () => Promise<void>;
 };
 
 const StoreContext = createContext<Store | null>(null);
@@ -33,6 +36,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [error, setError] = useState<string | null>(null);
   const [follows, setFollows] = useState<string[]>([]);
   const [seenAt, setSeenAt] = useState('');
+  const [alerts, setAlerts] = useState<AlertStatus>('unsupported');
 
   const refresh = useCallback(async () => {
     setLoading(true);
@@ -55,20 +59,29 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         AsyncStorage.getItem(FOLLOWS_KEY),
         AsyncStorage.getItem(SEEN_KEY),
       ]);
-      if (saved) setFollows(JSON.parse(saved) as string[]);
+      const followed = saved ? (JSON.parse(saved) as string[]) : [];
+      setFollows(followed);
+      syncClubAlerts(followed); // re-apply any subscription that failed while offline
+      setAlerts(await alertStatus());
       setSeenAt(seen ?? new Date().toISOString());
       if (!seen) AsyncStorage.setItem(SEEN_KEY, new Date().toISOString()).catch(() => undefined);
     })();
     refresh();
   }, [refresh]);
 
-  const toggleFollow = useCallback((club: string) => {
-    setFollows((current) => {
-      const next = current.includes(club) ? current.filter((c) => c !== club) : [...current, club].sort();
-      AsyncStorage.setItem(FOLLOWS_KEY, JSON.stringify(next)).catch(() => undefined);
-      return next;
-    });
+  const enableAlerts = useCallback(async () => {
+    setAlerts(await requestAlerts());
   }, []);
+
+  const toggleFollow = useCallback((club: string) => {
+    const following = !follows.includes(club);
+    const next = following ? [...follows, club].sort() : follows.filter((c) => c !== club);
+    setFollows(next);
+    AsyncStorage.setItem(FOLLOWS_KEY, JSON.stringify(next)).catch(() => undefined);
+    setClubAlerts(club, following);
+    // The first follow is the natural moment to ask for notification permission.
+    if (following && alerts === 'unknown') enableAlerts();
+  }, [follows, alerts, enableAlerts]);
 
   const markSeen = useCallback(() => {
     const now = new Date().toISOString();
@@ -84,9 +97,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       isFollowing: (club) => followed.has(club),
       toggleFollow, myArticles,
       newForMe: seenAt ? myArticles.filter((a) => a.published_at > seenAt).length : 0,
-      seenAt, markSeen,
+      seenAt, markSeen, alerts, enableAlerts,
     };
-  }, [articles, clubs, loading, offline, error, refresh, follows, toggleFollow, seenAt, markSeen]);
+  }, [articles, clubs, loading, offline, error, refresh, follows, toggleFollow, seenAt, markSeen,
+    alerts, enableAlerts]);
 
   return <StoreContext.Provider value={value}>{children}</StoreContext.Provider>;
 }
