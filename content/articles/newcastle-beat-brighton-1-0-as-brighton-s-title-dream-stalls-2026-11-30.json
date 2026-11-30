@@ -1,0 +1,65 @@
+{
+  "slug": "newcastle-beat-brighton-1-0-as-brighton-s-title-dream-stalls-2026-11-30",
+  "title": "Newcastle Beat Brighton 1-0 as Brighton's Title Dream Stalls",
+  "body": "Newcastle left the south coast with a 1-0 win at the Amex, Harvey Barnes converting an early penalty to settle it [S2]. Brighton, who had been flying high, suffered a second successive Premier League defeat [S2]. That is the kind of result that forces a club to look again at the rest of its season.\n\nThe Guardian described it as a hard landing: targets need resetting, and talk of a title challenge has drifted away from reality, although Champions League football remains within reach [S1]. The defeat also came before December, a month in which Brighton's head coach has yet to taste victory [S1].\n\nThey drew 2-2 with Arsenal, a result that hinted at improvement [S1]. Their manager said that showing like that against the best team in Europe meant they could \"challenge any team\" [S1]. Their recent numbers back up the uneven picture: one win, two draws and two defeats from the last five league games, with five points, five scored and five conceded [ST1]. Brighton's last five brought three wins, no draws and two defeats, with nine points, eight scored and four conceded [ST2]. On form, the hosts were the stronger side, which is exactly why this one stings.\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. That is the sort of afternoon that changes the mood around a dressing room. The side that slipped should not panic, but it cannot keep treating an early lead as a free pass for the rest of the match.\n\nThe Touchline Take: file this one under unfinished business, because the table rewards the sides who respond, not the ones who sulk.",
+  "article_type": "match_report",
+  "league": "Champions League",
+  "teams": [
+    "Newcastle",
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth. Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing their last game before December, a calendar month where Fabian Hürzeler is yet to enjoy victory, was untimely. Had Sergej Jakirovic, Hull’s victorious head coach last week, hit on a blueprint to calm the Brighton storm? Would Matthias Jaissle, with shared history from Hoffenheim days with both Hürzeler and Pascal Gross, follow a similar pathway? A 2-2 draw with Arsenal suggested an uneven Newcastle season had grounds for improvement. “If you show like that against – at the moment – the best team in Europe you can challenge any team,” said Jaissle.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Brighton beaten again as Newcastle secure big win for Jaissle. High-flying Brighton suffered a second successive Premier League defeat as Harvey Barnes’ early penalty earned Newcastle a 1-0 success at the Amex Stadium.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/report/559555"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 5 goals scored, 5 conceded (sequence LWLDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 8 goals scored, 4 conceded (sequence WLWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-30T01:26:56+00:00",
+  "draft_id": "b795fefdfa",
+  "story_ids": [
+    "e41ec6410239"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
