@@ -1,0 +1,65 @@
+{
+  "slug": "liverpool-and-everton-settle-for-a-derby-draw-as-frimpong-s-own-goal-u-2026-11-30",
+  "title": "Liverpool and Everton Settle for a Derby Draw as Frimpong's Own Goal Undoes Szoboszlai",
+  "body": "Liverpool were ahead inside five minutes at Hill Dickinson Stadium, yet the 249th Merseyside derby finished level. [S1] Dominik Szoboszlai's early strike looked like the launchpad for a fourth successive win in all competitions, and a fourth straight derby victory for the first time since 1991. [S1] Then Jeremie Frimpong turned the ball into his own net, a cruel own goal that cancelled the lead out. [S1] Everton's response was described as a deserved share of the points. [S1]\n\nThe wider coverage framed it as a frantic, entertaining contest in which the visitors had the perfect start but could not hold on. [S2] Andoni Iraola, the Liverpool head coach, did not treat the draw as a good result for his side. [S1] He pointed to a lack of \"cleanness and sharpness\" in their play. [S1] David Moyes, on the other side of the touchline, praised a committed performance from his players. [S1]\n\nThe form guide shows why the frustration runs deep. Liverpool have four wins, one defeat and 12 points from their last five league matches, with 11 goals scored and 3 conceded. [ST1] Everton have collected 6 points from the same span, with two wins, three defeats, 4 goals scored and 9 conceded. [ST2]\n\nMomentum was supposed to belong to the visitors, and for long spells it did. But a side that leaks goals the way this one has cannot fully trust a lead, and the home side showed they were not ready to fold.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton. Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton. Dominik Szoboszlai appeared to have set Liverpool on course for a fourth successive win in all competitions, and fourth consecutive derby triumph for the first time since 1991, with a fifth-minute opener at Hill Dickinson Stadium. But an unfortunate own goal from the Liverpool defender Jeremie Frimpong, plus a determined response from David Moyes’s team, gave Everton a deserved share of the spoils .",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Everton battle back to draw with Liverpool in frantic Merseyside derby. Andoni Iraola had hoped to become the seventh permanent Liverpool manager to savour victory in his first Merseyside derby but, despite the perfect start and growing momentum in the visiting ranks, Everton were in no mood to stand aside. An entertaining 249th edition of the most played derby in English football ended in a deserved draw after Jeremie Frimpong’s unfortunate own goal cancelled out Dominik Szoboszlai’s early opener.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 11 goals scored, 3 conceded (sequence WWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 4 goals scored, 9 conceded (sequence LLWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-30T01:27:08+00:00",
+  "draft_id": "3af95e0974",
+  "story_ids": [
+    "b6b2b7a0cf3f"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
