@@ -1,0 +1,45 @@
+{
+  "slug": "celtic-transfer-talk-social-media-scrubs-ashour-links-and-a-window-sti-2026-11-30",
+  "title": "Celtic Transfer Talk: Social Media Scrubs, Ashour Links and a Window Still Shut",
+  "body": "BBC Sport reports that a Celtic winger has removed mentions of the club from social media, in the same week a veteran former Dundee United player finds a new club [S1].\n\nA separate BBC Sport item says Celtic are considering a move for Egypt midfielder Ashour [S2].\n\nBoth reports are filed under gossip, which tells you how much weight they deserve [S1][S2]. Nothing in the material points to a signed contract, a confirmed fee or a completed move [S1][S2].\n\nTalk is cheap until the paperwork is signed, and a social media clean-up is a story about image, not transfers.\n\nIf a midfield swoop does go through, it will say plenty about where the side believes it is heading, and that is the only question worth asking. Until then, the decision-makers deserve the benefit of the doubt, and the noise should be ignored.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Hassan removes Celtic mentions from social media - gossip. Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Celtic consider move for midfielder Ashour - gossip. Celtic linked with Egypt midfielder as Rangers prepare to offload striker...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-30T20:21:48+00:00",
+  "draft_id": "45133bdd00",
+  "story_ids": [
+    "e58a03087a11"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
