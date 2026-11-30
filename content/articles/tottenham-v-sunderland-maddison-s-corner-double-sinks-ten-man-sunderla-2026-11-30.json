@@ -1,0 +1,65 @@
+{
+  "slug": "tottenham-v-sunderland-maddison-s-corner-double-sinks-ten-man-sunderla-2026-11-30",
+  "title": "Tottenham v Sunderland: Maddison's Corner Double Sinks Ten-Man Sunderland",
+  "body": "James Maddison scored twice, one of them directly from a corner, as Tottenham beat Sunderland 2-0 and left the Black Cats in the relegation zone [S2].\n\nThis fixture has long been synonymous with suffering, and this time the wounds were inflicted by Tottenham [S1]. Almost eight months earlier, Roberto De Zerbi's first game in charge of a relegation-threatened Spurs ended in a 1-0 defeat at the same ground, leaving the away dressing room close to tears [S1]. The pendulum has swung hard since then.\n\nThe form guide explains the mood swing. Tottenham have won four of their last five league games, collecting 12 points and conceding only two goals [ST1]. Sunderland have managed one win, two draws and two defeats in the same span, taking five points while shipping five goals [ST2]. That is a side building momentum against a side scrambling for footing, and the gap between them is wide enough to drive a bus through.\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room, and the danger for the home side is that a bad spell hardens into a settled story. They need an answer in the next game, not sympathy.\n\nThe Touchline Take: The side sliding down the table has to respond with performances, not explanations, and they have to do it quickly.\n\nBoth [S1] and [S2] report a Tottenham 2-0 win at Sunderland. The 1-0 result in [S1] refers to the earlier Sunderland win under De Zerbi, so I have not used the starter fact.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Maddison scores direct from a corner as Tottenham win at 10-man Sunderland. Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds. Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs, which ended in a debilitating 1-0 defeat here that left players in the away dressing room close to tears, it was Sunderland’s turn to feel doubt-inducing pain.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Maddison scores direct from a corner as Spurs win at 10-man Sunderland. James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 9 goals scored, 2 conceded (sequence WWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 5 conceded (sequence LDLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-11-30T01:27:02+00:00",
+  "draft_id": "febae3328c",
+  "story_ids": [
+    "f7dfa398e0a4"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
