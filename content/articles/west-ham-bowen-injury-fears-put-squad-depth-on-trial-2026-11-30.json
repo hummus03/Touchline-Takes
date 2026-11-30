@@ -1,0 +1,45 @@
+{
+  "slug": "west-ham-bowen-injury-fears-put-squad-depth-on-trial-2026-11-30",
+  "title": "West Ham: Bowen Injury Fears Put Squad Depth on Trial",
+  "body": "West Ham face an anxious wait over captain Jarrod Bowen, who picked up an injury against Stoke and will have further scans [S1].\n\nThe worry is that Bowen could be out for a lengthy spell [S1]. Sky Sports has noted that the hope after relegation was that it would give the club a chance to reset, enjoy some winning football and bounce straight back stronger [S2]. The reality, according to the same coverage, is proving rather different [S2]. Sky has also asked why Parker is finding life tough at the club [S2], which suggests the problems are not confined to one player.\n\nThe evidence we have gives no form figures or predictions, so there is no hard data here to lean on. What it does show is a club whose recovery plan is not running smoothly [S2], now with its captain's availability in doubt [S1].\n\nThis is where squad depth gets tested, and that is where seasons are quietly decided. The real question is what the bench and the fringe players do when the senior men are missing, and whether the manager trusts them to change a game rather than just fill a gap.\n\nThe Touchline Take: how the squad copes without its captain will define the next month, and the bench is the place to watch.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "West Ham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: West Ham's Bowen might face lengthy injury lay-off. West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Why is Championship cheat code Parker finding life tough at West Ham?. The hope was that relegation would at least give West Ham the opportunity to reset, enjoy some winning football and, ideally, bounce straight back stronger. The reality, however, is proving rather different.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems"
+    }
+  ],
+  "published_at": "2026-11-30T20:21:54+00:00",
+  "draft_id": "3c06a95ee1",
+  "story_ids": [
+    "c1401fdf638a"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
