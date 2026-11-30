@@ -1,0 +1,82 @@
+{
+  "slug": "liverpool-v-sunderland-reds-should-win-but-sunderland-s-sloppiness-cou-2026-11-30",
+  "title": "Liverpool v Sunderland: Reds should win, but Sunderland's sloppiness could make it messy",
+  "body": "Liverpool host Sunderland in the Premier League on 2026-12-02 [F1]. Our model makes the home side the likely winners [M1], but the bigger question is how much of a mess the game becomes along the way.\n\nBBC Sport has been harsh on the visitors, calling them wasteful and ill-disciplined, and saying they are their own \"worst enemies\" [S1]. The last meeting in our Football-Data.co.uk results was on 2026-02-11, and Sunderland 0-1 Liverpool finished that game [ST3]. Only one goal separated them, so there is little margin for error for either side.\n\nThe form numbers point the same way. Liverpool have four wins and one defeat from their last five league games, with 12 points, 11 goals scored and 3 conceded [ST1]. Sunderland have one win, two draws and two defeats from their last five, with 5 points, 2 goals scored and 5 conceded [ST2]. The model gives Liverpool a 56% chance of winning, the draw 33% and Sunderland 12% [M1].\n\nThe attacking gap is hard to ignore. The side that has been scoring freely should be favoured, and the side that has managed two goals in five games needs a near-perfect afternoon to take anything. Matches like this punish carelessness on the ball, and whoever is less careful will be exposed. Expect nerves early, then much more freedom once the first goal goes in, because whoever scores first will be asked to protect a lead rather than chase a game.\n\nThe Touchline Take: back the home side, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Liverpool v Sunderland, Premier League, 2026-12-02.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Liverpool win 56%, draw 33%, Sunderland win 12%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 11 goals scored, 3 conceded (sequence WWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 5 conceded (sequence LDLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-02-11, Sunderland 0-1 Liverpool.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Wasteful, ill-disciplined Sunderland are own worst enemies. It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-11-30T01:27:13+00:00",
+  "draft_id": "4d779bc822",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
