@@ -66,22 +66,65 @@ export async function requestAlerts(): Promise<AlertStatus> {
   return alertStatus();
 }
 
-/** Subscribe or unsubscribe this phone to a club's alerts. Failures are retried on next launch. */
-export async function setClubAlerts(club: string, on: boolean): Promise<void> {
-  const m = messagingModule();
-  if (!m || !clubSlug(club)) return;
-  try {
+const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+let registering: Promise<boolean> | null = null;
+
+/**
+ * Wait until Apple has issued this phone's push ID and Firebase has its token. Topic
+ * sign-ups fail before that, and on a fresh install it arrives a few seconds after launch.
+ * Retries for about a minute; shared by concurrent callers.
+ */
+function ensureRegistered(m: MessagingModule): Promise<boolean> {
+  if (registering) return registering;
+  registering = (async () => {
     const messaging = m.getMessaging();
-    if (on) await m.subscribeToTopic(messaging, clubTopic(club));
-    else await m.unsubscribeFromTopic(messaging, clubTopic(club));
-  } catch {
-    // Offline or not registered yet: syncClubAlerts() re-applies follows at launch.
-  }
+    for (let attempt = 0; attempt < 6; attempt += 1) {
+      try {
+        if (!m.isDeviceRegisteredForRemoteMessages(messaging)) {
+          await m.registerDeviceForRemoteMessages(messaging);
+        }
+        if (await m.getAPNSToken(messaging)) {
+          await m.getToken(messaging);
+          return true;
+        }
+      } catch {
+        // Not ready yet: wait and try again.
+      }
+      await sleep(1000 * 2 ** attempt); // 1, 2, 4, 8, 16, 32 seconds
+    }
+    return false;
+  })();
+  registering.then((ok) => { if (!ok) registering = null; }); // let a later call try again
+  return registering;
 }
 
-/** Make the subscriptions match the followed clubs (idempotent). */
-export async function syncClubAlerts(clubs: string[]): Promise<void> {
-  await Promise.all(clubs.map((club) => setClubAlerts(club, true)));
+/**
+ * Subscribe or unsubscribe this phone to a club's alerts. Returns true once Firebase has
+ * confirmed it; false if it couldn't (it's retried at the next launch or when the app
+ * comes back to the front).
+ */
+export async function setClubAlerts(club: string, on: boolean): Promise<boolean> {
+  const m = messagingModule();
+  if (!m || !clubSlug(club)) return false;
+  if (!(await ensureRegistered(m))) return false;
+  const messaging = m.getMessaging();
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      if (on) await m.subscribeToTopic(messaging, clubTopic(club));
+      else await m.unsubscribeFromTopic(messaging, clubTopic(club));
+      return true;
+    } catch {
+      await sleep(2000 * (attempt + 1));
+    }
+  }
+  return false;
+}
+
+/** Make the subscriptions match the followed clubs (idempotent). Returns the clubs confirmed. */
+export async function syncClubAlerts(clubs: string[]): Promise<string[]> {
+  const results = await Promise.all(clubs.map(async (club) => [club, await setClubAlerts(club, true)] as const));
+  return results.filter(([, ok]) => ok).map(([club]) => club);
 }
 
 /** Call ``open(slug)`` when the app is opened from an alert. Returns an unsubscribe function. */

@@ -10,7 +10,8 @@ import { fonts, useColors } from '../../lib/theme';
 
 export default function MyClubsScreen() {
   const c = useColors();
-  const { follows, myArticles, seenAt, markSeen, loading, refresh, offline, alerts, enableAlerts } = useStore();
+  const { follows, myArticles, seenAt, markSeen, loading, refresh, offline, alerts, enableAlerts, alertClubs } = useStore();
+  const waiting = follows.filter((club) => !alertClubs.includes(club));
 
   // "New" badges stay while you're looking; leaving the tab marks them as seen.
   useFocusEffect(useCallback(() => () => markSeen(), [markSeen]));
@@ -54,7 +55,10 @@ export default function MyClubsScreen() {
                 <Ionicons name={alerts === 'on' ? 'notifications' : 'notifications-off-outline'} size={20}
                   color={alerts === 'on' ? c.gold : c.muted} />
                 <Text style={{ flex: 1, fontFamily: fonts.regular, fontSize: 14, color: c.ink }}>
-                  {alerts === 'on' ? "Alerts are on. You'll get a notification when there's a new take about your clubs."
+                  {alerts === 'on'
+                    ? (waiting.length === 0
+                      ? `Alerts are on for ${follows.join(', ')}.`
+                      : `Alerts are on. Still setting up: ${waiting.join(', ')}. Keep the app open for a moment.`)
                     : alerts === 'off' ? 'Alerts are off for this app.' : 'Get a notification when there\'s a new take about your clubs.'}
                 </Text>
                 {alerts !== 'on' ? (
