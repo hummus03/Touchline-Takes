@@ -1,6 +1,7 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router, Tabs } from 'expo-router';
 import { useEffect } from 'react';
+import { Platform } from 'react-native';
 
 import { onAlertOpened } from '../../lib/push';
 import { useStore } from '../../lib/store';
@@ -17,7 +18,8 @@ export default function TabsLayout() {
         headerShown: false,
         tabBarActiveTintColor: c.maroon,
         tabBarInactiveTintColor: c.muted,
-        tabBarStyle: { backgroundColor: c.card, borderTopColor: c.line },
+        // The web build (used for previews and store screenshots) needs a little more room for labels.
+        tabBarStyle: { backgroundColor: c.card, borderTopColor: c.line, ...(Platform.OS === 'web' ? { height: 64, paddingBottom: 8 } : {}) },
         tabBarLabelStyle: { fontFamily: fonts.bold, fontSize: 11 },
       }}>
       <Tabs.Screen
