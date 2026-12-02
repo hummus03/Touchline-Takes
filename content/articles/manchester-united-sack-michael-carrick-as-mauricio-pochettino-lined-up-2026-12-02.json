@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-sack-michael-carrick-as-mauricio-pochettino-lined-up-2026-12-02",
+  "title": "Manchester United sack Michael Carrick as Mauricio Pochettino lined up",
+  "body": "Manchester United have moved on from Michael Carrick as head coach [S2]. Mauricio Pochettino is the man lined up to replace him [S2].\n\nThe wider dugout reshuffle is spreading too. Blackpool have appointed Binnion, a former United coach, as their new boss [S1]. The 40-year-old also worked at Sheffield United's academy [S1]. He takes over from Ian Evatt, who was sacked last month [S1].\n\nThe results make the urgency clear. Across their last five league matches, United have won none, drawn one and lost four [ST1]. That adds up to one point, four goals scored and 17 conceded [ST1]. The run reads LLDLL [ST1].\n\nThe appointment that follows is the hard part. Every board loves a fresh start, but supporters just want a plan that survives a bad month. Whoever arrives has to fix a leaky back line before anything else, because no side climbs a table while shipping goals like this.\n\nThe Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13606106/man-utd-sack-michael-carrick-with-mauricio-pochettino-set-to-be-appointed-after-worst-start-to-premier-league-season",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Former Man Utd coach Binnion named Blackpool boss. The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Carrick sacked by Man Utd. Michael Carrick has been sacked as Manchester United head coach with Mauricio Pochettino lined up to replace him.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13606106/man-utd-sack-michael-carrick-with-mauricio-pochettino-set-to-be-appointed-after-worst-start-to-premier-league-season"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 4 goals scored, 17 conceded (sequence LLDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-02T04:39:12+00:00",
+  "draft_id": "a447c266f6",
+  "story_ids": [
+    "386ddb47fef9"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
