@@ -8,6 +8,10 @@ import { isRunningInExpoGo } from 'expo';
 
 type MessagingModule = typeof import('@react-native-firebase/messaging');
 
+// For store screenshots made from the web build only (EXPO_PUBLIC_DEMO_ALERTS=on at build
+// time): show alerts as on, the way they look on a phone. Never set for app builds.
+const DEMO_ALERTS = process.env.EXPO_PUBLIC_DEMO_ALERTS === 'on';
+
 let cached: MessagingModule | null | undefined;
 
 function messagingModule(): MessagingModule | null {
@@ -43,6 +47,7 @@ export type AlertStatus = 'on' | 'off' | 'unknown' | 'unsupported';
 
 /** Whether this phone will show alerts. */
 export async function alertStatus(): Promise<AlertStatus> {
+  if (DEMO_ALERTS) return 'on';
   const m = messagingModule();
   if (!m) return 'unsupported';
   try {
@@ -105,6 +110,7 @@ function ensureRegistered(m: MessagingModule): Promise<boolean> {
  * comes back to the front).
  */
 export async function setClubAlerts(club: string, on: boolean): Promise<boolean> {
+  if (DEMO_ALERTS) return true;
   const m = messagingModule();
   if (!m || !clubSlug(club)) return false;
   if (!(await ensureRegistered(m))) return false;
