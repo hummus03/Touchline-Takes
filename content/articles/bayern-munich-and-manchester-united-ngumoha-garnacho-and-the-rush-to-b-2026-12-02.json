@@ -1,0 +1,57 @@
+{
+  "slug": "bayern-munich-and-manchester-united-ngumoha-garnacho-and-the-rush-to-b-2026-12-02",
+  "title": "Bayern Munich and Manchester United: Ngumoha, Garnacho and the rush to buy",
+  "body": "Bayern Munich are still chasing Rio Ngumoha, according to BBC Sport's gossip column, which also says Manchester United are interested in a striker. [S1] The same report says Getafe would consider bringing Alejandro Garnacho back. [S1] Neither story is a done deal, and both belong in the gossip pages.\n\nBBC Sport is asking what happens next for Jamal Musiala, after reporting that he might never return to his previous level and will have to manage a medical condition for the rest of his life. [S2] That is a heavy backdrop for a club busy chasing a new name.\n\nTheir last five league matches have brought no wins, one draw and four defeats, with four goals scored and 17 conceded. [ST1] A side leaking goals at that rate looks for quick fixes, and that is the danger here. The results suggest the problem runs deeper than a single signing.\n\nPatience is the sensible response. Talk is cheap until the paperwork is signed, so every rumour deserves a healthy dose of doubt.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Bundesliga",
+  "teams": [
+    "Bayern Munich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Bayern still want Ngumoha deal - Wednesday's gossip. Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: What happens now for Bayern Munich and Musiala?. Bayern Munich's Jamal Musiala might never return to his previous level and will deal with a medical condition for the rest of his life. What happens next?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 4 goals scored, 17 conceded (sequence LLDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-02T04:39:22+00:00",
+  "draft_id": "99ba4ea8ae",
+  "story_ids": [
+    "8886463ea6f3"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
