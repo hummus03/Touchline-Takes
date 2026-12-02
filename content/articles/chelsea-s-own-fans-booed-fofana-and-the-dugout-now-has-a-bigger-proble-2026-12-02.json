@@ -1,0 +1,64 @@
+{
+  "slug": "chelsea-s-own-fans-booed-fofana-and-the-dugout-now-has-a-bigger-proble-2026-12-02",
+  "title": "Chelsea's own fans booed Fofana, and the dugout now has a bigger problem",
+  "body": "Chelsea's supporters turned on Wesley Fofana during the Premier League defeat at Nottingham Forest, jeering a defender after a controversial interview [S2].\n\nHe said the fans were \"entitled to those reactions\" after the booing during Friday's loss [S1]. It says the frustration is real and will not be managed away with a few soothing words.\n\nThe form explains why the patience is thin. Chelsea have taken one win, four defeats and three points from their last five league matches, scoring five and conceding ten [ST1]. Forest, the side that beat them, have collected seven points from their last five, with two wins, a draw, two defeats, seven scored and eight conceded [ST2]. That gap is the kind of sustained slide that turns one bad afternoon into a pattern.\n\nEvery board loves a fresh start, but fans just want a plan that survives a bad month. The side needs results that stop the bleeding before anyone can talk about a reset.\n\nThe Touchline Take: get the next appointment right and this moment fades, but get it wrong and every jeering crowd becomes a warning.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Chelsea fans 'entitled' to boo Fofana, says boss Alonso. Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: 'You're not welcome here' - Chelsea fans turn on Fofana. Chelsea defender Wesley Fofana is booed by his own fans during the Premier League defeat at Nottingham Forest after a controversial interview.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 10 conceded (sequence LWLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 7 goals scored, 8 conceded (sequence DLWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-02T04:39:17+00:00",
+  "draft_id": "edceef42a2",
+  "story_ids": [
+    "402e44642874"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
