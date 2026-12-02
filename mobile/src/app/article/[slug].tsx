@@ -25,15 +25,30 @@ export default function ArticleScreen() {
     return () => { live = false; };
   }, [slug]);
 
-  if (error) return <View style={{ flex: 1, padding: 16, backgroundColor: c.page }}><Notice text={error} /></View>;
+  // The iOS navigation bar is translucent and floats over the screen; "automatic" insets
+  // keep the content below it (React Native's default, "never", lets it slide underneath).
+  if (error) {
+    return (
+      <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.page }}
+        contentContainerStyle={{ padding: 16 }}>
+        <Notice text={error} />
+      </ScrollView>
+    );
+  }
   if (!article) {
-    return <View style={{ flex: 1, justifyContent: 'center', backgroundColor: c.page }}><ActivityIndicator color={c.maroon} /></View>;
+    return (
+      <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.page }}
+        contentContainerStyle={{ flexGrow: 1, justifyContent: 'center', padding: 32 }}>
+        <ActivityIndicator color={c.maroon} />
+      </ScrollView>
+    );
   }
 
   const open = (url: string) => { if (url) WebBrowser.openBrowserAsync(url); };
 
   return (
-    <ScrollView style={{ backgroundColor: c.page }} contentContainerStyle={{ padding: 18, paddingBottom: 48, gap: 14 }}>
+    <ScrollView contentInsetAdjustmentBehavior="automatic" style={{ backgroundColor: c.page }}
+      contentContainerStyle={{ padding: 18, paddingBottom: 48, gap: 14 }}>
       {offline ? <Notice text="You're offline. This is the copy saved on this phone." /> : null}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
         <Tag label={typeLabel(article.type)} tone={article.type === 'match_report' ? 'maroon' : article.type === 'preview' ? 'gold' : 'teal'} />
