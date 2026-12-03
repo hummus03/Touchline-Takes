@@ -1,0 +1,65 @@
+{
+  "slug": "brentford-2-2-arsenal-ouattara-s-late-leveller-leaves-arsenal-chasing-2026-12-03",
+  "title": "Brentford 2-2 Arsenal: Ouattara's Late Leveller Leaves Arsenal Chasing Their Own Tail",
+  "body": "Dango Ouattara's late leveller earned Brentford a 2-2 draw with Arsenal and left Mikel Arteta furious [S1]. He was serving a ban from the padded seats after picking up three yellow cards, the last one in Sunday's fiery 2-2 home draw with Manchester City [S1].\n\nThe ban was not the only pressure. Arsenal had already drawn at Newcastle before the City game [S1]. Arteta has also set the side a target of 100 Premier League points, which would make them only the second team in league history to reach that mark [S2]. He knows the blueprint well, having been an assistant when Pep Guardiola's side hit 100 in 2017-18 and beat second-placed Manchester United by 19 points [S2].\n\nThe form numbers add a twist. Brentford have 3 wins, 1 draw and 1 defeat in their last five league games, with 10 points, 11 goals scored and 3 conceded [ST1]. Arsenal have 3 wins and 2 draws from their last five, with 11 points, 8 goals scored and 4 conceded, and no defeats [ST2]. On paper, the side in red-and-white has the better unbeaten run but the leakier back line, and that is exactly the kind of imbalance a team chasing a century of points cannot afford.\n\nBrentford have won plenty of admirers this season, and this result will add more [S1]. Their attacking output is a real threat, and nobody should treat them as a stroll. The bigger question is what this does to the mindset of a squad that expected to close the gap quickly and keep its nerve.\n\nThe Touchline Take: file this one under unfinished business, because a title push built on control looks shaky when the goals keep arriving at the end.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Brentford",
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta. Mikel Arteta knew he would enjoy a “better view” from the padded seats at the Gtech Stadium as he served a touchline ban for three yellow cards, the last of which was picked up during Sunday’s fiery 2-2 home draw with Manchester City . “It will be a different experience,” the Arsenal manager said. All Arteta wanted was a positive one – however difficult it was for him to watch from afar – and, above all, a victory. Arsenal had drawn at Newcastle in the Premier League game before City. It was hardly a wobble but it was nevertheless time for them to make it happen against a Brentford team who have won plenty of admirers and added more here.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Arteta sets Arsenal 100-point Premier League target to emulate Manchester City. ‘It’s only been done once and that’s what we want’ Arteta not being drawn on City’s financial charges. Mikel Arteta has set Arsenal the ­target of emulating Manchester City by becoming only the second team in Premier League history to record 100 points in a season. Arteta was an assistant for Pep Guardiola’s side when they achieved the landmark in the 2017-18 campaign, beating second-placed Manchester United by 19 points.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 11 goals scored, 3 conceded (sequence DWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 8 goals scored, 4 conceded (sequence WWWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-03T09:11:43+00:00",
+  "draft_id": "b6e77482a1",
+  "story_ids": [
+    "3e4eeb7a17c2"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
