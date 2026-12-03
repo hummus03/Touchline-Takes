@@ -1,0 +1,82 @@
+{
+  "slug": "tottenham-v-fulham-who-has-the-edge-in-the-premier-league-2026-12-03",
+  "title": "Tottenham v Fulham: Who Has the Edge in the Premier League?",
+  "body": "Tottenham host Fulham in the Premier League on 2026-12-03 [F1], and it has the feel of a game that could turn on one moment. Luca Williams-Barnett, 18, scored on his first senior start and then set up Dominic Solanke for the match-winner against Ipswich [S1]. That was the fourth league win from five for Roberto De Zerbi's side, who watched from the stands while serving a one-match touchline ban [S1].\n\nTottenham's last five league games brought four wins, no draws and one defeat, giving them 12 points from 8 goals scored and 1 conceded [ST1]. Fulham have 6 points from one win, three draws and one defeat, with 5 scored and 5 conceded [ST2]. The last meeting, on 2026-03-01, ended Fulham 2-1 Tottenham [ST3].\n\nOur model gives Tottenham a 36% chance of winning, the draw 40% and Fulham 24% [M1]. That makes a draw the single likeliest result [M1], which should warn anyone expecting a comfortable home afternoon. On recent form the hosts look the stronger side [ST1][ST2], but the numbers do not let them off the hook.\n\nExpect nerves early and a lot more freedom once the first goal goes in. Whoever breaks the deadlock will likely control the rest of the afternoon. This is the kind of fixture where one moment of quality settles everything.\n\nThe Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/tottenham-ipswich-premier-league-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Tottenham v Fulham, Premier League, 2026-12-03.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Tottenham win 36%, draw 40%, Fulham win 24%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 8 goals scored, 1 conceded (sequence WWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 5 goals scored, 5 conceded (sequence WDDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-03-01, Fulham 2-1 Tottenham.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: On his first senior start, Luca Williams-Barnett showed just why as the 18-year-old became their youngest Premier League goalscorer since Gareth Bale in 2007 before teeing up Dominic Solanke with a mesmerising and match-winning assist against Ipswich. That made it four league victories from their last five matches for Roberto De Zerbi’s side and the Italian could only have enjoyed the view from the stands as he served his one-match touchline ban.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/tottenham-ipswich-premier-league-match-report"
+    }
+  ],
+  "published_at": "2026-12-03T09:11:56+00:00",
+  "draft_id": "9ea9a9073b",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
