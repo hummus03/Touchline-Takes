@@ -1,0 +1,46 @@
+{
+  "slug": "barcelona-edge-clear-as-real-madrid-keep-the-heat-on-2026-12-03",
+  "title": "Barcelona Edge Clear as Real Madrid Keep the Heat On",
+  "body": "Barcelona came through a tight midweek test, beating Atlético Madrid 2-1 in La Liga and opening up a six-point gap at the top [S1][S2]. He won a first-half penalty with a dribble [S2], Raphinha converted it [S2], and Yamal scored the second goal himself soon after the break [S1][S2].\n\nThe detail that stands out is that Yamal went off early, even though his side held on [S2]. That is a useful reminder that a big result does not always need its best player on the pitch until the final whistle. The coverage around the match centred on his contribution [S2].\n\nElsewhere in La Liga, Real Madrid thrashed Real Sociedad 4-0 [S1][S2]. The report framed that win as keeping the pressure on Barcelona [S1]. No form figures or predictions were supplied with the evidence, so there is no more to say about trends beyond that result.\n\nPressure is a strange beast. The side chasing has to win and keep winning, while the side in front only needs one night of nerve to make the gap stick. Whoever leads should feel uneasy, whatever the table says. This was a night that told you more about nerve than about tactics, and the scoreline will be picked apart all week.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "La Liga",
+  "teams": [
+    "Real Madrid",
+    "Barcelona"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Real Madrid thrash Real Sociedad to keep pressure on Barcelona. Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: European football: Lamine Yamal leads Barcelona to crucial win over Atlético. Barcelona 2-1 Atlético, Real Sociedad 0-4 Real Madrid. Dortmund and Leverkusen crash out of German Cup. Lamine Yamal led Barcelona to a 2-1 win over Atlético Madrid on Wednesday, but went off early as his side moved six points clear at the top of La Liga. Raphinha converted a first-half penalty won by Lamine Yamal after a brilliant dribble, and then the Spain international scored the second himself soon after the break.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga"
+    }
+  ],
+  "published_at": "2026-12-03T09:11:29+00:00",
+  "draft_id": "b9ca0cffe1",
+  "story_ids": [
+    "426a7091d9dd"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
