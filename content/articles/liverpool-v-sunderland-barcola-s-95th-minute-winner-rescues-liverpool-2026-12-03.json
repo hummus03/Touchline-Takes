@@ -1,0 +1,65 @@
+{
+  "slug": "liverpool-v-sunderland-barcola-s-95th-minute-winner-rescues-liverpool-2026-12-03",
+  "title": "Liverpool v Sunderland: Barcola's 95th-Minute Winner Rescues Liverpool",
+  "body": "Bradley Barcola, the £123m winger, scored his first Premier League goal for the club in the 95th minute [S1]. The timing will define the game in people's memories.\n\nThe goal came from a stoppage-time shot by Alexis Mac Allister, which deflected off Dayann Méthalie and fell into Barcola's path [S1]. Sunderland had held firm through sustained second-half pressure before that blow landed [S1]. BBC Sport cast Barcola as the hero, while asking whether Sunderland had a fair grievance over the opening goal [S2].\n\nThe form guide adds some useful context. Liverpool's last five league matches brought three wins, a draw and a defeat: 10 points, 10 goals scored and 3 conceded [ST1]. Sunderland's last five produced one win, two draws and two defeats: 5 points, just 2 goals scored and 5 conceded [ST2]. One side is building momentum, while the other is barely finding the net.\n\nA late winner always flatters the scoreline, and this one will be picked apart all week. The visitors can argue they defended well enough to deserve more, but a side scoring this rarely cannot defend its way out of trouble for long. The noise will be about one moment, not the performance behind it.\n\nStill, this was the kind of game that says more about character than tactics. The home side kept pushing to the final second, and that refusal to fade matters more than the finish.\n\nThe Touchline Take: Liverpool earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland. The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over both the £123m winger’s end product and the Liverpool performance when Alexis Mac Allister’s stoppage-time shot deflected off ­Dayann Méthalie into the path of Barcola. ­Sunderland, having resisted ­sustained ­second‑half pressure, were about to endure a painful final blow.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener. Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 3 conceded (sequence WLWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 5 conceded (sequence DLWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-03T09:11:50+00:00",
+  "draft_id": "7efd2a9c94",
+  "story_ids": [
+    "13eec52c6ae8"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
