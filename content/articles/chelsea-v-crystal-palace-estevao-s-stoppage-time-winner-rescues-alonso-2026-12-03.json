@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-v-crystal-palace-estevao-s-stoppage-time-winner-rescues-alonso-2026-12-03",
+  "title": "Chelsea v Crystal Palace: Estevao's Stoppage-Time Winner Rescues Alonso",
+  "body": "Estevao scored the winner in stoppage time to give Chelsea a dramatic win over Crystal Palace [S1]. Before that goal, the afternoon was heading somewhere much darker for the home side, whose recent league form had been poor [ST1].\n\nSky Sports noted that Xabi Alonso, normally so reserved on the touchline, could not hide his emotion when the goal went in [S1]. BBC Sport's chief football writer, Phil McNulty, said the late win pulled the manager back from a crisis point, but added that he still needs to improve [S2].\n\nThe numbers explain why the reaction was so strong. Chelsea have taken three points from their last five league games, with one win and four defeats [ST1]. Palace are in worse shape, having lost all five of their recent league matches and conceded 13 goals in that spell [ST2]. A team sliding that fast is looking for any sign of hope, and a win like this gives it one.\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room, and a side that has been losing needs that feeling more than it needs a tidy tactical explanation. The celebrations will be loud, but the questions about structure and consistency are still waiting.\n\nThe Touchline Take: file this one under unfinished business, because a rescue is not the same as a recovery.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Crystal Palace"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Could late win over Palace be turning point for Chelsea and Alonso?. Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaround against Crystal Palace.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Estevao's escape act drags Chelsea's Alonso back from crisis point. Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 10 conceded (sequence LWLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Crystal Palace last 5 league matches in Football-Data.co.uk results: 0 wins, 0 draws, 5 defeats, 0 points, 5 goals scored, 13 conceded (sequence LLLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-03T09:11:37+00:00",
+  "draft_id": "9c65ef2a4a",
+  "story_ids": [
+    "c4f3c832bd71"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
