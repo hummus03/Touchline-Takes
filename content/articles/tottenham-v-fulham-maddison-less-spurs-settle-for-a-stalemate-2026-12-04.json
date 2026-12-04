@@ -1,0 +1,65 @@
+{
+  "slug": "tottenham-v-fulham-maddison-less-spurs-settle-for-a-stalemate-2026-12-04",
+  "title": "Tottenham v Fulham: Maddison-less Spurs Settle for a Stalemate",
+  "body": "Lucas Bergvall's deflected effort ensured the match finished level at 1-1 [S1]. Neither side walked away fully content, and the stalemate exposed a gap that the scoreline alone doesn't show.\n\nRoberto De Zerbi left James Maddison out of the lineup, choosing to rest his key man for this fixture [S1]. A poor first half prompted a flurry of changes, with three substitutions and a shift in shape [S2]. BBC Sport's verdict was that the answer had been sitting in the stands all along [S2].\n\nThe form guide adds some context. Tottenham have won four of their last five league games, with 12 points, 8 goals scored and only 1 conceded [ST1]. Fulham's record is patchier, with one win, three draws and one defeat, six points, and 5 goals conceded over the same span [ST2]. On that evidence, the side with the stronger recent run should have been the one pushing hardest for the winner, not hoping to hold on.\n\nThis was a game that says more about nerve than notebooks. A new shape means little if the side lacks the instinct to finish, and no press conference will fix that.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Spurs miss Maddison in draw with Fulham. Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man James Maddison.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix. Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 8 goals scored, 1 conceded (sequence WWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 5 goals scored, 5 conceded (sequence WDDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-04T09:58:57+00:00",
+  "draft_id": "8e3022b059",
+  "story_ids": [
+    "b9fa3081e31c"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
