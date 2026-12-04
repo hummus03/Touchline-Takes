@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-s-pochettino-problem-backing-is-easy-fixing-the-side-2026-12-04",
+  "title": "Manchester United's Pochettino Problem: Backing Is Easy, Fixing the Side Is Hard",
+  "body": "Manchester United go into the transfer window facing a string of hard choices, according to Sky Sports [S1]. The eye-catching number is Opta's supercomputer rating their chance of Premier League relegation at 39.4 per cent [S1].\n\nThe manager, Mauricio Pochettino, is expected to be backed in the market as the club try to repair a disappointing start to the season [S2]. Sky's own headline went further, calling the club \"desperate\" [S1]. The hard part is buying players who actually fit the way the team needs to play.\n\nThe recent form is the real warning. In the last five league matches, Manchester United have won none, drawn one and lost four, collecting one point from a sequence of LDLLL [ST1]. They have scored five and conceded sixteen in that spell [ST1]. A side shipping that many goals needs defensive reinforcement far more than it needs a flashy signing.\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If a deal does go through, it will say plenty about where the club believes it is heading, and whether those in charge understand what is broken.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613260/man-utd-transfer-news-calvin-bassey-and-jarrad-branthwaite-among-targets-with-mauricio-pochettino-set-to-be-backed-in-january",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: The big transfer dilemmas facing 'desperate' Man Utd in January window. Manchester United are facing a number of big dilemmas in the January transfer window, with Opta's supercomputer now rating their chances of Premier League relegation at 39.4 per cent.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619591/man-utd-transfer-dilemmas-ahead-of-january-window-that-could-be-decisive-in-premier-league-relegation-battle"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Man Utd expected to back Poch in January transfer window. Manchester United head coach Mauricio Pochettino is expected to be backed in the January transfer window as the club aim to address their disappointing start to the season.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613260/man-utd-transfer-news-calvin-bassey-and-jarrad-branthwaite-among-targets-with-mauricio-pochettino-set-to-be-backed-in-january"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 16 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-04T09:59:02+00:00",
+  "draft_id": "1ca114f221",
+  "story_ids": [
+    "26d4d95adc50"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
