@@ -1,0 +1,45 @@
+{
+  "slug": "real-madrid-s-endrick-exit-talk-is-a-warning-sign-worth-watching-2026-12-04",
+  "title": "Real Madrid's Endrick Exit Talk Is a Warning Sign Worth Watching",
+  "body": "Real Madrid have a restless young forward on their hands, with Endrick reported to have asked to leave while AC Milan are interested [S1]. A player pushing for the exit at this stage is never just gossip. It says something about how he sees his path at the club, and that deserves more than a shrug.\n\nThe same round-up points to a busy winter elsewhere, with Manchester United expecting at least three departures in January and Chelsea set to offer Alex Scott a long-term contract [S1]. Sky Sports adds that JJ Gabriel has announced he is leaving Manchester United, with his \"next chapter\" set to be at Real Madrid [S2]. Real Madrid appear in both stories, pulling in one direction and out in another [S1][S2].\n\nThe material gives no form figures or predictions to lean on, so this is a read on direction rather than a verdict on results. Still, the pattern is clear enough. When a club is shuffling players in and out at the same time, the stories rarely stay separate for long, and the squad feels it.\n\nThe smart money is on patience. The side that keeps its nerve, and sells only when the price and the player's future both make sense, usually comes out ahead.\n\nThat is worth judging with a cool head, not in a rush.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Real Madrid"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613361/jj-gabriel-transfer-news-manchester-united-teenager-announces-departure-from-club-amid-real-madrid-agreement",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Endrick asks to leave Real Madrid - Friday's gossip. Endrick asks to leave Real Madrid amid interest from AC Milan, Manchester United expect at least three departures in January and Chelsea are set to offer Alex Scott a long-term contract.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3kvxxp4k7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: JJ Gabriel says goodbye to Man Utd with Real Madrid move close. JJ Gabriel has announced he is leaving Manchester United as he looks forward to his \"next chapter\" at Real Madrid.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613361/jj-gabriel-transfer-news-manchester-united-teenager-announces-departure-from-club-amid-real-madrid-agreement"
+    }
+  ],
+  "published_at": "2026-12-04T09:59:08+00:00",
+  "draft_id": "7c0d1fd469",
+  "story_ids": [
+    "a809f037bf12"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
