@@ -1,0 +1,75 @@
+{
+  "slug": "manchester-united-v-coventry-city-home-favourites-shaky-defence-2026-12-04",
+  "title": "Manchester United v Coventry City: Home Favourites, Shaky Defence",
+  "body": "Manchester United host Coventry City in the Premier League on 2026-12-05 [F1]. The home side have taken one point from their last five league games [ST1], which is a poor return for a side with their resources.\n\nCoventry arrive on a far better run, with three wins, two defeats and nine points from five [ST2]. Their results read win, loss, win, loss, win [ST2].\n\nThe Touchline Takes Analyst model makes the home side favourites, with a 55% chance of a win, 14% for a draw and 31% for Coventry [M1]. The goals columns complicate that picture. United have scored five and conceded 16 in their last five [ST1], while Coventry have scored nine and conceded nine over the same spell [ST2]. The home attack has been ordinary, but the leaky defence is the real worry.\n\nOn paper the bigger name should carry the day, but the numbers say the back line is where this could go wrong. Expect nerves early and a lot more freedom once the first goal goes in. This is the kind of fixture where one moment of quality settles everything, and the side that finds it first will look like they never had a worry.\n\nThe Touchline Take: back the home side, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Coventry City"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Manchester United v Coventry City, Premier League, 2026-12-05.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Manchester United win 55%, draw 14%, Coventry City win 31%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 16 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 9 goals scored, 9 conceded (sequence WLWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd & Man City in Gusto battle - Friday's gossip. Manchester United and Manchester City are going head-to-head for Chelsea defender Malo Gusto and Leeds United pursue Will Lankshear, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-04T09:59:18+00:00",
+  "draft_id": "26b581f85d",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
