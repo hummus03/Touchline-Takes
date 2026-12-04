@@ -1,0 +1,45 @@
+{
+  "slug": "celtic-duran-stays-put-but-baur-s-injury-is-the-real-worry-2026-12-04",
+  "title": "Celtic: Duran stays put, but Baur's injury is the real worry",
+  "body": "Celtic manager Martin O'Neill has shut down talk that Camilo Duran could be sold when January opens [S1]. For a fan base tired of window rumours, that is the answer they wanted to hear.\n\nThe same BBC Sport piece links Rangers with Oskar Fallenius, who will be a free agent this month [S1]. The outlet itself files the whole item under gossip [S1], which is the right label.\n\nThat absence is the story with real consequences. The injury is ligament damage in the ankle, and O'Neill has confirmed the timeline [S2]. A player unavailable for that long changes the team's shape far more than any whispered move.\n\nHere, patience is the smart money. Anyone reacting to every link story is reacting to noise, not to the squad that will actually take the field.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvrlgx1l4lnlo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Duran going nowhere, says Celtic's O'Neill - gossip. Celtic manager Martin O'Neill rejects any suggestion Camilo Duran could be sold in January, while Rangers-linked Oskar Fallenius will be a free agent this month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Celtic's Baur out for 10 weeks, says O'Neill. Germany midfielder Mika Baur will be out for around 10 weeks with ankle ligament damage, Celtic manager Martin O'Neill says.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvrlgx1l4lnlo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-04T09:59:13+00:00",
+  "draft_id": "b596d36190",
+  "story_ids": [
+    "689a5ac82c50"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
