@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Touchline Takes</title>
+<meta name="description" content="An AI football newsroom that checks every claim against its source. Website and iPhone app, built with Python, LangGraph, Claude and Expo.">
+<meta property="og:title" content="Touchline Takes">
+<meta property="og:description" content="An AI football newsroom that checks every claim against its source. Website and iPhone app.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Touchline Takes: a match report on the website and the iPhone app's Latest screen, in sand and maroon.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Layout: one centred column; videos and gallery widen to the container. Touchline Takes palette. */
+@font-face { font-family: "DM Sans"; src: url("fonts/dm-sans-latin.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: "Yellowtail"; src: url("fonts/yellowtail-latin.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+:root {
+  --page: #efe4d0; --card: #faf4e8; --sand: #e2d1b3; --line: #dccbad;
+  --maroon: #6e1a2a; --ink: #3f121b; --muted: #7a5a52; --gold: #d8a23b; --gold-text: #a3680f; --teal: #1f5a63;
+  --sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --script: "Yellowtail", "Brush Script MT", cursive;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --page: #1c1311; --card: #251a17; --sand: #2f211c; --line: #3a2a24;
+    --maroon: #e08a95; --ink: #f2e4cc; --muted: #b59a8a; --gold: #e0b158; --gold-text: #e0b158; --teal: #5fa3ad; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --page: #1c1311; --card: #251a17; --sand: #2f211c; --line: #3a2a24;
+  --maroon: #e08a95; --ink: #f2e4cc; --muted: #b59a8a; --gold: #e0b158; --gold-text: #e0b158; --teal: #5fa3ad; color-scheme: dark; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; }
+img, video { max-width: 100%; height: auto; display: block; }
+a { color: var(--maroon); text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+section { padding-block: 56px; border-top: 1px solid var(--line); }
+h1, h2, h3 { color: var(--maroon); line-height: 1.15; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); font-weight: 800; letter-spacing: -.01em; }
+h3 { font-size: 1.1rem; font-weight: 800; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--muted); margin: 0 0 10px; }
+.lede { font-size: 1.15rem; max-width: 62ch; margin: 14px 0 0; }
+.script { font-family: var(--script); font-weight: 400; color: var(--gold-text); }
+.muted { color: var(--muted); }
+.small { font-size: .9rem; }
+
+/* Hero */
+.hero { padding-block: 48px 56px; border-top: 0; }
+.wordmark { font-family: var(--script); font-size: clamp(2.6rem, 7vw, 4rem); color: var(--maroon); display: inline-block; line-height: 1.1; padding-bottom: 6px; border-bottom: 4px solid var(--gold); margin: 0 0 22px; }
+.hero h1 { font-size: clamp(2rem, 5.2vw, 3.3rem); font-weight: 800; letter-spacing: -.015em; max-width: 20ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0 34px; }
+.btn { display: inline-block; font-weight: 700; padding: 11px 18px; border-radius: 3px; text-decoration: none; background: var(--gold); color: #2b1a10; }
+.btn.ghost { background: transparent; color: var(--maroon); box-shadow: inset 0 0 0 2px var(--maroon); }
+.frame { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--card); box-shadow: 0 24px 60px -24px rgba(78, 17, 29, .35); }
+.frame video, .frame img { width: 100%; height: auto; }
+.caption { margin: 10px 2px 0; font-size: .9rem; color: var(--muted); }
+
+/* Two-column rows that stack on phones */
+.split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 40px; align-items: center; margin-top: 28px; }
+.split.phone { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+.split > * { min-width: 0; }
+.phone-frame { max-width: 320px; margin: 0 auto; border-radius: 28px; }
+@media (max-width: 820px) { .split, .split.phone { grid-template-columns: 1fr; gap: 24px; } }
+.points { margin: 16px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.points li { padding-left: 22px; position: relative; }
+.points li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; background: var(--gold); border-radius: 10px 0 0 0; }
+.points b { color: var(--maroon); }
+
+/* Pipeline */
+.pipeline { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; counter-reset: step; }
+@media (max-width: 900px) { .pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .pipeline { grid-template-columns: 1fr; } }
+.pipeline li { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--sand); border-radius: 4px; padding: 14px 16px; counter-increment: step; }
+.pipeline li.ai { border-top-color: var(--gold); }
+.pipeline li.ml { border-top-color: var(--teal); }
+.pipeline h3::before { content: counter(step) ". "; color: var(--muted); font-weight: 700; }
+.pipeline p { margin: 6px 0 0; font-size: .93rem; }
+.tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 2px 7px; border-radius: 2px; background: var(--sand); color: var(--ink); margin-top: 8px; }
+.tag.ai { background: var(--gold); color: #2b1a10; } .tag.ml { background: var(--teal); color: #f5ead6; }
+
+/* Numbers */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 26px; }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 16px; }
+.stat b { display: block; font-size: clamp(1.6rem, 4vw, 2.1rem); color: var(--maroon); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat span { font-size: .9rem; color: var(--muted); }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+.gallery.phones { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+@media (max-width: 640px) { .gallery { grid-template-columns: 1fr; } .gallery.phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.gallery figure { margin: 0; min-width: 0; }
+.gallery a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--card); }
+.gallery figcaption { font-size: .85rem; color: var(--muted); margin-top: 6px; }
+
+/* Stack */
+.stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+@media (max-width: 760px) { .stack { grid-template-columns: 1fr; } }
+.stack div { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 16px; }
+.stack p { margin: 6px 0 0; font-size: .95rem; }
+
+footer { border-top: 1px solid var(--line); padding-block: 32px 48px; font-size: .9rem; color: var(--muted); }
+.notes p { max-width: 75ch; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="wrap">
+      <p class="wordmark">Touchline Takes</p>
+      <h1>An AI football newsroom that checks every claim against its source.</h1>
+      <p class="lede">Twice a day it reads the football news, writes original takes with Claude, tests every factual sentence against the source it cites, and sends each draft to a human editor. It runs as a website and an iPhone app.</p>
+      <div class="actions">
+        <a class="btn" href="https://touchlinetakes.com/">Visit the live site</a>
+        <a class="btn ghost" href="https://apps.apple.com/app/id6841189899">iPhone app on the App Store</a>
+        <a class="btn ghost" href="https://github.com/hummus03/Touchline-Takes">Code on GitHub</a>
+      </div>
+      <div class="frame">
+        <video autoplay muted loop playsinline preload="metadata" poster="media/walkthrough-desktop-poster.jpg" aria-label="Walkthrough of the Touchline Takes website: the home page, an article with its sources, the How we check page and a club page.">
+          <source src="media/walkthrough-desktop.mp4" type="video/mp4">
+          <source src="media/walkthrough-desktop.webm" type="video/webm">
+        </video>
+      </div>
+      <p class="caption">The production website, recorded on 4–5 December 2026: home, a match preview with its sources, How we check, and a club page.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">The main feature</p>
+      <h2>Every claim cites its <span class="script">source.</span></h2>
+      <div class="split">
+        <div class="frame">
+          <video autoplay muted loop playsinline preload="metadata" poster="media/feature-sources-poster.jpg" aria-label="Clicking the S1, ST1 and S2 markers in a match report jumps to and highlights the cited source or form table.">
+            <source src="media/feature-sources.mp4" type="video/mp4">
+            <source src="media/feature-sources.webm" type="video/webm">
+          </video>
+        </div>
+        <div>
+          <p>Every sentence with a name or a number is a claim, and it must cite a piece of evidence: a news report (S1), a form table (ST1), a fixture (F1) or a model prediction (M1).</p>
+          <ul class="points">
+            <li><b>Checked before publishing.</b> A rule-based fact-checker tests each claim against what it cites: the names and numbers must be there, a score must match the result and the winner, and a statistic must belong to the right club.</li>
+            <li><b>Cut or rewritten.</b> An unsupported line is cut; a wrong fact sends the draft back to the writer, at most twice.</li>
+            <li><b>Checkable by readers.</b> Each marker links to the source list, which links to the original report.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">iPhone app</p>
+      <h2>Follow your clubs on your <span class="script">phone.</span></h2>
+      <div class="split phone">
+        <div class="frame phone-frame">
+          <video autoplay muted loop playsinline preload="metadata" poster="media/tour-phone-app-poster.jpg" aria-label="The iPhone app: scrolling the Latest feed, opening a take, following Arsenal and Chelsea, and the My clubs feed.">
+            <source src="media/tour-phone-app.mp4" type="video/mp4">
+            <source src="media/tour-phone-app.webm" type="video/webm">
+          </video>
+        </div>
+        <div>
+          <p>A React Native app built with Expo, published on the <a href="https://apps.apple.com/app/id6841189899">App Store</a>. It reads a JSON feed that the website build writes out as static files, so it needs no server of its own.</p>
+          <ul class="points">
+            <li><b>Latest, Clubs and My clubs.</b> Follow a club with a star; My clubs collects its takes and marks new ones.</li>
+            <li><b>Push alerts.</b> Following a club subscribes the phone to that club's Firebase topic, so the project never stores device tokens. Alerts are not shown in these recordings (see the notes below).</li>
+            <li><b>Offline reading.</b> Takes you've opened stay readable without signal.</li>
+          </ul>
+          <p class="small muted">The app recordings and screenshots are the app's own code rendered at iPhone size in a browser, against the same data as the website.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2>Eight agents, one human <span class="script">editor.</span></h2>
+      <p class="lede">A LangGraph state graph runs the agents in order on GitHub Actions, twice a day. Only the Writer uses generative AI; the checks are plain rules, so they don't share the writer's blind spots.</p>
+      <ol class="pipeline">
+        <li><h3>Ingest</h3><p>Pulls the BBC Sport, Guardian and Sky Sports RSS feeds, drops duplicates and sets aside what isn't football news.</p><span class="tag">Rules</span></li>
+        <li><h3>Classifier</h3><p>Tags each story's league, clubs and topic.</p><span class="tag">Rules</span></li>
+        <li><h3>Research</h3><p>Retrieves related past coverage from the newsroom's own archive (RAG over TF-IDF vectors).</p><span class="tag">Rules</span></li>
+        <li class="ml"><h3>Analyst</h3><p>Predicts win, draw or loss with logistic regression on Elo difference and recent form.</p><span class="tag ml">Machine learning</span></li>
+        <li class="ai"><h3>Writer</h3><p>Claude Haiku 5.5 writes an original take from an evidence pack, citing every fact.</p><span class="tag ai">Generative AI</span></li>
+        <li><h3>Fact-checker</h3><p>Tests every claim against the evidence it cites.</p><span class="tag">Rules</span></li>
+        <li><h3>Editor</h3><p>Checks length, tone, the headline, a real opinion, and no copied 10-word runs.</p><span class="tag">Rules</span></li>
+        <li><h3>Publisher</h3><p>Opens a GitHub pull request per draft. Merging it publishes the article.</p><span class="tag">Rules</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">In production</p>
+      <h2>The newsroom's own <span class="script">records.</span></h2>
+      <p class="lede">From the site's How we check page, as built on 4 December 2026 (records since 11 November 2026).</p>
+      <div class="stats">
+        <div class="stat"><b>163</b><span>takes published</span></div>
+        <div class="stat"><b>2,083</b><span>factual claims checked</span></div>
+        <div class="stat"><b>437</b><span>unsupported claims caught</span></div>
+        <div class="stat"><b>$0.32</b><span>total Claude cost (about $0.002 per published take)</span></div>
+      </div>
+      <p class="small muted">The prediction scorecard grades every pre-match prediction against the result and Bet365's odds. At capture it covered only 29 matches, too few to draw conclusions from.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Screenshots</p>
+      <h2>Website</h2>
+      <div class="gallery">
+        <figure><a href="shots/desktop-1-home.jpg"><img src="shots/desktop-1-home.jpg" width="3840" height="2160" loading="lazy" alt="Website home page: a 'Football takes, checked line by line' header, a strip of fact-checking numbers, the latest takes and upcoming fixtures with win, draw and loss probability bars."></a><figcaption>Home</figcaption></figure>
+        <figure><a href="shots/desktop-3-sources.jpg"><img src="shots/desktop-3-sources.jpg" width="3840" height="2160" loading="lazy" alt="A Brentford 2-2 Arsenal match report with source markers on each claim, the 'Touchline Take' verdict box and the Sources and data list."></a><figcaption>A match report with its sources</figcaption></figure>
+        <figure><a href="shots/desktop-4-preview.jpg"><img src="shots/desktop-4-preview.jpg" width="3840" height="2160" loading="lazy" alt="A Chelsea v Liverpool preview that cites the fixture, the prediction model's probabilities and both clubs' form."></a><figcaption>A preview using the prediction model</figcaption></figure>
+        <figure><a href="shots/desktop-5-how-we-check.jpg"><img src="shots/desktop-5-how-we-check.jpg" width="3840" height="2160" loading="lazy" alt="The How we check page with tiles for newsroom runs, items collected, drafts, published articles and fact-checking totals."></a><figcaption>How we check</figcaption></figure>
+        <figure><a href="shots/desktop-6-club.jpg"><img src="shots/desktop-6-club.jpg" width="3840" height="2160" loading="lazy" alt="The Arsenal club page listing its takes, with an upcoming Tottenham v Arsenal fixture and its probabilities."></a><figcaption>A club page</figcaption></figure>
+        <figure><a href="shots/desktop-7-home-dark.jpg"><img src="shots/desktop-7-home-dark.jpg" width="3840" height="2160" loading="lazy" alt="The website home page in dark mode: dark brown background with rose, gold and teal."></a><figcaption>Dark mode</figcaption></figure>
+      </div>
+      <h2 style="margin-top:44px">iPhone app and phone browser</h2>
+      <div class="gallery phones">
+        <figure><a href="shots/phone-app-1-latest.jpg"><img src="shots/phone-app-1-latest.jpg" width="780" height="1688" loading="lazy" alt="App: the Latest tab with the Touchline Takes wordmark and a list of takes."></a><figcaption>App: Latest</figcaption></figure>
+        <figure><a href="shots/phone-app-4-article.jpg"><img src="shots/phone-app-4-article.jpg" width="780" height="1688" loading="lazy" alt="App: the Brentford 2-2 Arsenal take with Follow buttons for both clubs."></a><figcaption>App: a take</figcaption></figure>
+        <figure><a href="shots/phone-app-5-sources.jpg"><img src="shots/phone-app-5-sources.jpg" width="780" height="1688" loading="lazy" alt="App: the end of a take with the verdict box and the Sources and data list."></a><figcaption>App: sources</figcaption></figure>
+        <figure><a href="shots/phone-app-2-clubs.jpg"><img src="shots/phone-app-2-clubs.jpg" width="780" height="1688" loading="lazy" alt="App: the Clubs tab with a search box and Premier League clubs, Arsenal and Chelsea starred."></a><figcaption>App: Clubs</figcaption></figure>
+        <figure><a href="shots/phone-app-3-my-clubs.jpg"><img src="shots/phone-app-3-my-clubs.jpg" width="780" height="1688" loading="lazy" alt="App: My clubs showing takes about Arsenal and Chelsea."></a><figcaption>App: My clubs</figcaption></figure>
+        <figure><a href="shots/phone-site-1-home.jpg"><img src="shots/phone-site-1-home.jpg" width="780" height="1688" loading="lazy" alt="Website on a phone: the home page header with the wordmark and navigation."></a><figcaption>Website on a phone</figcaption></figure>
+        <figure><a href="shots/phone-site-2-article.jpg"><img src="shots/phone-site-2-article.jpg" width="780" height="1688" loading="lazy" alt="Website on a phone: the Brentford 2-2 Arsenal match report."></a><figcaption>A take on a phone</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Tech stack</p>
+      <h2>What it's built <span class="script">with.</span></h2>
+      <div class="stack">
+        <div><h3>Newsroom</h3><p>Python 3.13, LangGraph, the Anthropic API (Claude Haiku 5.5), scikit-learn, pandas, SQLite, feedparser.</p></div>
+        <div><h3>Website and hosting</h3><p>Flask and Jinja templates rendered to a static site on GitHub Pages; GitHub Actions for the twice-daily runs and deploys; review by pull request.</p></div>
+        <div><h3>iPhone app</h3><p>Expo SDK 58, React Native 0.88, Expo Router and TypeScript; Firebase Cloud Messaging for alerts; built with EAS.</p></div>
+      </div>
+      <p class="small muted">Quality checks: 207 automated tests (offline, no network or API keys) and pylint at 10/10.</p>
+    </div>
+  </section>
+
+  <section class="notes" id="credits">
+    <div class="wrap">
+      <p class="eyebrow">Notes and credits</p>
+      <h2>Content and <span class="script">credits.</span></h2>
+      <p><b>Photo credits:</b> none needed. Touchline Takes uses no photos; every image on this page is a screenshot of the running project.</p>
+      <p><b>This is not demo data.</b> The articles in the recordings and screenshots are real takes published on touchlinetakes.com, captured on 4–5 December 2026. The website captures come from a production build of the site; the app captures are the app's own code rendered at iPhone size in a browser, reading the same data.</p>
+      <p><b>Sources:</b> the takes cite and link to reports by BBC Sport, The Guardian and Sky Sports, which belong to their publishers. Results and odds are from Football-Data.co.uk; fixtures from football-data.org. Touchline Takes is independent and not affiliated with any club, league or news organisation.</p>
+      <p><b>Not shown:</b> push alerts (they need a real iPhone and can't run in a browser) and the live newsroom run (the news feeds aren't reachable from the machine that made these recordings). The optional VGG16 photo tagger is switched off in production.</p>
+      <p><b>Fonts:</b> DM Sans (SIL Open Font License 1.1) and Yellowtail (Apache License 2.0).</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><a href="https://touchlinetakes.com/">touchlinetakes.com</a> · <a href="https://apps.apple.com/app/id6841189899">App Store</a> · <a href="https://github.com/hummus03/Touchline-Takes">GitHub</a></p>
+  </div>
+</footer>
+<script>
+  // Respect reduced motion: pause the autoplaying videos and show their controls instead.
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+</script>
+</body>
+</html>
