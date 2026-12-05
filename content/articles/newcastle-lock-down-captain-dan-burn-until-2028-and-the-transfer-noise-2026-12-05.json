@@ -1,0 +1,45 @@
+{
+  "slug": "newcastle-lock-down-captain-dan-burn-until-2028-and-the-transfer-noise-2026-12-05",
+  "title": "Newcastle lock down captain Dan Burn until 2028, and the transfer noise can wait",
+  "body": "Newcastle United have moved to keep their captain for the long haul, with Dan Burn agreeing a new contract that runs until the summer of 2028 [S1]. The BBC's report frames it as a transfer story, and it is a reminder that not every deal on the wire is about someone arriving [S1]. Burn is the name at the centre of it, and the club's captain is the player being tied down [S1].\n\nAcross the last five league matches, Newcastle have collected eight points from two wins and two draws, with one defeat along the way [ST1]. They have scored six and conceded five, and the sequence reads LDDWW, so the run began with a loss [ST1]. Those numbers point to a side that is steady rather than spectacular, and steady is a fine place to build from [ST1].\n\nThe louder the rumour mill gets, the more care every claim deserves. Talk is cheap until the paperwork is signed, and a club that secures its own leader before the noise starts is showing it knows what it needs.\n\nThe Touchline Take: a signed contract beats a hundred whispers, so judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Burn extends Newcastle deal until summer of 2028. Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 5 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T16:28:22+00:00",
+  "draft_id": "64c07893ad",
+  "story_ids": [
+    "4ff88b3ffa12"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
