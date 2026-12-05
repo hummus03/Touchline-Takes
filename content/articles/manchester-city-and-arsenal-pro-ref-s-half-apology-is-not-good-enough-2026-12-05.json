@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-and-arsenal-pro-ref-s-half-apology-is-not-good-enough-2026-12-05",
+  "title": "Manchester City and Arsenal: Pro Ref's half-apology is not good enough",
+  "body": "Manchester City have been given a half-apology and nothing more [S1]. Pro Ref has admitted that the VAR's decision not to send a possible handball by Arsenal's Viktor Gyökeres to an on-field review was wrong, but it has refused to say sorry [S1].\n\nThe incident came in second-half stoppage time with the score 2-2, when Gyökeres blocked a goal-bound header from Josko Gvardiol [S1]. The VAR was Darren England, and the body that oversees elite refereeing called his call a subjective one rather than apologising for it [S1]. Enzo Maresca wants an apology for the sake of \"the entire world\", after the club listed five alleged mistakes from the draw [S2]. Forest and Sunderland have also voiced unhappiness over Pro Ref decisions [S1].\n\nThe form guide sharpens the frustration. Over their last five league games, City have won one, drawn two and lost two, collecting five points [ST1]. Arsenal have taken nine points from the same run, with two wins, three draws and no defeats [ST2]. A side sliding like that needs clean decisions, not private letters.\n\nWhatever the technology, they deserve decisions that are consistent and explained in public. One more weekend, one more refereeing row, and still no clarity.\n\nThe Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Pro Ref tells Manchester City penalty claim at Arsenal should have been reviewed. No apology to City in relation to their five complaints. Forest unhappy; Sunderland ‘sad’ over Pro Ref decisions. Pro Ref has told Manchester City the video assistant referee decision not to recommend an on-field review after a potential handball offence by Arsenal’s Viktor Gyökeres on ­Sunday was wrong. The body that oversees elite ­refereeing in English football acknowledged the error as part of a private response to a ­letter from City, but did not apologise for what was a subjective decision by the VAR, Darren England. Gyökeres blocked a goal-bound Josko Gvardiol header in second-half stoppage time with the score 2-2 .",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/03/pro-ref-manchester-city-penalty-claim-reviewed-gyokeres-var"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Manchester City need Pro Ref apology for sake of ‘entire world’, claims Maresca. City manager points to ‘something strange’ at Arsenal. He urges Cherki to ‘work properly’ after dropping him. Enzo Maresca has called on Pro Ref to apologise to Manchester City for the sake of “the entire world” after the club alleged the officials made five mistakes in the draw at Arsenal on Sunday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/01/manchester-city-pro-ref-apology-entire-world-enzo-maresca-arsenal"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 7 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 7 goals scored, 5 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T01:54:43+00:00",
+  "draft_id": "c691cd509a",
+  "story_ids": [
+    "49658d081ed6"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
