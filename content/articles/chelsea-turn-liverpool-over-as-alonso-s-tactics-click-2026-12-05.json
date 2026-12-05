@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-turn-liverpool-over-as-alonso-s-tactics-click-2026-12-05",
+  "title": "Chelsea Turn Liverpool Over as Alonso's Tactics Click",
+  "body": "Chelsea beat Liverpool in a commanding win, and the match swung further their way when Barcola was sent off [S1]. Liverpool were left with a lot of ground to make up, and the result was a timely reminder of how quickly a game can turn [S1].\n\nThe tactical credit goes to Xabi Alonso, who pushed Moisés Caicedo back into midfield and paired Josh Acheampong alongside Levi Colwill in central defence [S1]. Those calls gave Chelsea purpose and quality, while Liverpool looked ragged and their hopes of challenging Arsenal at the top were exposed [S1]. The win also followed a dramatic late comeback against Crystal Palace, where Estevao scored the winner in stoppage time, and Sky Sports asked whether that night could be a turning point for the club and its manager [S2]. Alonso, usually so reserved on the touchline, could not hide his delight that night [S2].\n\nThe form table is the sceptic's best friend. Chelsea have taken six points from their last five league games, with two wins, three defeats, seven goals scored and nine conceded [ST1]. Liverpool have taken ten points from their last five, with three wins, a draw, a defeat, ten scored and four conceded [ST2]. Those figures show a side that has been stumbling and a side that has been steady.\n\nHere is the opinion. One big performance does not make a revival, and anyone rushing to crown this side should slow down.\n\nThe Touchline Take: a sharp performance, but the proof will come in the games still to be played.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Chelsea make Liverpool pay after Barcola sees red in dominant victory. Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him deliver his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point. Where has this version of Chelsea been? Alonso was spot on with every tactical call, not least the decision to push Moisés Caicedo back into midfield and put Josh Acheampong next to Levi Colwill in central defence, and the result was his side’s purpose and quality making a mockery of a ragged Liverpool’s hopes of challenging Arsenal’s supremacy at the top of the table.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Could late win over Palace be turning point for Chelsea and Alonso?. Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaround against Crystal Palace.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 7 goals scored, 9 conceded (sequence WLLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 4 conceded (sequence LWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T16:28:36+00:00",
+  "draft_id": "367322c15f",
+  "story_ids": [
+    "248fcd74abb0"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
