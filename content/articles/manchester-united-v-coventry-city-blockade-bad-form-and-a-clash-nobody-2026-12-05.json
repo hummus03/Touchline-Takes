@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-united-v-coventry-city-blockade-bad-form-and-a-clash-nobody-2026-12-05",
+  "title": "Manchester United v Coventry City: Blockade, Bad Form and a Clash Nobody Planned",
+  "body": "Manchester United's game against Coventry City on Saturday is going ahead, even though fans blocked players from leaving the club's Carrington training ground [S1]. The kick-off has been moved to 16:35 after the blockade [S1].\n\nPolice attended the protest, and they have said it passed peacefully [S2]. BBC Sport gave the policing its own story, which tells you this row has spilled well beyond the training ground [S2]. That kind of coverage is what happens when a dispute at the training ground becomes public property.\n\nThe form guide makes the picture harder to ignore. Manchester United have no wins in their last five league games, with one draw and four defeats, taking one point from a sequence of LDLLL [ST1]. They have scored five and conceded 16 across that run [ST1]. Coventry City have won three of their last five, with two defeats, a run of WLWLW that has brought nine points [ST2]. They have scored and conceded nine apiece in that spell [ST2].\n\nThose are not the numbers of a side that can afford distractions. A team in a slump needs calm, focus and a settled dressing room, and a protest outside the gates offers none of those. Whatever the rights and wrongs of the fans' anger, the people who pay the price are the players trying to prepare for a match. The side that has been losing has to answer on the pitch, and it has to do it while carrying more noise than usual.\n\nThe Touchline Take: one to keep an eye on, and not only for the scoreline.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Coventry City"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd v Coventry to kick off at 16:35 after fans blockade training ground. Manchester United's game against Coventry City on Saturday is to take place on Saturday, despite a protest from fans blocking players from leaving the Old Trafford club's Carrington training ground.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Police at Man Utd training ground over fan protest. Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 16 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 9 goals scored, 9 conceded (sequence WLWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T16:28:29+00:00",
+  "draft_id": "71a2253548",
+  "story_ids": [
+    "f6e0002225af"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
