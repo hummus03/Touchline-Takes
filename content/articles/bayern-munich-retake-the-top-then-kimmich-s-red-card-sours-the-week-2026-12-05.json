@@ -1,0 +1,45 @@
+{
+  "slug": "bayern-munich-retake-the-top-then-kimmich-s-red-card-sours-the-week-2026-12-05",
+  "title": "Bayern Munich Retake the Top, Then Kimmich's Red Card Sours the Week",
+  "body": "Bayern Munich returned to the top of the Bundesliga with a narrow win over Paderborn, and the story behind the scoreline is worth a closer look [S1].\n\nThird-choice goalkeeper Sven Ulreich was named man of the match in that 1-0 win, making a rare start [S1]. Midweek, the side had also beaten Hertha Berlin 6-1 in the German Cup, a result that ended Hertha's three-match run without a win in all competitions [S1].\n\nThe mood shifted quickly. Bayern could only draw 0-0 at Hamburg, and captain Joshua Kimmich was shown a red card before half-time after pulling an opponent's hair [S2]. It was their second draw in two league games, leaving them a point behind Borussia Dortmund, who host Bayer Leverkusen on Sunday [S2]. Elsewhere, Schalke were hammered 8-1 at Paderborn [S2], a reminder of how quickly fortunes turn in this league.\n\nHere is the pundit's view. A squad that can win a cup tie and a league match with its reserves has genuine depth, and that counts for a lot. But losing composure in a goalless draw is a different problem, and no amount of rotation fixes a discipline issue at the top level.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Serie A",
+  "teams": [
+    "Bayern Munich"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat. Olise strike helps Bayern reclaim top spot in Bundesliga. Pobega earns Bologna 1-0 win against Roma in Serie A. Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper Sven Ulreich delivering a man-of- the-match performance on a ⁠rare start. They also built on their 6-1 midweek German Cup win ⁠against Hertha Berlin, which had ended a three-match winless run in ​all competitions, and returned to ‌the top of the ‌table on 26 points.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week. Munich captain sent off in 0-0 at Hamburg. Lazio beat Torino to maintain Serie A title charge. Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
+    }
+  ],
+  "published_at": "2026-12-05T01:54:47+00:00",
+  "draft_id": "d5c54e9c1e",
+  "story_ids": [
+    "4c2b33dbd6bf"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
