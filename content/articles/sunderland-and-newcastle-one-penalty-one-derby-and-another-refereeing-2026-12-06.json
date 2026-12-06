@@ -1,0 +1,65 @@
+{
+  "slug": "sunderland-and-newcastle-one-penalty-one-derby-and-another-refereeing-2026-12-06",
+  "title": "Sunderland and Newcastle: one penalty, one derby, and another refereeing question",
+  "body": "Trai Hume's first-half spot-kick was the difference in the Tyne-Wear derby, as Sunderland beat Newcastle, who were down to ten men [S1]. The visitors stretched their recent unbeaten run in the process [S1].\n\nThe wider context makes it sharper. They were also playing with ten men in that game [S2]. Two matches, two dismissals' worth of talking points, and both clubs now have reasons to demand clear answers.\n\nThe form table explains why every call matters. Sunderland's last five league games brought one win, one draw and three defeats, with four points, three goals scored and seven conceded [ST1]. Newcastle's last five produced two wins, two draws and one defeat, with eight points, six goals scored and five conceded [ST2]. One side is clawing for air, the other has a steadier base, so a single decision can tip a season's mood.\n\nWhatever the technology or the rulebook, supporters deserve decisions that are consistent and explained. A penalty that settles a derby should not vanish into silence and shrugs. Fans have watched similar incidents judged differently from one week to the next, and that erodes trust faster than any scoreline.\n\nThe Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Sunderland",
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Hume penalty sees Sunderland beat 10-man Newcastle again. Trai Hume's first-half penalty was enough to hand struggling Sunderland a 1-0 win at 10-man Newcastle United as the visitors continued their impressive recent unbeaten run in the Tyne-Wear derby.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Maddison scores direct from a corner as Spurs win at 10-man Sunderland. James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 3 goals scored, 7 conceded (sequence LWDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 5 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-06T16:28:42+00:00",
+  "draft_id": "d21a1638db",
+  "story_ids": [
+    "786712aa4f44"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
