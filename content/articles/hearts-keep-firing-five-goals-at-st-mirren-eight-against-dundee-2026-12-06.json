@@ -1,0 +1,45 @@
+{
+  "slug": "hearts-keep-firing-five-goals-at-st-mirren-eight-against-dundee-2026-12-06",
+  "title": "Hearts Keep Firing: Five Goals at St Mirren, Eight Against Dundee",
+  "body": "Hearts kept their momentum going with a 5-0 win at St Mirren, a result that keeps them in the Scottish Premiership title conversation [S1]. The bigger statement came against Dundee, who were beaten 8-0 by Hearts [S2]. Dundee were already a man short when the rout began [S2].\n\nThe scorers spread the damage around. Sabah Kerjota and Pierre Landry Kaboré each scored twice, while Claudio Braga, Sabri Guendouz, Stuart Findlay and an own goal from Ryan Finnigan completed the thrashing [S2]. It also ended a run of three defeats in a row [S2]. Wouter Vrancken described the result as the best performance of his spell at Tynecastle [S2].\n\nForm like this is hard to dismiss as a fluke. Two heavy wins in quick succession suggest a side that has found its rhythm and is scoring freely across different kinds of game [S1][S2]. The question now is whether that attacking purpose holds when the opposition does not fold.\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. Still, the most interesting part is not the goals but the response to a bad run. A side that bounces back this emphatically is showing something about its mentality, and that matters more than any tactical blueprint. The manager will be delighted, and he should be, because this is the kind of performance that changes a dressing room.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Hearts"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/scottish-premiership-roundup-celtic-sweep-st-mirren-aside-to-strengthen-grip-at-top",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Hearts stretch winning run with rampant win at St Mirren. Hearts continued their superb scoring form to stay in the Scottish Premiership title hunt with a 5-0 thrashing of St Mirren.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/st-mirren-vs-hearts/report/558434"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Scottish Premiership roundup: Dundee left reeling after 8-0 mauling by Hearts. Steven Pressley: ‘I’m embarrassed … I apologise’ Celtic 4-1 St Mirren; Rangers 2-1 Motherwell. Wouter Vrancken said Hearts ’ remarkable 8-0 demolition of 10-man Dundee was his team’s best performance since he took charge at Tynecastle. Sabah Kerjota and Pierre Landry Kaboré both scored twice with Claudio Braga, Sabri Guendouz, Stuart Findlay and a Ryan Finnigan own goal completing the rout. Vrancken was naturally delighted that his players had ended a run of three defeats in a row in such spectacular style.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/scottish-premiership-roundup-celtic-sweep-st-mirren-aside-to-strengthen-grip-at-top"
+    }
+  ],
+  "published_at": "2026-12-06T01:02:41+00:00",
+  "draft_id": "7b3c8164b7",
+  "story_ids": [
+    "b621317b6935"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
