@@ -1,0 +1,65 @@
+{
+  "slug": "everton-2-2-fulham-late-tete-header-leaves-home-fans-booing-2026-12-06",
+  "title": "Everton 2-2 Fulham: Late Tete Header Leaves Home Fans Booing",
+  "body": "Fulham levelled late at Everton, and Kenny Tete's header earned them a 2-2 draw [S1]. The home support were left disgruntled, and the boos at the final whistle made that plain [S1].\n\nIt was not the only recent story around the club. That result halted Liverpool's winning momentum [S2], so Everton's stock has risen in the wider conversation even as this result stung at home.\n\nThe form numbers tell a more mixed story. Everton have collected 7 points from their last five league games, with two wins, one draw and two defeats, scoring six and conceding eight [ST1]. Fulham have taken 4 points from four draws and one defeat in the same span, scoring five and conceding six [ST2].\n\nHere is the pundit's view: a late equaliser conceded at home is the kind of blow that sours a dressing room. The crowd's reaction was not hysteria, it was frustration with a side that keeps giving away points when it should be holding on. The manager needs to answer that with more than apologies, because a home crowd that starts booing in the eightieth minute is already losing patience.\n\nThe Touchline Take: one to keep an eye on, because the late goals are starting to tell their own story.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Everton",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-fulham/report/559578",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Boos at Everton as Fulham level late through Tete. Kenny Tete's late header earned Fulham a 2-2 draw at Everton to leave the home support disgruntled at Hill Dickinson Stadium.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-fulham/report/559578"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Liverpool held by Everton in lively derby as Szoboszlai scores stunner. Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 6 goals scored, 8 conceded (sequence WWLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 4 draws, 1 defeat, 4 points, 5 goals scored, 6 conceded (sequence DDDLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-06T16:28:48+00:00",
+  "draft_id": "19ba30f8ac",
+  "story_ids": [
+    "799b8f392449"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
