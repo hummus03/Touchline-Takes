@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-3-0-liverpool-chelsea-put-their-stamp-on-alonso-s-project-2026-12-05",
+  "title": "Chelsea 3-0 Liverpool: Chelsea Put Their Stamp on Alonso's Project",
+  "body": "Chelsea beat Liverpool 3-0 at home, and Liverpool were down to ten after Barcola was sent off [S1]. A man light or not, that was a beating delivered with authority, and the scoreline makes it hard to argue about who wanted it more.\n\nThe win gave Chelsea back-to-back Premier League home victories under Xabi Alonso [S1]. Sky Sports has already put the project under the microscope, ten league games in [S2].\n\nThe form guide only partly backs that up. Chelsea have taken 6 points from their last five league games, with 2 wins, 3 defeats, and 9 conceded [ST1]. Liverpool have 10 points from their last five, with 3 wins, 1 draw, 1 defeat, and only 4 conceded [ST2]. One side's recent sequence reads like a team still searching for its spine. The other's reads like a team that knows exactly who it is. Those are very different problems to fix.\n\nThis was the kind of game that tells you more about character than tactics. Results like this shape a season far more than any press conference ever will.\n\nThe Touchline Take: Chelsea earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13612519/chelsea-ten-things-weve-learnt-about-xabi-alonsos-blues-after-10-premier-league-games",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Chelsea thrash Liverpool after Barcola is sent off. Chelsea thrashed 10-man Liverpool 3-0 as they made it back-to-back Premier League home wins under Xabi Alonso for the first time in style.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Consistently inconsistent? Ten things we've learnt about Alonso's Chelsea so far. Xabi Alonso's Chelsea project is 10 Premier League games in. Here's what we've learnt so far...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13612519/chelsea-ten-things-weve-learnt-about-xabi-alonsos-blues-after-10-premier-league-games"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 7 goals scored, 9 conceded (sequence WLLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 4 conceded (sequence LWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T16:28:14+00:00",
+  "draft_id": "2585fb8adf",
+  "story_ids": [
+    "de9fa09f4479"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
