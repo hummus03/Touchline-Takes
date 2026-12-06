@@ -1,0 +1,82 @@
+{
+  "slug": "ipswich-v-newcastle-preview-form-and-model-point-toward-the-away-side-2026-12-06",
+  "title": "Ipswich v Newcastle Preview: Form and Model Point Toward the Away Side",
+  "body": "Ipswich host Newcastle in the Premier League on 2026-12-12 [F1], and the home side arrive with a poor recent run. Their last five league games have brought 0 wins, 2 draws and 3 defeats, 2 points, 5 goals scored and 10 conceded [ST1].\n\nTheir last five league games have produced 2 wins, 2 draws and 1 defeat, 8 points, 6 goals scored and 5 conceded [ST2]. The last meeting, on 2025-04-26, ended Newcastle 3-0 Ipswich [ST3]. It is a reminder that the club's week has not been all bad news.\n\nThe Touchline Takes Analyst model gives Ipswich a 15% chance of winning, a 27% chance of a draw and Newcastle 58% [M1]. Those numbers make the visitors the clear favourites, and the recent results back that up. The side on the road have been the more reliable performers, while the home side have leaked goals at a worrying rate.\n\nForm matters, but big games have a habit of ignoring the spreadsheet. A team on a losing run can still produce one sharp attack that changes the mood entirely. This is the kind of fixture where one moment of quality settles everything, and the side with the better touch in the final third will likely walk away with the points. The better team on paper does not always win the day, but it usually gets the first chance to prove it.\n\nThe Touchline Take: back the away side on the numbers, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich",
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrlg3dgyp50o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Ipswich v Newcastle, Premier League, 2026-12-12.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Ipswich win 15%, draw 27%, Newcastle win 58%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 5 goals scored, 10 conceded (sequence DLLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 5 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2025-04-26, Newcastle 3-0 Ipswich.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: McAteer 'intelligence' earns praise from Ipswich boss. Ipswich Town boss David Wright praised the football intelligence of Wales international Mary McAteer following her first goal for the club.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrlg3dgyp50o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-06T16:28:58+00:00",
+  "draft_id": "211d048ca3",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 0
+}
