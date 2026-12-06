@@ -1,0 +1,45 @@
+{
+  "slug": "celtic-hold-firm-on-hassan-as-ashour-rumours-swirl-2026-12-06",
+  "title": "Celtic Hold Firm on Hassan as Ashour Rumours Swirl",
+  "body": "Celtic have been linked with two transfer stories, and BBC Sport has labelled both as gossip rather than confirmed business [S1][S2]. The first says the club is not considering a sale of Hassan [S1]. The second says Celtic are considering a move for midfielder Ashour, the Egypt midfielder in question [S2].\n\nThe Hassan line comes with a note that the club is not ready to write off a summer signing [S1]. The same report says a Barcelona exit for a Rangers-linked teenager seems unlikely [S1].\n\nThere are no form figures or predictions in the evidence, so nothing hard can be weighed here beyond the reports themselves. Everything on the table is unconfirmed chatter, and that should shape how much weight anyone gives it.\n\nIf the side really is keeping its hands off a sale, that says it values what it already has over a quick windfall. A squad in that position should back its own judgement rather than chase every name in a rumour column.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Celtic not considering Hassan sale - gossip. Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Celtic consider move for midfielder Ashour - gossip. Celtic linked with Egypt midfielder as Rangers prepare to offload striker...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-06T16:28:36+00:00",
+  "draft_id": "172fae6664",
+  "story_ids": [
+    "ba7ffe79952a"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
