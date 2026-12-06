@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-s-sham-contract-judgment-lands-with-the-appeal-still-t-2026-12-06",
+  "title": "Manchester City's sham-contract judgment lands with the appeal still to come",
+  "body": "Manchester City are under fresh scrutiny after the Premier League published the full commission judgment on Sunday afternoon, following a long legal fight over whether it would be released [S1].\n\nThe document says senior people inside the club knew about a disguised funding scheme, and it describes that knowledge as reaching the \"highest level\" [S1]. Al-Mubarak and Soriano are named as people who knew about the sham contracts [S1]. The owner, Sheikh Mansour, is not among those judged to have known [S1]. The original September finding covered more than 100 breaches of financial rules [S1].\n\nCity deny all charges and have called the ruling unsafe, pointing to \"clear material errors\" [S1]. The appeal will be heard over the next few weeks [S1]. Meanwhile, Kevin de Bruyne has said his feelings for the club and its owners will \"never change\", despite the guilty finding [S2].\n\nOn the pitch, the picture is more mixed. Across their last five league matches, City have won one, drawn two and lost two, collecting 5 points from 6 goals scored and 7 conceded [ST1]. That is not a collapse, but it is not the kind of run that quiets a crowd when the off-field noise is this loud.\n\nThe club will call the judgment flawed and may fight every line of it. But a published document with names in it does not vanish because an appeal has been lodged. The appeal is the real test, and the question of who knew will follow this team all season.\n\nThe Touchline Take: one to keep an eye on, because the appeal may shape the season more than the table does.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxq6e9vlp39jo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment. Document says ‘highest level’ at club knew about the scheme. City: ruling contain ‘clear material errors, of law, principle and fact’ The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding scheme – but not the owner, Sheikh Mansour. The Premier League published the commission’s full 958-page judgment on Sunday afternoon after a lengthy legal wrangle with City, who deny all charges and immediately released a statement saying the ruling contained “clear material errors, of law, principle and fact, and is unsafe”. City have launched an appeal , which will be heard over the next few weeks.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: De Bruyne's feelings for Man City will 'never change'. Kevin de Bruyne says he has \"love\" for Manchester City's owners and his feelings for the club will \"never change\" despite being found guilty of breaching the Premier League's financial rules.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxq6e9vlp39jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 7 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-06T16:28:53+00:00",
+  "draft_id": "e720795b29",
+  "story_ids": [
+    "8d9c90ed07f0"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
