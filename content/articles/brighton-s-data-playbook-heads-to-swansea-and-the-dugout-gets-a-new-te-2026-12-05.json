@@ -1,0 +1,45 @@
+{
+  "slug": "brighton-s-data-playbook-heads-to-swansea-and-the-dugout-gets-a-new-te-2026-12-05",
+  "title": "Brighton's data playbook heads to Swansea, and the dugout gets a new test",
+  "body": "Swansea have turned to a Brighton-inspired data company to help them find their next head coach, Freyr Alexandersson [S1]. The club has since let him introduce himself, and it has explained how that data work shaped the choice [S1].\n\nThat explanation is the real story.\n\nTheir last five league results read two wins, a draw and two defeats, seven points from the sequence WWLLD, with three goals scored and three conceded [ST1]. That is a side treading water rather than surging. A data model can deliver steady returns, but it does not guarantee fireworks.\n\nEvery board loves a fresh start, and every fan just wants a plan that survives a bad month. The sack is the easiest lever to pull and the hardest to get right. A data-led hire promises rigour, but rigour only counts when the first hard result lands and nobody panics.\n\nThe Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: How Brighton-style data helped Swans hire new boss. Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 3 goals scored, 3 conceded (sequence WWLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-05T01:54:38+00:00",
+  "draft_id": "591792ff2b",
+  "story_ids": [
+    "ce5b95038936"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
