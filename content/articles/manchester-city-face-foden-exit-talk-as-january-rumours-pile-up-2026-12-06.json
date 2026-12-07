@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-face-foden-exit-talk-as-january-rumours-pile-up-2026-12-06",
+  "title": "Manchester City face Foden exit talk as January rumours pile up",
+  "body": "Manchester City could be about to lose Phil Foden, with reports suggesting he might leave in January [S1]. Nothing has been agreed, and the story is still at the rumour stage [S1].\n\nThe same BBC Sport round-up says AC Milan want Manchester United captain Bruno Fernandes [S1] and that several Premier League sides are interested in Jobe Bellingham [S1]. A separate BBC Sport piece describes a tug-of-war between Manchester United and Manchester City over Chelsea defender Malo Gusto [S2]. That is a lot of names in circulation, and most of these stories will fizzle out.\n\nThe recent results explain why the nerves are showing. In their last five league matches, Manchester City have won one, drawn two and lost two, collecting five points from six goals scored and seven conceded [ST1]. A side that is conceding more than it scores cannot afford to treat its attacking talent as spare parts. Those numbers argue for caution, not a fire sale.\n\nIf a key player does leave, it tells you plenty about the direction the hierarchy has chosen. The real test is what comes back in, and whether the squad ends up stronger or simply thinner.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Foden might leave Man City - Sunday's gossip. Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd & Man City in Gusto battle - Friday's gossip. Manchester United and Manchester City are going head-to-head for Chelsea defender Malo Gusto and Leeds United pursue Will Lankshear, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 7 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-06T01:02:51+00:00",
+  "draft_id": "978e045b38",
+  "story_ids": [
+    "04a21e7580c4"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
