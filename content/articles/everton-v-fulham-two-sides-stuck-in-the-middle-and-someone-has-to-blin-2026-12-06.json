@@ -1,0 +1,82 @@
+{
+  "slug": "everton-v-fulham-two-sides-stuck-in-the-middle-and-someone-has-to-blin-2026-12-06",
+  "title": "Everton v Fulham: Two Sides Stuck in the Middle, and Someone Has to Blink",
+  "body": "Everton host Fulham in the Premier League on 2026-12-06 [F1]. On the form sheet, neither side is in a hurry to sprint clear of the pack, which makes this a fixture where small margins matter.\n\nThe last meeting was on 2026-02-07, when Fulham lost 1-2 to Everton [ST3]. BBC Sport reports that Manchester United are targeting Fulham's Calvin Bassey, with Brentford's Nathan Collins also mentioned in the same gossip column [S1].\n\nThe numbers tell a more specific story. Everton have 7 points from their last five league games, with 2 wins, 1 draw and 2 defeats, having scored 6 and conceded 8 [ST1]. Fulham have 4 points from the same run, with no wins, 4 draws and 1 defeat, having scored 5 and conceded 6 [ST2]. Our model makes Fulham the narrow favourite at 36%, with Everton on 34% and a draw on 29% [M1].\n\nThis is the kind of fixture where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in.\n\nThe Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Everton",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyegvq86w8o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Everton v Fulham, Premier League, 2026-12-06.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Everton win 34%, draw 29%, Fulham win 36%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 6 goals scored, 8 conceded (sequence WWLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 4 draws, 1 defeat, 4 points, 5 goals scored, 6 conceded (sequence DDDLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-02-07, Fulham 1-2 Everton.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd target Fulham's Bassey - Monday's gossip. Manchester United target Fulham's Calvin Bassey and Brentford's Nathan Collins, AC Milan want Real Madrid's Endrick on loan, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyegvq86w8o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-06T01:03:01+00:00",
+  "draft_id": "741a288be8",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
