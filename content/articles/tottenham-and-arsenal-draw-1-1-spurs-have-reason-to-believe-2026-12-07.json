@@ -1,0 +1,64 @@
+{
+  "slug": "tottenham-and-arsenal-draw-1-1-spurs-have-reason-to-believe-2026-12-07",
+  "title": "Tottenham and Arsenal Draw 1-1: Spurs Have Reason to Believe",
+  "body": "Tottenham and Arsenal played out a 1-1 Premier League draw on Sunday [S1][S2]. On paper it looks like a share of the spoils and nothing more, but the mood around it says more than the scoreline does.\n\nMatch of the Day pundit Danny Murphy said the performance was encouraging for the players and the fans [S1]. The wider coverage has been asking whether they can push for the Champions League [S1]. The player ratings focused on Tonali's all-action display and the lack of a Havertz threat [S2].\n\nTottenham's last five league games have brought three wins, a draw and a defeat, with seven goals scored and two conceded [ST1]. Arsenal's run has been two wins and three draws with no defeats, but they have also conceded five in those matches [ST2].\n\nThat is the real story. They have been hard to break down, while the other side have been unbeaten yet leaky at the back.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Champions League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: 'We know what they're capable of now' - can Spurs push for Champions League?. Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings. How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 7 goals scored, 2 conceded (sequence WLWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 7 goals scored, 5 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T01:18:01+00:00",
+  "draft_id": "0ce9330166",
+  "story_ids": [
+    "80f8a255c8bd"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
