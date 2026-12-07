@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-face-verdict-fallout-as-form-wobbles-2026-12-07",
+  "title": "Manchester City Face Verdict Fallout as Form Wobbles",
+  "body": "The Premier League has published the full 958-page decision on Manchester City, the document from an independent commission that weighed more than 100 charges over breaches of its financial rules [S1]. It came out on Sunday afternoon, after a lengthy legal wrangle between the league and the club [S2].\n\nThe commission found City guilty of more than 100 breaches back in September [S2]. It concluded that at least eight senior figures knew they were running a disguised funding scheme, while the owner, Sheikh Mansour, was not among them [S2]. City deny all charges and called the ruling unsafe, pointing to \"clear material errors, of law, principle and fact\" [S2]. A related Guardian report focused on two named figures who, according to the judgment, knew the contracts were shams [S2].\n\nThe football side is not in a comfortable place either. In our results feed, City have won one, drawn two and lost two of their last five league games, collecting five points from six goals scored and seven conceded [ST1]. The run reads LLDDW [ST1]. That is a side struggling to turn control into points, and it arrives just as the off-field story demands the most attention.\n\nLet us be clear about why this matters beyond the scoreboard. When a judgment points at a group of senior people rather than one distant owner, the question stops being about a single name and becomes about who ran the operation and who signed off on it. The objections the club raises deserve a proper hearing, but they do not erase what the document says.\n\nThe Touchline Take: one to keep an eye on as the season unfolds, because the verdict and the form line are now tangled together.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: ‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches. The 958-page document of the commission considering the charges brought against City has shed more light on its findings. On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an independent judicial commission considering more than 100 charges brought against Manchester City for breaching the competition’s financial rules.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: City: ruling contain ‘clear material errors, of law, principle and fact’ The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding scheme – but not the owner, Sheikh Mansour. The Premier League published the commission’s full 958-page judgment on Sunday afternoon after a lengthy legal wrangle with City, who deny all charges and immediately released a statement saying the ruling contained “clear material errors, of law, principle and fact, and is unsafe”.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 7 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T01:18:06+00:00",
+  "draft_id": "1524e1ac83",
+  "story_ids": [
+    "49a7148442b9"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
