@@ -1,0 +1,65 @@
+{
+  "slug": "everton-2-2-fulham-hosts-booed-after-tete-rescue-2026-12-07",
+  "title": "Everton 2-2 Fulham: Hosts Booed After Tete Rescue",
+  "body": "Fulham salvaged a 2-2 draw at Everton, with Kenny Tete's late header earning the point [S2]. The home supporters did not hide their frustration at the final whistle [S1].\n\nEverton had controlled large parts of the contest, yet Fulham twice hauled themselves level [S1]. Two soft goals conceded and a lack of nerve let a winning position slip away [S1].\n\nDavid Moyes shot a frosty look at the South Stand at Hill Dickinson Stadium, with Andy Burnham watching on [S1].\n\nThe form guide shows why nobody is settled. Fulham have collected 4 points from their last five league games, with no wins, 4 draws and 1 defeat, scoring 5 and conceding 6 [ST1]. Everton have 7 points from the same number of matches, with 2 wins, 1 draw and 2 defeats, scoring 6 and conceding 8 [ST2]. Results like this shape a season far more than any press conference ever will. A point earned from behind can feel like a loss to the side that expected more, and that feeling sticks in a dressing room.\n\nThe Touchline Take: the side that kept fighting back earned its point, but the anger from the stands shows that the other side knows it let one go.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Fulham",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-fulham/report/559578",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Fulham come from behind twice for battling point as boos ring out at Everton. David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp. Boos greeted the final whistle plus Moyes’s decision to replace the tiring Tyler Dibling and Hayden Hackney moments after Fulham had levelled for the second time. The Everton manager did not appreciate the disapproval, as his pointed reaction demonstrated, which came with Andy Burnham looking on.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Boos at Everton as Fulham level late through Tete. Kenny Tete's late header earned Fulham a 2-2 draw at Everton to leave the home support disgruntled at Hill Dickinson Stadium.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-fulham/report/559578"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 4 draws, 1 defeat, 4 points, 5 goals scored, 6 conceded (sequence DDDLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 6 goals scored, 8 conceded (sequence WWLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T01:17:50+00:00",
+  "draft_id": "3740e892bd",
+  "story_ids": [
+    "d851e6d6cbea"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
