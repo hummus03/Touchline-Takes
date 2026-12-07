@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-united-face-chelsea-away-in-fa-cup-third-round-test-2026-12-07",
+  "title": "Manchester United Face Chelsea Away in FA Cup Third Round Test",
+  "body": "Manchester United have been drawn away to Chelsea in the FA Cup third round [S1][S2]. It is one of six all-Premier League ties in that round [S1].\n\nSky Sports also reported the draw, framing it as a trip to Chelsea [S2]. A cup away day against a fellow top-flight side always carries an edge, and this one has the feel of a real examination rather than a routine third-round outing.\n\nThe form guide makes the examination sharper. In our Football-Data.co.uk results, United have won none of their last five league games, drawn one and lost four, with five goals scored and 16 conceded [ST1]. Chelsea have won two of their last five league games, lost three, and scored seven while conceding nine [ST2]. Neither side is in great shape, but the gap in defensive record is hard to ignore. The side travelling in are shipping goals at a worrying rate, while the hosts have at least found the net more often and won more recently.\n\nThe manager's job is to make the tie about one game, not a run of poor results. The side needs to look organised first and dangerous second, because the defensive numbers say the basics are where it has been going wrong.\n\nThe Touchline Take: this draw is a bigger test than the headline suggests, and it is one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd drawn away to Chelsea in FA Cup third round. Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Man Utd face trip to Chelsea in FA Cup third round. Manchester United have been drawn against Chelsea in the FA Cup third round.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 16 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 7 goals scored, 9 conceded (sequence WLLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T20:52:16+00:00",
+  "draft_id": "23292e6652",
+  "story_ids": [
+    "15ef852e7b28"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
