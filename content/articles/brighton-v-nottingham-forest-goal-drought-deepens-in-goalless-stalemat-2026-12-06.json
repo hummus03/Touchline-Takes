@@ -1,0 +1,65 @@
+{
+  "slug": "brighton-v-nottingham-forest-goal-drought-deepens-in-goalless-stalemat-2026-12-06",
+  "title": "Brighton v Nottingham Forest: Goal Drought Deepens in Goalless Stalemate",
+  "body": "Brighton and Nottingham Forest shared a point after a goalless draw at the City Ground [S1].\n\nIt was also their fourth match in a row without a goal [S2]. Maxim De Cuyper hit the woodwork and then failed to convert a chance that should have been far simpler [S2]. The result meant Brighton missed the chance to climb to second, and any early talk of a title push took another knock [S2]. Their start to the season was electric and free-scoring, but the goals and points have since dried up [S2].\n\nOver their last five league matches, Brighton have collected seven points from three goals scored and three conceded [ST1]. Forest have the same seven points from the same five games, but they have scored seven and conceded eight [ST2]. Both sides are treading water, but the damage is being done in different places.\n\nThere is no hiding from a goalless afternoon, and this one will be picked apart all week. It was the kind of game that tells you more about character than tactics. The side with the ball needed a finisher, and the side without it needed a bit of luck. Neither got enough of either.\n\nThe Touchline Take: file this one under unfinished business, because a team that cannot find the net will keep dropping points it should be collecting.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Brighton",
+    "Nottingham Forest"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/nottingham-forest-brighton-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Brighton held at Forest and now four PL games without a win. Nottingham Forest and Brighton had to settle for a point apiece after an entertaining goalless draw at the City Ground.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-brighton-and-hove-albion/report/559582"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Brighton’s dip goes on as De Cuyper fails to break Nottingham Forest deadlock. Brighton’s Premier League dip continued with a stalemate at Nottingham Forest. After an electric – and freescoring – start to the season, the points and goals have dried up for Fabian Hürzeler’s side. The City Ground draw was their fourth match without a goal and any optimistic hopes of a title challenge took another hit. Maxim De Cuyper struck a post and missed an open goal as Brighton missed out on the chance to go second.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/nottingham-forest-brighton-premier-league-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 3 goals scored, 3 conceded (sequence WWLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 7 goals scored, 8 conceded (sequence LWLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-06T01:02:47+00:00",
+  "draft_id": "428335ae61",
+  "story_ids": [
+    "8be798da421d"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
