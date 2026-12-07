@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-s-ruling-puts-the-regulator-s-reach-on-trial-2026-12-07",
+  "title": "Manchester City's Ruling Puts the Regulator's Reach on Trial",
+  "body": "Manchester City are under fresh scrutiny now that the full written reasons behind their financial verdict are out, and the document runs to 958 pages [S1]. For a club already fighting its corner, that is a lot of paper to be picked apart.\n\nThe independent commission found the club in breach of more than 100 financial rules back in September [S2]. The fuller reasoning goes further: at least eight senior figures knew a disguised funding scheme was in place, and Al-Mubarak and Soriano are named as having known about the sham contracts [S2]. The club disputes the ruling and says it contains serious errors of law, principle and fact [S2].\n\nThe owner is the interesting exception. The evidence says there was no proof that Sheikh Mansour knew of the wrongdoing [S1], and Barney Ronay's Guardian column treats that gap as the real story, arguing it shows where the regulator's powers run out [S1].\n\nThe form guide offers no comfort either. Over the last five league matches the sequence reads LLDDW, with one win, two draws, two defeats, five points, six scored and seven conceded [ST1]. A side that is shipping goals and scoring sparingly does not need a boardroom storm on top of it.\n\nThe bigger issue is the rulebook. If a remote owner can stay clear while his lieutenants run a scheme, the system has a hole that goes well beyond one club. Fans deserve straight answers, not polished statements.\n\nThe Touchline Take: one to keep an eye on, because the regulator's credibility matters far more than any single result.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay. There was no evidence Sheikh Mansour was aware of the club’s misdeeds, but does this remote and unknowable person sound like a fit owner of a football club? Wake up babe. New Manchester City 958-page judgment just dropped. How are you enjoying it so far? Does this new gatefold double album (Unredacted’s Version) hit the spot? Is the content as crisp and moreish as the last? Perhaps not. There is a strong sense of old material being remastered and repackaged. As ever, in the current in-between days, perhaps the most interesting aspect is the public response to the publication of the independent panel’s written reasons for its guilty verdict on Manchester City’s financial charges.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment. Document says ‘highest level’ at club knew about the scheme. City: ruling contain ‘clear material errors, of law, principle and fact’ The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding scheme – but not the owner, Sheikh Mansour.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 7 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T20:52:10+00:00",
+  "draft_id": "62d863e49f",
+  "story_ids": [
+    "2d6e72ad50dd"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
