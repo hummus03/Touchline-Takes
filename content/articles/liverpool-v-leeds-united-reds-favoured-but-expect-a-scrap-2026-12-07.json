@@ -1,0 +1,82 @@
+{
+  "slug": "liverpool-v-leeds-united-reds-favoured-but-expect-a-scrap-2026-12-07",
+  "title": "Liverpool v Leeds United: Reds Favoured, but Expect a Scrap",
+  "body": "Liverpool host Leeds United in the Premier League on 2026-12-12 [F1], and the visitors arrive with a rise in profile that has them sixth in the table [S1]. Leeds fans are now talking about Europe, which would have sounded fanciful not long ago [S1].\n\nThe BBC's piece on Daniel Farke asks how the club went from jeers to European dreams, and it is the right question to ask [S1]. A side that has rebuilt belief this quickly deserves respect, not a quiet write-off. The last meeting between the two, on 2026-01-01, ended goalless [ST3].\n\nLiverpool have won three of their last five league matches, drawn one and lost one, collecting 10 points from 10 goals scored and 4 conceded [ST1]. Leeds have won three and lost two, with 9 points, 8 scored and 5 conceded [ST2]. The Touchline Takes Analyst model makes Liverpool 52% to win, the draw 29% and Leeds 19% [M1].\n\nThose numbers lean towards the home side having the steadier profile, though the gap is narrower than the percentages suggest. The visitors have shown they can grind out results, so they will not fold easily. This is the kind of fixture where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in, because whoever scores first gets the licence to play.\n\nThe Touchline Take: back Liverpool [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Leeds United"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Liverpool v Leeds United, Premier League, 2026-12-12.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Liverpool win 52%, draw 29%, Leeds United win 19%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 4 conceded (sequence LWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 8 goals scored, 5 conceded (sequence LWWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-01-01, Liverpool 0-0 Leeds United.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: From jeers to European dreams - how Farke transformed Leeds. Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-07T01:18:12+00:00",
+  "draft_id": "46e88b56fd",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
