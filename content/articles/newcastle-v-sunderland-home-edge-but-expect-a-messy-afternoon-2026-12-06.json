@@ -1,0 +1,82 @@
+{
+  "slug": "newcastle-v-sunderland-home-edge-but-expect-a-messy-afternoon-2026-12-06",
+  "title": "Newcastle v Sunderland: home edge, but expect a messy afternoon",
+  "body": "Newcastle host Sunderland in the Premier League on 2026-12-06 [F1]. The home side arrive off a frantic 2-2 draw in which they ended Arsenal's four-game winning league run [S1].\n\nThe last meeting in our Football-Data.co.uk results finished Newcastle 1-2 Sunderland, on 2026-03-22 [ST3]. That is a reminder that the visitors have won here before, so nobody should treat this as a formality.\n\nThe form numbers lean one way. Newcastle have taken 8 points from their last five league games, scoring 6 and conceding 5 [ST1]. Sunderland have taken 4 points from five, scoring 3 and conceding 7 [ST2]. Our model's highest percentage goes to the home win at 47%, with the draw on 33% and the away win on 20% [M1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. My bet is that nerves dominate the first half hour, and the moment someone scores, the game opens up and both sides start taking risks they had been avoiding. The team that scores first gets to choose whether to sit deep or keep attacking, and that choice will shape the rest of the match.\n\nThe home side look the safer bet on paper, but the visitors have the kind of shape that punishes carelessness. If the hosts get ahead early and relax, that is exactly the opening a side like this wants. The manager who keeps his players focused on the whole ninety minutes will be the one who sees this through.\n\nThe Touchline Take: back the home side, and do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Newcastle",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-arsenal/report/559552",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Newcastle v Sunderland, Premier League, 2026-12-06.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Newcastle win 47%, draw 33%, Sunderland win 20%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 5 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 3 goals scored, 7 conceded (sequence LWDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-03-22, Newcastle 1-2 Sunderland.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Arsenal's winning run ended by Newcastle in thrilling draw. Arsenal's four-game winning Premier League run without conceding was ended by Newcastle in a frantic 2-2 draw.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-arsenal/report/559552"
+    }
+  ],
+  "published_at": "2026-12-06T01:02:56+00:00",
+  "draft_id": "cc85aae1e8",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
