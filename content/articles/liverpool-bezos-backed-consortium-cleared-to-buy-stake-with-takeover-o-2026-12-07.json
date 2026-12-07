@@ -1,0 +1,57 @@
+{
+  "slug": "liverpool-bezos-backed-consortium-cleared-to-buy-stake-with-takeover-o-2026-12-07",
+  "title": "Liverpool: Bezos-backed consortium cleared to buy stake, with takeover option",
+  "body": "Liverpool's ownership picture just shifted, as a consortium including Amazon founder Jeff Bezos has been cleared to buy a minority stake in the club [S1]. The stake is worth 38%, and it comes with an option to move to a full takeover in 12 months' time [S1]. Fenway Sports Group still holds the majority [S1].\n\nAmit Bhatia framed it simply: \"We look forward to supporting FSG\" [S1].\n\nThe form guide adds some useful colour. Across their last five league matches, Liverpool have taken 10 points from three wins, one draw and one defeat, scoring 10 and conceding 4 [ST1]. The run reads LWWDW [ST1]. That is a side with momentum, which gives the boardroom story less room to become a distraction.\n\nThe percentage is the sideshow here. The real leverage is the option to go all the way, and anyone treating this as a quiet bit of paperwork is missing the point.\n\nThe Touchline Take: one to watch, because the question is who holds the keys once that option is on the table.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool. Deal gives new investors an option for full takeover. Amit Bhatia: ‘We look forward to supporting FSG’ A consortium that includes the Amazon founder Jeff Bezos has been given the green light to purchase a minority stake in Liverpool, paving the way for a full takeover in 12 months’ time. The Independent Football Regulator and the Premier League confirmed the investment, which was first announced in August, had been ratified, and the move will see 1892 Holdings take a 38% share in the club. Fenway Sports Group (FSG) remains the majority shareholder, but many see this moment as the beginning of its exit strategy.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Bezos consortium wins approval to buy Liverpool stake. A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 4 conceded (sequence LWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T20:52:28+00:00",
+  "draft_id": "aaa2c7f96f",
+  "story_ids": [
+    "237cffbc5a1c"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
