@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-s-nusa-and-kroupi-links-are-a-test-of-patience-not-panic-2026-12-07",
+  "title": "Arsenal's Nusa and Kroupi links are a test of patience, not panic",
+  "body": "Arsenal are back in the gossip columns, with Eli Junior Kroupi and Antonio Nusa both on their radar [S1].\n\nThe price is the eye-catcher. Arsenal could have to pay £66m to RB Leipzig for Nusa [S2]. The same BBC Sport round-up also reported Real Betis rejecting a Chelsea bid for Jose Morante [S2], and Bayern Munich are leading the race for Phil Foden [S1]. Every club in the league is spending, and the noise makes it easy to forget what a sensible deal looks like.\n\nThe results give the side a reason to stay calm. Over their last five league matches, Arsenal have won two, drawn three and lost none, collecting nine points [ST1]. They have scored seven and conceded five, with the run reading WWDDD [ST1]. A team that has not lost in that spell has no need to panic-buy.\n\nThe fee on the table is the real test. If a deal of that size goes through, it says plenty about where the club thinks it is heading. The question will not be how exciting the announcement looks, but whether the player fits the system and improves the team on the pitch.\n\nThe Touchline Take: judge the business when the window shuts, not on the gossip column.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kgn532gxo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Kroupi on Arsenal's radar - Monday's gossip. Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal target Nusa could cost £66m - Sunday's gossip. Arsenal could have to pay £66m for RB Leipzig's Antonio Nusa, Real Betis reject Chelsea's bid for Jose Morante, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kgn532gxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 7 goals scored, 5 conceded (sequence WWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-07T01:17:55+00:00",
+  "draft_id": "e0bb4888b0",
+  "story_ids": [
+    "bd20b71009d5"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
