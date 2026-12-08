@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-s-financial-appeal-the-league-owes-everyone-a-clear-an-2026-12-08",
+  "title": "Manchester City's financial appeal: the league owes everyone a clear answer",
+  "body": "Manchester City are preparing to challenge the Premier League's charges, which allege more than 100 breaches of financial rules [S2]. Sky Sports reports that the appeal will be heard before Christmas, and that the club's legal team will push for a complete acquittal [S1].\n\nThis is a heavyweight case, and the stakes go well beyond one club's accounts. BBC Sport has set out the club's defence in detail, presenting it as a case the club believes cannot be refuted [S2]. The charges concern financial regulation, not match decisions [S2], but the public reaction will be just as loud.\n\nForm offers a sharper picture of the mood. In their last five league matches, City have won one, drawn three and lost one, collecting six points while scoring seven and conceding seven [ST1]. The sequence reads LDDWD [ST1]. A run like that does not suggest a side running away with anything, and when results are this flat, off-field noise hits harder.\n\nThe bigger problem is how these cases are communicated. What grates is the sense that rules are applied unevenly or explained in scraps. Whatever the eventual verdict, fans deserve a process they can follow and a belief that every club is treated the same.\n\nThe Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: How Man City plan to appeal verdicts. Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Manchester City say their defence is irrefutable - this is their argument. BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 7 goals scored, 7 conceded (sequence LDDWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-08T19:38:15+00:00",
+  "draft_id": "3d384f5a12",
+  "story_ids": [
+    "cdc2e1425c69"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
