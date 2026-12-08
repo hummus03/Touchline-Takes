@@ -1,0 +1,45 @@
+{
+  "slug": "haaland-s-barcelona-dream-meets-arsenal-s-drawing-habit-2026-12-08",
+  "title": "Haaland's Barcelona Dream Meets Arsenal's Drawing Habit",
+  "body": "Erling Haaland has reportedly set his heart on a move to Barcelona, according to BBC Sport's transfer gossip roundup. [S1] The same column says Arsenal and Brighton are eyeing AC Milan's Alphadjo Cisse. [S1]\n\nThe Haaland story is a wish, not a deal, and the source files it under Tuesday's gossip rather than confirmed news. [S1] Arsenal's own league form adds a sharper edge to the chatter. Over their last five league matches they have won once, drawn four times and lost none, collecting seven points. [ST1] They have scored seven and conceded six in that spell. [ST1]\n\nThe sequence reads WDDDD, one win followed by four stalemates. [ST1] Draws feel safe in the moment, but a run like that makes any big-money signing look like a patch rather than a plan. The side needs to turn points into a settled identity before anyone starts pricing up a replacement.\n\nThe smart money is on patience: rushed deals rarely age well, and a player's stated preference is the opening move in a negotiation, not the final whistle. Anyone shouting about a transfer before the medical, the fee and the contract are all done is selling tickets to a show that may never open.\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Barcelona"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Haaland wants to join Barcelona - Tuesday's gossip. Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 7 goals scored, 6 conceded (sequence WDDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-08T19:38:09+00:00",
+  "draft_id": "2fdda3ec49",
+  "story_ids": [
+    "48cf963166a3"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
