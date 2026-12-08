@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-tie-declan-rice-down-to-2031-and-the-big-money-question-follow-2026-12-08",
+  "title": "Arsenal tie Declan Rice down to 2031 and the big-money question follows",
+  "body": "Arsenal have secured Declan Rice's future until 2031, with the Premier League champions also holding an option for a further 12 months [S1].\n\nThe pay is the headline. The new terms are believed to top £300,000 a week and would put Rice level with Bukayo Saka as the club's highest earner [S1]. Rice arrived from West Ham in July 2023 in a record £105m move, and he has become one of the most influential figures under Mikel Arteta [S1][S2]. He also won his 82nd England cap in the win over Spain [S2]. A separate Guardian report says Jurriën Timber has agreed a fresh extension too [S2].\n\nThe recent form gives some context. Arsenal's last five league matches have brought one win and four draws with no defeats, giving 7 points from 7 goals scored and 6 conceded [ST1]. That is a team that is hard to beat but not yet tearing teams apart, and it makes the stability of the squad matter even more.\n\nStill, this is the sort of move that tells you more about intent than about any single result.\n\nThe Touchline Take: Talk is cheap until the paperwork is signed, and here the paperwork is done, so judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Declan Rice commits long-term future to Arsenal by signing contract to 2031. New deal worth more than £300,000 a week. Rice matches Saka as Arsenal’s highest-paid player. Declan Rice has committed his long-term future to Arsenal after signing a lucrative new contract that will keep him at the Emirates until 2031, with the Premier League champions holding an option for another 12 months. Securing the England international’s future has been a major priority for Arsenal; the 27-year-old has become one of the most influential figures in Mikel Arteta’s squad since arriving from West Ham United for £105m in July 2023. Rice’s new deal is understood to be worth more than £300,000 a week and will see him match Bukayo Saka as the north London club’s highest-paid player.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Declan Rice agrees new Arsenal contract making him club’s joint highest-paid player. Deal will run to 2031 and worth about £300,000 a week. Jurriën Timber also agrees fresh contract extension. Declan Rice has agreed a new five-year contract at Arsenal, with the England midfielder poised to match Bukayo Saka’s status as the highest-paid player at the Premier League champions. Representatives for Rice, who won his 82nd cap in England’s thrilling win over Spain on Sunday, have been in talks for months about extending the deal he signed in 2023 after a record £105m move from West Ham.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/17/declan-rice-new-arsenal-contract-jurrien-timber"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 7 goals scored, 6 conceded (sequence WDDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-08T19:38:03+00:00",
+  "draft_id": "04d0982870",
+  "story_ids": [
+    "5876be8c34c0"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
