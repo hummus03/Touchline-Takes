@@ -1,0 +1,45 @@
+{
+  "slug": "rangers-cameron-recall-chatter-is-noise-until-the-ink-dries-2026-12-09",
+  "title": "Rangers: Cameron recall chatter is noise until the ink dries",
+  "body": "Rangers are back in the gossip column, with Dundee United reportedly readying for a possible recall of Cameron to Rangers [S1]. Until a deal is signed, this is a whisper, not a transfer, and it should be treated that way.\n\nThe same BBC Sport piece says Dundee United are considering a possible January exit for the player [S1]. It also features a former Celtic boss giving his view on transfers, and a St Johnstone attacker being backed [S1]. Those names add colour, but they don't add up to a contract.\n\nElsewhere, Celtic moved back to the top after beating St Johnstone 5-1 at Celtic Park [S2]. The breakthrough came only in the 53rd minute, via an own goal from Matty Foulds [S2]. Camilo Durán then scored from the spot after Foulds conceded the penalty five minutes later [S2]. Hearts also scored five against St Mirren to stay in the chase [S2], and Dundee United and Dundee both won late on [S2].\n\nNeither piece offers form figures or predictions for the transfer story [S1][S2], so there is nothing solid to hang a bold forecast on. The weekend's lesson is clear enough: a table can flip in days, and a side that looks settled can crack once the pressure builds.\n\nThe smart money is on patience: rushed deals rarely age well.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Dundee United prepare for possible Cameron recall to Rangers - gossip. Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Scottish Premiership: Celtic take over at the top after demolition of St Johnstone. Hearts put five past St Mirren to maintain challenge. Dundee United and Dundee win at the death. Celtic stormed back to the top of the Premiership with a 5-1 thrashing of St Johnstone at Celtic Park. Celtic struggled to break down a dogged defence until the 53rd minute when Matty Foulds scored an own goal and Camilo Durán netted a penalty Foulds conceded five minutes later.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts"
+    }
+  ],
+  "published_at": "2026-12-09T22:33:50+00:00",
+  "draft_id": "b5bb794d03",
+  "story_ids": [
+    "7e5cd9f0a692"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
