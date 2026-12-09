@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-fans-choose-peaceful-protest-over-carrington-showdow-2026-12-08",
+  "title": "Manchester United fans choose peaceful protest over Carrington showdown",
+  "body": "One fan group has ruled out demonstrating at the Carrington training ground on Tuesday evening, ahead of the Leipzig game [S1].\n\nThe group, RetroReds1878, says it will keep campaigning against the club's ownership, but only through peaceful protest [S1]. Police have said an earlier protest at the same training ground passed peacefully [S2]. That is the tone the group is aiming for: loud enough to be heard, disciplined enough to give nobody an excuse.\n\nThe backdrop is not comfortable. Across the last five league matches, United have picked up one win, one draw and three defeats, collecting 4 points while scoring 8 and conceding 15, with a sequence of DLLLW [ST1]. Results like that would sour any dressing room, and they explain why the protest question has become louder than it might have been in calmer times.\n\nA group that can keep fighting without turning up in a way that hands headlines to the other side stays taken seriously. The ownership argument is not going away, and it will be stronger for being credible rather than chaotic.\n\nThe Touchline Take: one to keep an eye on as the season unfolds, because the anger is still there even when the placards are not.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd fan group rules out protest before Leipzig game. Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Police at Man Utd training ground over fan protest. Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 8 goals scored, 15 conceded (sequence DLLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-08T19:38:20+00:00",
+  "draft_id": "f3bfb77771",
+  "story_ids": [
+    "3f1f136d1bc3"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
