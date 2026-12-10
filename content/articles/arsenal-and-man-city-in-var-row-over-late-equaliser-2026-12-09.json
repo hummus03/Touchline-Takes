@@ -1,0 +1,65 @@
+{
+  "slug": "arsenal-and-man-city-in-var-row-over-late-equaliser-2026-12-09",
+  "title": "Arsenal and Man City in VAR Row Over Late Equaliser",
+  "body": "The KMI Panel says the goal should have been disallowed for a foul on City's goalkeeper, and it lists the strike among the VAR errors it has identified [S1].\n\nThe complaint has not stayed on the pitch. Manchester City have written to Pro Ref, the referees' body, asking for an explanation of five incidents from Sunday's draw [S2]. BBC Sport covered both the panel's verdict and City's letter, so the questions have travelled well beyond the stadium [S1][S2].\n\nThe form guide shows why both camps are so edgy. Arsenal have 7 points from their last five league matches, with one win, four draws, no defeats and a WDDDD sequence [ST1]. City have 6 points from their last five, with one win, three draws, one defeat and an LDDWD sequence [ST2]. Arsenal have scored 7 and conceded 6 in that spell [ST1], while City have scored 7 and conceded 7 [ST2]. When a run is built on draws rather than wins, one contested call can swing a whole month.\n\nHere is the take. One more weekend, one more refereeing row, and still no clarity for supporters. Every row like this sells, but the people paying to watch deserve better than guesswork and press releases. The officials have the tools to explain themselves quickly, and they should use them.\n\nThe Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal equaliser v Man City among VAR errors - Premier League panel. Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man City contact Pro Ref over five incidents in Arsenal draw. Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x019reje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 7 goals scored, 6 conceded (sequence WDDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 7 goals scored, 7 conceded (sequence LDDWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-09T22:33:55+00:00",
+  "draft_id": "efa0990745",
+  "story_ids": [
+    "be8c07e6597d"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
