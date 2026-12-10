@@ -1,0 +1,46 @@
+{
+  "slug": "burnley-and-southampton-share-the-spoils-as-amdouni-snatches-a-late-po-2026-12-09",
+  "title": "Burnley and Southampton Share the Spoils as Amdouni Snatches a Late Point",
+  "body": "Burnley rescued a point against Southampton in the last moment of stoppage time, with Zeki Amdouni stabbing home the equaliser to make it 1-1 [S1]. The goal also stretched Burnley's unbeaten run to three matches [S1]. A late leveller like that keeps a season alive, even when it doesn't feel like a win.\n\nThe timing is what makes it sting for the other side. The equaliser came with the last touch of the match, so the whole contest turned on the final seconds [S1]. Southampton, meanwhile, arrived with momentum from their previous outing, a 2-0 win over second-bottom Derby, with Cyle Larin back in action [S2].\n\nThat win also extended Southampton's unbeaten home run in the Championship to 18 games [S2]. That is a serious home record, and it makes a stoppage-time equaliser feel like a dent in something bigger. The numbers suggest a side built to hold leads, so dropping points late is the kind of habit that needs fixing quickly.\n\nResults like this shape a season far more than any press conference ever will. The side that grabbed a late equaliser will walk off with belief, while the side that had to chase it will spend the week replaying the moment in their heads. That is the sort of afternoon that changes the mood around a dressing room.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Burnley",
+    "Southampton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-burnley/report/560737",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-derby-county/report/560685",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Burnley strike in stoppage-time to hold Southampton. Zeki Amdouni stabbed home an equaliser with the last touch of the match as Burnley drew 1-1 with Southampton and extended their unbeaten run to three matches.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-burnley/report/560737"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Southampton see off Derby to return to winning ways. Cyle Larin returned to action with a bang as Southampton extended their unbeaten run at home in the Championship to 18 games with a 2-0 victory over second-bottom Derby.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-derby-county/report/560685"
+    }
+  ],
+  "published_at": "2026-12-09T22:33:44+00:00",
+  "draft_id": "8ae170d75d",
+  "story_ids": [
+    "97bc8845c3ff"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
