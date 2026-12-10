@@ -1,0 +1,57 @@
+{
+  "slug": "liverpool-let-anfield-lead-slip-as-porto-snatch-late-win-2026-12-09",
+  "title": "Liverpool Let Anfield Lead Slip as Porto Snatch Late Win",
+  "body": "They had the game in hand and let it go. Liverpool led at Anfield with little over 10 minutes left [S2], then Pepê struck in the 80th minute and substitute Borja Sainz in the 89th to give Porto a 2-1 win [S1].\n\nThe wider picture makes it worse. Florian Wirtz had just scored his eighth goal in nine matches for club and country, a return that had kept Liverpool on course for a top-eight finish [S1]. Porto's victory was their first on English soil after 26 attempts [S1]. Sky Sports framed the result as a stunning late comeback [S2]. Andoni Iraola now has a second straight defeat to explain, and that is what has cost Liverpool their hold on automatic qualification [S1].\n\nThe league form shows why the collapse matters. Over their last five league matches Liverpool have won three, drawn one and lost one, collecting 10 points from 10 goals scored and six conceded [ST1]. That is a side with real attacking punch and a defence that has mostly held. It is also a side whose momentum can be broken in a single evening, and the defeats now sit alongside the wins as evidence of the same problem.\n\nThis was the kind of game that tells you more about character than about tactics. Anyone can list a line-up or a system after the fact. What matters is how a team responds when a lead slips and the pressure arrives in the final ten minutes, and that response is harder to fake than any formation. Results like this shape a season far more than any press conference will.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Champions League",
+  "teams": [
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Sainz stuns Liverpool as Porto earn late Champions League win on night for Jota. Porto may have needed a slice of luck to create a slice of history at Anfield, but that will be of no consolation to Andoni Iraola after Liverpool suffered a second defeat in succession to squander their hold on automatic qualification in the Champions League. Florian Wirtz’s eighth goal in nine matches for club and country looked set to keep Liverpool on course for a top-eight finish in the group but a stunning late fightback by Porto resulted in their first victory on English soil after 26 attempts. Pepê and the substitute Borja Sainz struck in the 80th and 89th minutes respectively to give Francesco Farioli’s team a memorable night at Anfield.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/09/liverpool-porto-champions-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Liverpool stunned at Anfield as Porto complete late comeback win. Liverpool suffered a late collapse as they were beaten 2-1 by Porto at Anfield despite leading the game with little over 10 minutes to go.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-fc-porto/report/577700"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 6 conceded (sequence WWDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-09T22:33:38+00:00",
+  "draft_id": "5647a5dfb0",
+  "story_ids": [
+    "f4261e04a9e3"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
