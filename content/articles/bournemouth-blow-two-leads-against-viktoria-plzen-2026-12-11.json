@@ -1,0 +1,57 @@
+{
+  "slug": "bournemouth-blow-two-leads-against-viktoria-plzen-2026-12-11",
+  "title": "Bournemouth Blow Two Leads Against Viktoria Plzen",
+  "body": "Bournemouth led twice and still lost, 3-2 to Viktoria Plzen, who came from behind to take the points [S1]. The Cherries were chasing something no side has managed: winning their first six games in a European competition [S2]. They were close, and then they were not.\n\nKroupi and Amine Adli had given them the lead twice [S2]. Kroupi's goal was his first of the season, but it ended up in a defeat that was also their first in the Europa League [S2].\n\nThe league form gives some context. In their last five league games Bournemouth have won three, drawn one and lost one, collecting 10 points from six goals scored and four conceded [ST1]. That is a side that can score and win. The four goals they let in are the part of the record that deserves a hard look this week.\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. Still, this was the kind of game that says more about character than tactics.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Europa League",
+  "teams": [
+    "Bournemouth"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Plzen stun Bournemouth in thriller. Bournemouth surrendered the lead twice as Europa League visitors Viktoria Plzen came from behind to win 3-2.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/bournemouth-vs-fc-viktoria-plzen/report/577836"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Europa League: Bournemouth stunned by Viktoria Plzen, Juventus go top. Cherries lose 100% record; Juve rout Hapoel Be’er Sheva. Celtic come back to beat Omonia; Palace draw in Poland. Eli Junior Kroupi scored his first goal of the season but Bournemouth suffered their first Europa League defeat as they lost 3-2 to Viktoria Plzen . Bournemouth were aiming to become the first team to win their first six games in a European competition and looked on course after Kroupi and Amine Adli had twice given them the lead.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Bournemouth last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 6 goals scored, 4 conceded (sequence WWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-11T00:20:13+00:00",
+  "draft_id": "0f527c0fa0",
+  "story_ids": [
+    "b345700a3782"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
