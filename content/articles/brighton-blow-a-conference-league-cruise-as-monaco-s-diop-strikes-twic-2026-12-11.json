@@ -1,0 +1,57 @@
+{
+  "slug": "brighton-blow-a-conference-league-cruise-as-monaco-s-diop-strikes-twic-2026-12-11",
+  "title": "Brighton Blow a Conference League Cruise as Monaco's Diop Strikes Twice",
+  "body": "Brighton were cruising, with goals from Ibrahim Osman and Yasin Ayari putting them in control and a Conference League knockout place within reach with a game to spare [S1]. Then Monaco's substitute, Edan Diop, scored twice in three minutes and turned the night upside down [S1]. That is the kind of collapse that stings long after the final whistle.\n\nFabian Hürzeler watched the lead slip away and later admitted his side had thrown the win away [S1]. The result is a reminder that, even while flying high in the Premier League, a first major trophy in the club's 125th anniversary year is far from guaranteed [S1]. The Guardian has been asking whether they can mount a genuine title tilt, pointing to smart analytics, a young manager and carefully chosen players [S2].\n\nThe recent league form backs up the frustration. Across their last five league matches they have one win, two draws and two defeats, collecting five points while scoring two and conceding three [ST1].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Hürzeler admits Brighton ‘threw the win away’ after Diop double rescues Monaco. Our time is now,” was the message that greeted the Brighton supporters on giant screens as they arrived for a top-of-the table encounter. The pre-match video featured a fired-up Fatboy Slim speaking over a stirring montage that climaxed with the artist also known as Norman Cook delivering the line: “We’ve waited long enough.” But having been cruising towards a victory that would have virtually assured their place in the knockout stages of the Conference League with a game to spare courtesy of goals from Ibrahim Osman and Yasin Ayari, Fabian Hürzeler watched on in horror as the substitute Monaco’s Edan Diop scored twice in three minutes to spoil the party. It was a reminder that while they may be flying high in the Premier League, bringing home a first major trophy in the year Brighton celebrated their 125th anniversary is by no means guaranteed.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/10/brighton-monaco-conference-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Brighton are rocking the Premier League elite. But can they mount a title tilt?. A combination of smart analytics, a young manager and players hand-picked for their particular skills has the Seagulls flying high. They lined up in sky‑blue shirts, white shorts. A combined value of £327m. Enzo Fernández, Ayyoub Bouaddi and Elliot Anderson were starting their first match together in Manchester City’s midfield. But it was a Brighton midfielder who made the game’s first decisive contribution. Yasin Ayari slotted the ball home.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/21/brighton-rocking-premier-league-elite-title-challenge"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 3 conceded (sequence WLLDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-11T00:20:07+00:00",
+  "draft_id": "670bb2d68f",
+  "story_ids": [
+    "37dba811d2ac"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
