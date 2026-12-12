@@ -1,0 +1,65 @@
+{
+  "slug": "liverpool-v-leeds-united-the-touchline-take-2026-12-12",
+  "title": "Liverpool v Leeds United: the Touchline Take",
+  "body": "Leeds United and Liverpool drew 0-0, as reported by Sky Sports [S1]. The headline said it plainly: “Boos heard at Anfield as Liverpool held to goalless draw by Leeds” [S1]. One detail from the report stands out: “extended their winless streak in all competitions to three matches” [S1].\n\nFor context, BBC Sport also ran: “Liverpool's goalscoring problems prove costly for Iraola” [S2]. In our Football-Data.co.uk results, Liverpool have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 10 scored and 6 conceded [ST1]. In our Football-Data.co.uk results, Leeds United have 4 wins, 0 draws and 1 defeat from their last 5 league games: 12 points, 10 scored and 4 conceded [ST2].\n\nThat is the sort of afternoon that changes the mood around a dressing room. There is no hiding from a scoreline, and this one will be picked apart all week. The Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Leeds United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Boos heard at Anfield as Liverpool held to goalless draw by Leeds. There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Liverpool's goalscoring problems prove costly for Iraola. Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 6 conceded (sequence WWDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 10 goals scored, 4 conceded (sequence WWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-12T23:11:40+00:00",
+  "draft_id": "d4a387aaec",
+  "story_ids": [
+    "975c146c6f28"
+  ],
+  "mode": "template",
+  "revision": 0
+}
