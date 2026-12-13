@@ -1,0 +1,65 @@
+{
+  "slug": "crystal-palace-v-manchester-united-the-touchline-take-2026-12-13",
+  "title": "Crystal Palace v Manchester United: the Touchline Take",
+  "body": "Crystal Palace beat Manchester United, as reported by The Guardian [S1]. The headline said it plainly: “Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United” [S1]. The names in the frame: Mauricio Pochettino [S1].\n\nOne detail from the report stands out: “The prospect of the biggest one in living memory continues to lurk” [S1]. For context, BBC Sport also ran: “Why is Crystal Palace v Man United at 7pm on Sunday?” [S2]. In our Football-Data.co.uk results, Crystal Palace have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 9 scored and 14 conceded [ST1].\n\nIn our Football-Data.co.uk results, Manchester United have 1 win, 1 draw and 3 defeats from their last 5 league games: 4 points, 8 scored and 15 conceded [ST2].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: Crystal Palace earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Crystal Palace",
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United. Mauricio Pochettino insisted there had been good signs, including on the training pitch. The improvement from his Manchester United players had been “massive”. The idea was that it would come together in this relegation six-pointer at Crystal Palace, who also needed something as they propped up the Premier League table. All that Pochettino got was more misery; further evidence that it is going to take something significant to keep England’s biggest club in the top division. For all of the manager’s big talk and cajoling, his plan to stabilise belief, United continue to look like an accident waiting to happen. The prospect of the biggest one in living memory continues to lurk.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Why is Crystal Palace v Man United at 7pm on Sunday?. Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Crystal Palace last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 9 goals scored, 14 conceded (sequence LLLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 8 goals scored, 15 conceded (sequence DLLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-13T22:55:43+00:00",
+  "draft_id": "d7a3e2fccd",
+  "story_ids": [
+    "317e61bd9ec2"
+  ],
+  "mode": "template",
+  "revision": 0
+}
