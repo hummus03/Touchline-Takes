@@ -1,0 +1,82 @@
+{
+  "slug": "preview-sunderland-v-nottingham-forest-who-has-the-edge-2026-12-12",
+  "title": "Preview: Sunderland v Nottingham Forest, who has the edge?",
+  "body": "Sunderland host Nottingham Forest in the Premier League on 2026-12-13 [F1]. The Touchline Takes Analyst model gives Sunderland a 35% chance of winning, the draw 33% and Nottingham Forest 32% [M1]. In our Football-Data.co.uk results, Sunderland have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 3 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Nottingham Forest have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 7 scored and 6 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-04-24, finished Sunderland 0-5 Nottingham Forest [ST3]. The latest from The Guardian: “Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Sunderland",
+    "Nottingham Forest"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Sunderland v Nottingham Forest, Premier League, 2026-12-13.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Sunderland win 35%, draw 33%, Nottingham Forest win 32%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 3 goals scored, 4 conceded (sequence WDLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 6 conceded (sequence WLWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-04-24, Sunderland 0-5 Nottingham Forest.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea. Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report"
+    }
+  ],
+  "published_at": "2026-12-12T23:11:53+00:00",
+  "draft_id": "66dfd56935",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
