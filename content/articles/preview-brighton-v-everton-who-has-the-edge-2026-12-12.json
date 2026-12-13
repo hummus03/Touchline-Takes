@@ -1,0 +1,82 @@
+{
+  "slug": "preview-brighton-v-everton-who-has-the-edge-2026-12-12",
+  "title": "Preview: Brighton v Everton, who has the edge?",
+  "body": "Brighton host Everton in the Premier League on 2026-12-13 [F1]. The Touchline Takes Analyst model gives Brighton a 57% chance of winning, the draw 26% and Everton 18% [M1]. In our Football-Data.co.uk results, Brighton have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 2 scored and 3 conceded [ST1].\n\nIn our Football-Data.co.uk results, Everton have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 7 scored and 10 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-01-31, finished Brighton 1-1 Everton [ST3]. The latest from Sky Sports: “Brighton's perfect blend: The duo key to Seagulls' rise” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Brighton [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Brighton",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616787/pascal-gross-and-luka-vuskovic-helping-drive-fabian-hurzelers-brighton-and-their-stunning-premier-league-start",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Brighton v Everton, Premier League, 2026-12-13.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Brighton win 57%, draw 26%, Everton win 18%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 3 conceded (sequence WLLDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 7 goals scored, 10 conceded (sequence WLDLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-01-31, Brighton 1-1 Everton.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Brighton's perfect blend: The duo key to Seagulls' rise. It was a painful Sunday afternoon at Hull, but by the time Brighton pair Luka Vuskovic and Pascal Gross arrived at the beachside restaurant on Tuesday, you got the impression they didn't need too much of the bracing near-frozen sea air to boost the mood.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616787/pascal-gross-and-luka-vuskovic-helping-drive-fabian-hurzelers-brighton-and-their-stunning-premier-league-start"
+    }
+  ],
+  "published_at": "2026-12-12T23:11:57+00:00",
+  "draft_id": "a53d8b1c4a",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
