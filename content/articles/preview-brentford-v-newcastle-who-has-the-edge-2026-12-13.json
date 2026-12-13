@@ -1,0 +1,82 @@
+{
+  "slug": "preview-brentford-v-newcastle-who-has-the-edge-2026-12-13",
+  "title": "Preview: Brentford v Newcastle, who has the edge?",
+  "body": "Brentford host Newcastle in the Premier League on 2026-12-19 [F1]. The Touchline Takes Analyst model gives Brentford a 53% chance of winning, the draw 31% and Newcastle 16% [M1]. In our Football-Data.co.uk results, Brentford have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 10 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Newcastle have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 5 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-02-07, finished Newcastle 2-3 Brentford [ST3]. The latest from Sky Sports: “Brentford latest: Wilson ruled out of Arsenal game” [S1].\n\nExpect nerves early and a lot more freedom once the first goal goes in. Form matters, but big games have a habit of ignoring the spreadsheet. The Touchline Take: back Brentford [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Brentford",
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Brentford v Newcastle, Premier League, 2026-12-19.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Brentford win 53%, draw 31%, Newcastle win 16%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 10 goals scored, 4 conceded (sequence LWWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 5 conceded (sequence DDWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-02-07, Newcastle 2-3 Brentford.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Brentford latest: Wilson ruled out of Arsenal game. Brentford latest: Wilson ruled out of Arsenal game",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    }
+  ],
+  "published_at": "2026-12-13T22:56:05+00:00",
+  "draft_id": "4a141d27f4",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
