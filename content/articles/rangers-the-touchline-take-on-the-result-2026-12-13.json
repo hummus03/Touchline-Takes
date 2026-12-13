@@ -1,0 +1,45 @@
+{
+  "slug": "rangers-the-touchline-take-on-the-result-2026-12-13",
+  "title": "Rangers: the Touchline Take on the result",
+  "body": "The Guardian has a match story involving Rangers [S1]. The headline said it plainly: “Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought” [S1]. The names in the frame: Miguel Chaiwa and James Penrice [S1].\n\nOne detail from the report stands out: “12 minutes from time” [S1]. For context, BBC Sport also ran: “What does league meeting tell us about Hibs v Rangers final?” [S2].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought. It was a final Rangers dare not lose. Save a first-half period where panic set in, presumably over the consequences of such an outcome, that never looked likely. Hibernian ended the day as they started it, at the foot of Scotland’s top flight, with the added pain of failing to secure a League Cup. Rangers deservedly won the first trophy of this Scottish campaign. The paucity of Hibs’ situation was summed up by Miguel Chaiwa. The midfielder received a booking for upending James Penrice, 12 minutes from time. Rather than accept his irrelevant fate, Chaiwa decided to scream in the face of the match referee Nick Walsh. Ten seconds, two yellow yards. Hibs should fine Chaiwa for stupidity alone. With Rangers already 2-1 up, hopes of a comeback from those in green evaporated.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: What does league meeting tell us about Hibs v Rangers final?. Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-13T22:55:48+00:00",
+  "draft_id": "3f687abb55",
+  "story_ids": [
+    "bac4266d6b3c"
+  ],
+  "mode": "template",
+  "revision": 0
+}
