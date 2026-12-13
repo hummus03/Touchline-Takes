@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-the-touchline-take-on-the-transfer-talk-2026-12-12",
+  "title": "Manchester City: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Manchester City and Liverpool [S1]. The headline said it plainly: “Man City & Liverpool eye Kayode - Saturday's gossip” [S1]. The names in the frame: Michael Kayode and Erling Haaland [S1].\n\nFor context, BBC Sport also ran: “Haaland considers Man City exit - Friday's gossip” [S2]. In our Football-Data.co.uk results, Manchester City have 1 win, 3 draws and 1 defeat from their last 5 league games: 6 points, 7 scored and 7 conceded [ST1]. In our Football-Data.co.uk results, Liverpool have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 10 scored and 6 conceded [ST2].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9zr568gje67o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man City & Liverpool eye Kayode - Saturday's gossip. Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Haaland considers Man City exit - Friday's gossip. Erling Haaland considers Manchester City exit, Liverpool explore Jamal Musiala deal and Manchester United eye move for Maxi Araujo, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9zr568gje67o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 7 goals scored, 7 conceded (sequence LDDWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 6 conceded (sequence WWDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-12T00:36:35+00:00",
+  "draft_id": "7b3e00bb19",
+  "story_ids": [
+    "c7e540c2493e"
+  ],
+  "mode": "template",
+  "revision": 0
+}
