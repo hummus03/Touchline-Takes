@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-the-touchline-take-on-the-transfer-talk-2026-12-12",
+  "title": "Arsenal: the Touchline Take on the transfer talk",
+  "body": "Sky Sports has a transfer story involving Arsenal [S1]. The headline said it plainly: “Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table” [S1]. For context, Sky Sports also ran: “Papers: Arsenal drop Vini Jr move” [S2].\n\nIn our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 7 scored and 6 conceded [ST1].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table. The top stories and transfer rumours from Sunday's newspapers...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Papers: Arsenal drop Vini Jr move. The top stories and transfer rumours from Friday’s newspapers...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13622558/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 7 goals scored, 6 conceded (sequence WDDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-12T23:11:49+00:00",
+  "draft_id": "7178e0d068",
+  "story_ids": [
+    "14a6ec975dc9"
+  ],
+  "mode": "template",
+  "revision": 0
+}
