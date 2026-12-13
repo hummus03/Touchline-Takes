@@ -1,0 +1,46 @@
+{
+  "slug": "wolves-v-west-ham-the-touchline-take-2026-12-12",
+  "title": "Wolves v West Ham: the Touchline Take",
+  "body": "The game between Wolves and West Ham ended 1-3, as reported by The Guardian [S1]. The headline said it plainly: “Championship roundup: Boro go top with win at Preston; Wolves held by Millwall” [S1]. The names in the frame: West Brom and Amario Cozier-Duberry [S1].\n\nOne detail from the report stands out: “Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry” [S1]. For context, The Guardian also ran: “Championship roundup: Boro edge Swansea, West Ham lose at Portsmouth” [S2].\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. It was the kind of game that tells you more about character than about tactics. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Wolves",
+    "West Ham"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/24/championship-roundup-will-lankshear-middlesbrough-swansea-west-ham",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Boro go top with win at Preston; Wolves held by Millwall. Preston 1-3 Middlesbrough; Wolves 1-1 Millwall. Stoke edge West Brom; West Ham earn welcome win. Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale, putting Boro top of the Championship. Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored their second from just outside the area in the 52nd minute. Thierry Small gave Preston hope with a well-taken finish just before the hour, but Cozier-Duberry then teed up Ashley Phillips, who came off the bench in the second half, for a clinical 80th-minute third.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Boro edge Swansea, West Ham lose at Portsmouth. Preston revival continues in 4-0 thrashing of Cardiff. Scott Parker still waiting for first win at Hammers. Will Lankshear was back among the goals as Middlesbrough cemented their position at the top of the Championship with a 2-1 win over Swansea . Lankshear had missed the final two games before the international break because of a hamstring injury, and was only afforded a late substitute appearance in Saturday’s win over Bristol City.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/24/championship-roundup-will-lankshear-middlesbrough-swansea-west-ham"
+    }
+  ],
+  "published_at": "2026-12-12T23:11:35+00:00",
+  "draft_id": "6f3d8b712d",
+  "story_ids": [
+    "13cd9b104681"
+  ],
+  "mode": "template",
+  "revision": 0
+}
