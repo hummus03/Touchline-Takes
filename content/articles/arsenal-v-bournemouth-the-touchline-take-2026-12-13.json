@@ -1,0 +1,65 @@
+{
+  "slug": "arsenal-v-bournemouth-the-touchline-take-2026-12-13",
+  "title": "Arsenal v Bournemouth: the Touchline Take",
+  "body": "Arsenal beat Bournemouth 4-1, as reported by Sky Sports [S1]. The headline said it plainly: “Arsenal thrash Bournemouth to go six points clear” [S1]. The names in the frame: Martin Odegaard [S1].\n\nOne detail from the report stands out: “Arsenal moved six points clear at the top of the Premier League” [S1]. For context, BBC Sport also ran: “Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth” [S2]. In our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 7 scored and 6 conceded [ST1].\n\nIn our Football-Data.co.uk results, Bournemouth have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 6 scored and 4 conceded [ST2].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: Arsenal earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Bournemouth"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Arsenal thrash Bournemouth to go six points clear. Arsenal moved six points clear at the top of the Premier League as Martin Odegaard scored twice in a 4-1 win over Bournemouth.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth. How Arsenal and Bournemouth's players rated in their Premier League match.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 7 goals scored, 6 conceded (sequence WDDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Bournemouth last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 6 goals scored, 4 conceded (sequence WWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-13T22:55:52+00:00",
+  "draft_id": "e6ea407b13",
+  "story_ids": [
+    "bb237c84b7a0"
+  ],
+  "mode": "template",
+  "revision": 0
+}
