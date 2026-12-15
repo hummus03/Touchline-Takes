@@ -1,0 +1,75 @@
+{
+  "slug": "preview-hull-city-v-tottenham-who-has-the-edge-2026-12-13",
+  "title": "Preview: Hull City v Tottenham, who has the edge?",
+  "body": "Hull City host Tottenham in the Premier League on 2026-12-14 [F1]. The Touchline Takes Analyst model gives Hull City a 45% chance of winning, the draw 33% and Tottenham 22% [M1]. In our Football-Data.co.uk results, Hull City have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 8 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Tottenham have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 3 conceded [ST2]. The latest from BBC Sport: “In-form McBurnie leading 'surprise package' Hull's rise” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Hull City [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Hull City",
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Hull City v Tottenham, Premier League, 2026-12-14.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Hull City win 45%, draw 33%, Tottenham win 22%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Hull City last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 8 goals scored, 4 conceded (sequence LWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 3 conceded (sequence LWWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: In-form McBurnie leading 'surprise package' Hull's rise. BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-13T22:56:01+00:00",
+  "draft_id": "84528325c2",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
