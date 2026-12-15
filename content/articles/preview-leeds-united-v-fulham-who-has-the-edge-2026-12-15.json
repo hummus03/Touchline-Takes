@@ -1,0 +1,82 @@
+{
+  "slug": "preview-leeds-united-v-fulham-who-has-the-edge-2026-12-15",
+  "title": "Preview: Leeds United v Fulham, who has the edge?",
+  "body": "Leeds United host Fulham in the Premier League on 2026-12-19 [F1]. The Touchline Takes Analyst model gives Leeds United a 47% chance of winning, the draw 33% and Fulham 20% [M1]. In our Football-Data.co.uk results, Leeds United have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 9 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Fulham have 0 wins, 3 draws and 2 defeats from their last 5 league games: 3 points, 5 scored and 8 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-01-17, finished Leeds United 1-0 Fulham [ST3]. The latest from BBC Sport: “From jeers to European dreams - how Farke transformed Leeds” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Leeds United [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Leeds United",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Leeds United v Fulham, Premier League, 2026-12-19.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Leeds United win 47%, draw 33%, Fulham win 20%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 9 goals scored, 4 conceded (sequence WWLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 3 draws, 2 defeats, 3 points, 5 goals scored, 8 conceded (sequence DLDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-01-17, Leeds United 1-0 Fulham.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: From jeers to European dreams - how Farke transformed Leeds. Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-15T03:46:16+00:00",
+  "draft_id": "aa1727ee3e",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
