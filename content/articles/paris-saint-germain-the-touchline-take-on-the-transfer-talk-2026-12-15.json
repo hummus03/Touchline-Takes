@@ -1,0 +1,58 @@
+{
+  "slug": "paris-saint-germain-the-touchline-take-on-the-transfer-talk-2026-12-15",
+  "title": "Paris Saint-Germain: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Paris Saint-Germain and Arsenal [S1]. The headline said it plainly: “PSG rival Arsenal for Nusa - Tuesday's gossip” [S1]. The names in the frame: Paris St-Germain and Victor Osimhen [S1].\n\nFor context, BBC Sport also ran: “Arsenal and PSG keen on Nusa - Tuesday's gossip” [S2]. In our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 10 scored and 7 conceded [ST1].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Paris Saint-Germain",
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0grpder5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: PSG rival Arsenal for Nusa - Tuesday's gossip. Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal and PSG keen on Nusa - Tuesday's gossip. Arsenal and PSG are both looking at a move for RB Leipzig winger Antonio Nusa, Xabi Alonso has Chelsea hierarchy backing, Liverpool open contract talks with keeper Alisson Becker, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0grpder5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 10 goals scored, 7 conceded (sequence DDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-15T03:46:11+00:00",
+  "draft_id": "06c79dfee7",
+  "story_ids": [
+    "b2c44a343f04"
+  ],
+  "mode": "template",
+  "revision": 0
+}
