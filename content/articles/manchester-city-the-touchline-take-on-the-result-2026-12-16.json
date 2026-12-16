@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-the-touchline-take-on-the-result-2026-12-16",
+  "title": "Manchester City: the Touchline Take on the result",
+  "body": "The Guardian has a match story involving Manchester City [S1]. The headline said it plainly: “Cherki runs show as Manchester City rout 10-man Bradford to reach semis” [S1]. The names in the frame: Rayan Cherki and Matthew Pennington [S1].\n\nOne detail from the report stands out: “get through the opening 20 minutes unscathed” [S1]. For context, Sky Sports also ran: “Man City hammer 10-man Bradford to reach Carabao Cup semis” [S2]. In our Football-Data.co.uk results, Manchester City have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 9 scored and 7 conceded [ST1].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Cherki runs show as Manchester City rout 10-man Bradford to reach semis. As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet the League One side’s trip to Manchester City was finished as a contest in the space of seven minutes; thereafter they were putty in the hands of Rayan Cherki. It felt inevitable that City’s superior talent pool and numerical advantage would come home to roost at some stage, especially after Matthew Pennington’s seventh-minute red card for tripping Antoine Semenyo, who was through on goal. And although Bradford battled their way to half-time just 2-0 down after the early ­disaster – they were already 1-0 down by then – they were undone again in an eight-minute City onslaught at the start of the second half, with Cherki the lock-picker in chief.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Man City hammer 10-man Bradford to reach Carabao Cup semis. Manchester City cruised into the semi-finals of the Carabao Cup as they hammered 10-man Bradford City 5-0.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-city-vs-bradford-city/report/579051"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 9 goals scored, 7 conceded (sequence DDWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T02:59:16+00:00",
+  "draft_id": "7848751351",
+  "story_ids": [
+    "598232b93d42"
+  ],
+  "mode": "template",
+  "revision": 0
+}
