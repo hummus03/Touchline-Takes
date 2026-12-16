@@ -1,0 +1,53 @@
+{
+  "slug": "liverpool-the-touchline-take-on-the-transfer-talk-2026-12-16",
+  "title": "Liverpool: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Liverpool and Newcastle [S1]. The headline said it plainly: “Liverpool eye Newcastle's Willock - Wednesday's gossip” [S1]. The names in the frame: Joe Willock [S1].\n\nIn our Football-Data.co.uk results, Liverpool have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 7 scored and 5 conceded [ST1]. In our Football-Data.co.uk results, Newcastle have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 8 scored and 4 conceded [ST2].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Liverpool eye Newcastle's Willock - Wednesday's gossip. Newcastle midfielder Joe Willock is on Liverpool's radar, Arsenal are told the asking price for RB Leipzig's Antonio Nusa, Spurs consider forward options, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 5 conceded (sequence WDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 8 goals scored, 4 conceded (sequence DWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T02:59:21+00:00",
+  "draft_id": "9d8b1c1b07",
+  "story_ids": [
+    "9b76bf5e28ed"
+  ],
+  "mode": "template",
+  "revision": 0
+}
