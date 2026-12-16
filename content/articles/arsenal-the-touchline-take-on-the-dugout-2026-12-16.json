@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-the-touchline-take-on-the-dugout-2026-12-16",
+  "title": "Arsenal: the Touchline Take on the dugout",
+  "body": "BBC Sport has a dugout story involving Arsenal [S1]. The headline said it plainly: “Arsenal agree deal to appoint Cushing as manager” [S1]. The names in the frame: Denver Summit and Nick Cushing [S1].\n\nFor context, BBC Sport also ran: “Hincapie in advanced talks over new Arsenal deal” [S2]. In our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 10 scored and 7 conceded [ST1].\n\nThe next appointment matters far more than the timing of this one. Every board loves a fresh start; fans just want a plan that survives a bad month. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ge39lgyzzzo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal agree deal to appoint Cushing as manager. Arsenal have agreed a deal to appoint Denver Summit boss Nick Cushing as their new manager.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Hincapie in advanced talks over new Arsenal deal. Arsenal are in advanced talks with defender Piero Hincapie over a new contract.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ge39lgyzzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 10 goals scored, 7 conceded (sequence DDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T18:04:25+00:00",
+  "draft_id": "f16f142354",
+  "story_ids": [
+    "e10ad8a8735b"
+  ],
+  "mode": "template",
+  "revision": 0
+}
