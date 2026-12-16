@@ -1,0 +1,57 @@
+{
+  "slug": "celtic-the-touchline-take-on-the-transfer-talk-2026-12-16",
+  "title": "Celtic: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Celtic [S1]. The headline said it plainly: “Celtic-linked Chiakha could make January move - gossip” [S1]. The names in the frame: Amin Chiakha and Odin Thiago Holm [S1].\n\nFor context, BBC Sport also ran: “Celtic consider move for midfielder Ashour - gossip” [S2]. For context, BBC Sport also ran: “Duran going nowhere, says Celtic's O'Neill - gossip” [S3].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Celtic-linked Chiakha could make January move - gossip. Celtic target Amin Chiakha could leave Rosenborg in January, while Odin Thiago Holm is returning to Parkhead after an underwhelming loan spell.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Celtic consider move for midfielder Ashour - gossip. Celtic linked with Egypt midfielder as Rangers prepare to offload striker...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "BBC Sport: Duran going nowhere, says Celtic's O'Neill - gossip. Celtic manager Martin O'Neill rejects any suggestion Camilo Duran could be sold in January, while Rangers-linked Oskar Fallenius will be a free agent this month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-16T02:59:25+00:00",
+  "draft_id": "5656b270e7",
+  "story_ids": [
+    "ce6aa9ec23ce"
+  ],
+  "mode": "template",
+  "revision": 1
+}
