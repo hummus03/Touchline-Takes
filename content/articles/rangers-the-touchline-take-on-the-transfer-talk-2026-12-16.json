@@ -1,0 +1,57 @@
+{
+  "slug": "rangers-the-touchline-take-on-the-transfer-talk-2026-12-16",
+  "title": "Rangers: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Rangers and Leeds United [S1]. The headline said it plainly: “Rangers midfielder Neil set for two months out - gossip” [S1]. The names in the frame: Dan Neil and Camilo Duran [S1].\n\nFor context, The Guardian also ran: “Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought” [S2]. In our Football-Data.co.uk results, Leeds United have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 9 scored and 4 conceded [ST1].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Rangers midfielder Neil set for two months out - gossip. Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Rangers beat 10-man Hibs in Scottish League Cup final to end three-year trophy drought. It was a final Rangers dare not lose. Save a first-half period where panic set in, presumably over the consequences of such an outcome, that never looked likely. Hibernian ended the day as they started it, at the foot of Scotland’s top flight, with the added pain of failing to secure a League Cup. Rangers deservedly won the first trophy of this Scottish campaign. The paucity of Hibs’ situation was summed up by Miguel Chaiwa. The midfielder received a booking for upending James Penrice, 12 minutes from time.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/hibernian-rangers-scottish-league-cup-final-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 9 goals scored, 4 conceded (sequence WWLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T18:04:35+00:00",
+  "draft_id": "07c3f0b38a",
+  "story_ids": [
+    "64101b2d757a"
+  ],
+  "mode": "template",
+  "revision": 0
+}
