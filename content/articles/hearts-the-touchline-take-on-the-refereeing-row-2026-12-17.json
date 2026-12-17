@@ -1,0 +1,57 @@
+{
+  "slug": "hearts-the-touchline-take-on-the-refereeing-row-2026-12-17",
+  "title": "Hearts: the Touchline Take on the refereeing row",
+  "body": "BBC Sport has a refereeing story involving Hearts and Celtic [S1]. The headline said it plainly: “O'Neill cited by SFA over criticism of referee in Hearts defeat” [S1]. The names in the frame: Martin O'Neill [S1].\n\nFor context, BBC Sport also ran: “Duran going nowhere, says Celtic's O'Neill - gossip” [S2]. For context, Sky Sports also ran: “Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat” [S3].\n\nOne more weekend, one more refereeing row, and still no clarity for supporters. Every row like this sells, but clarity would serve the game far better. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Hearts"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: O'Neill cited by SFA over criticism of referee in Hearts defeat. Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Duran going nowhere, says Celtic's O'Neill - gossip. Celtic manager Martin O'Neill rejects any suggestion Camilo Duran could be sold in January, while Rangers-linked Oskar Fallenius will be a free agent this month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "Sky Sports: Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat. \"Bottom line is they weren't good enough.\"",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough"
+    }
+  ],
+  "published_at": "2026-12-17T00:58:37+00:00",
+  "draft_id": "db3cb039f3",
+  "story_ids": [
+    "2aa4f4665339"
+  ],
+  "mode": "template",
+  "revision": 1
+}
