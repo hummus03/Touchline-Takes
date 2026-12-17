@@ -1,0 +1,57 @@
+{
+  "slug": "hearts-the-touchline-take-on-the-result-2026-12-17",
+  "title": "Hearts: the Touchline Take on the result",
+  "body": "Sky Sports has a match story involving Hearts [S1]. The headline said it plainly: “Hearts win at Pafos to progress to Conference League play-offs” [S1]. For context, BBC Sport also ran: “Vrancken demands 'top level' as Hearts enter defining four days” [S2].\n\nFor context, Sky Sports also ran: “Vrancken proud of Hearts players despite last-gasp defeat to Monaco” [S3].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Hearts"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/hearts-vs-monaco/report/577948",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Hearts win at Pafos to progress to Conference League play-offs. A dominant Hearts side qualified for the Conference League play-offs with a 2-0 victory over Pafos in Cyprus.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/pafos-vs-hearts/report/577988"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Vrancken demands 'top level' as Hearts enter defining four days. Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "Sky Sports: Vrancken proud of Hearts players despite last-gasp defeat to Monaco. Wouter Vrancken expressed pride in his Hearts team after an agonising 3-2 defeat at home to Monaco left their Conference League hopes hanging by a thread.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/hearts-vs-monaco/report/577948"
+    }
+  ],
+  "published_at": "2026-12-17T22:52:59+00:00",
+  "draft_id": "15aee5fd62",
+  "story_ids": [
+    "2d32006e8bb0"
+  ],
+  "mode": "template",
+  "revision": 1
+}
