@@ -1,0 +1,64 @@
+{
+  "slug": "arsenal-the-touchline-take-on-the-injury-news-2026-12-17",
+  "title": "Arsenal: the Touchline Take on the injury news",
+  "body": "The Guardian has an injury update involving Arsenal and Chelsea [S1]. The headline said it plainly: “Arsenal won Premier League in 2025-26 despite heading top-tier injury table” [S1]. The names in the frame: Mikel Arteta [S1].\n\nOne detail from the report stands out: “Mikel Arteta’s side had 102 injuries” [S1]. For context, BBC Sport also ran: “Arsenal won title despite most injuries in Europe” [S2]. In our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 10 scored and 7 conceded [ST1].\n\nIn our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 11 scored and 11 conceded [ST2].\n\nThis is exactly the kind of blow that exposes a thin bench. Nobody wins anything in the treatment room, but plenty of seasons are lost there. The Touchline Take: how the squad copes will define the next month.",
+  "article_type": "explainer",
+  "league": "International",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Arsenal won Premier League in 2025-26 despite heading top-tier injury table. Mikel Arteta’s side had 102 injuries – 31 more than any side. Chelsea (71 injuries) and Liverpool (65) made up top three. Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal won title despite most injuries in Europe. Arsenal won the Premier League title last season despite having more injuries than any other team in Europe's top-five leagues.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 10 goals scored, 7 conceded (sequence DDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 11 goals scored, 11 conceded (sequence LLWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-17T00:58:32+00:00",
+  "draft_id": "fa719e8504",
+  "story_ids": [
+    "89169431098c"
+  ],
+  "mode": "template",
+  "revision": 0
+}
