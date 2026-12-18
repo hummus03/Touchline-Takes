@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-17-2",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "The Guardian has a transfer story involving Manchester United and Crystal Palace [S1]. The headline said it plainly: “Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan” [S1]. The names in the frame: Pacy Frenchman and Jean-Philippe Mateta [S1].\n\nFor context, The Guardian also ran: “Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 5 scored and 13 conceded [ST1]. In our Football-Data.co.uk results, Crystal Palace have 1 win, 1 draw and 3 defeats from their last 5 league games: 4 points, 10 scored and 12 conceded [ST2].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan. Pacy Frenchman open to initial loan move. United blocked in bid to sign Jean-Philippe Mateta. Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted in their attempt to persuade Crystal Palace to sell Jean-Philippe Mateta next month. It is understood that United’s director of recruitment, Christopher Vivell, has held talks with Al-Nassr and Simakan’s representatives in recent days to discuss a potential loan deal that would also include an option to make his move from the Saudi Pro League permanent at the end of the season.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Pochettino insists Manchester United ‘cannot give up’ and have quality to stay up. Crystal Palace loss leaves team only off bottom on goal difference. Pochettino: ‘We have enough quality to be in a different place’ Mauricio Pochettino said that Manchester United must learn from their defeat to Crystal Palace but insisted they have enough quality to avoid relegation. United are 19th in the league, only ahead of Palace on goal difference after Jean-Philippe Mateta struck twice to clinch Thomas Frank’s first Premier League victory at the club.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-crystal-palace-manchester-united-premier-league"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 13 conceded (sequence LLLWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Crystal Palace last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 10 goals scored, 12 conceded (sequence LLLDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-17T14:27:47+00:00",
+  "draft_id": "b59092dfdb",
+  "story_ids": [
+    "df494f04aacb"
+  ],
+  "mode": "template",
+  "revision": 0
+}
