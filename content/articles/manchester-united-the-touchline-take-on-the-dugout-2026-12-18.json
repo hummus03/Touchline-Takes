@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-dugout-2026-12-18",
+  "title": "Manchester United: the Touchline Take on the dugout",
+  "body": "BBC Sport has a dugout story involving Manchester United [S1]. The headline said it plainly: “Man Utd boss Pochettino happy with Rashford talks” [S1]. The names in the frame: Mauricio Pochettino and Marcus Rashford [S1].\n\nFor context, BBC Sport also ran: “Man Utd in 'a race to believe' - Pochettino” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 5 scored and 13 conceded [ST1].\n\nThe next appointment matters far more than the timing of this one. Every board loves a fresh start; fans just want a plan that survives a bad month. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd boss Pochettino happy with Rashford talks. Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd in 'a race to believe' - Pochettino. Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 13 conceded (sequence LLLWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-18T13:59:20+00:00",
+  "draft_id": "de9c10dcdd",
+  "story_ids": [
+    "051dd5328260"
+  ],
+  "mode": "template",
+  "revision": 0
+}
