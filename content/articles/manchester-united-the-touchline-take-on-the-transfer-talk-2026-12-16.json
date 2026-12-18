@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-16",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "Sky Sports has a transfer story involving Manchester United and Newcastle [S1]. The headline said it plainly: “Hall and Robinson among Man Utd January targets but not Balogun” [S1]. The names in the frame: Lewis Hall and Antonee Robinson [S1].\n\nFor context, BBC Sport also ran: “Man Utd to resurrect Hall interest - Tuesday's gossip” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 5 scored and 13 conceded [ST1]. In our Football-Data.co.uk results, Newcastle have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 8 scored and 4 conceded [ST2].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91x7nz85jo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Hall and Robinson among Man Utd January targets but not Balogun. Manchester United are targeting either Lewis Hall or Antonee Robinson in January as they look to address their left-back problems, but face a battle to land either player, with Newcastle United and Fulham reluctant to sell, Sky Sports News has been told.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13624476/man-utd-transfer-news-lewis-hall-and-antonee-robinson-among-january-targets-but-not-florin-balogun"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd to resurrect Hall interest - Tuesday's gossip. Manchester United may struggle to prise defender Lewis Hall from Newcastle, Arsenal midfielder Martin Zubimendi is pondering his future, Chelsea eye a double swoop for Barcelona duo, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91x7nz85jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 13 conceded (sequence LLLWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 8 goals scored, 4 conceded (sequence DWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T18:04:30+00:00",
+  "draft_id": "46a9f1e91d",
+  "story_ids": [
+    "6a850e63c7e8"
+  ],
+  "mode": "template",
+  "revision": 0
+}
