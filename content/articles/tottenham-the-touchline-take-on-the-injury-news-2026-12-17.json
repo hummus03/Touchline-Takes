@@ -1,0 +1,57 @@
+{
+  "slug": "tottenham-the-touchline-take-on-the-injury-news-2026-12-17",
+  "title": "Tottenham: the Touchline Take on the injury news",
+  "body": "BBC Sport has an injury update involving Tottenham [S1]. The headline said it plainly: “The Spurs player who returned four months after brain surgery” [S1]. The names in the frame: Lenna Gunning-Williams [S1].\n\nOne detail from the report stands out: “recovered within four months to play for Tottenham” [S1]. For context, The Guardian also ran: “Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay” [S2]. In our Football-Data.co.uk results, Tottenham have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 4 conceded [ST1].\n\nNobody wins anything in the treatment room, but plenty of seasons are lost there. This is where squad depth gets tested, and that is where seasons are quietly decided. The Touchline Take: how the squad copes will define the next month.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: The Spurs player who returned four months after brain surgery. Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Williams-Barnett’s roving menace for Spurs shakes risk-averse Arsenal | Barney Ronay. Tottenham’s sparkling teenager outshone attacking counterpart Max Dowman in a team full of ambition against the champions of caution. Five in five, count ’em. Here he comes, Mikel “High Noon” Arteta. More draws than John Wayne.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/06/luca-williams-barnett-tottenham-arsenal-premier-league-mikel-arteta"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 4 conceded (sequence WWDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-17T14:27:52+00:00",
+  "draft_id": "91256b4cb3",
+  "story_ids": [
+    "3b4e6677032d"
+  ],
+  "mode": "template",
+  "revision": 0
+}
