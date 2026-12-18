@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-city-the-touchline-take-on-the-refereeing-row-2026-12-16",
+  "title": "Manchester City: the Touchline Take on the refereeing row",
+  "body": "BBC Sport has a refereeing story involving Manchester City [S1]. The headline said it plainly: “Is Man City appeal the beginning of the end or just the end of the beginning?” [S1]. For context, Sky Sports also ran: “How Man City plan to appeal verdicts” [S2].\n\nIn our Football-Data.co.uk results, Manchester City have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 9 scored and 7 conceded [ST1].\n\nOne more weekend, one more refereeing row, and still no clarity for supporters. Every row like this sells, but clarity would serve the game far better. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Is Man City appeal the beginning of the end or just the end of the beginning?. It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: How Man City plan to appeal verdicts. Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 9 goals scored, 7 conceded (sequence DDWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-16T02:59:30+00:00",
+  "draft_id": "19e31e910a",
+  "story_ids": [
+    "e5dea12cd626"
+  ],
+  "mode": "template",
+  "revision": 0
+}
