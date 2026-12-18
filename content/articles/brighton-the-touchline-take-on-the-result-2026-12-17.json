@@ -1,0 +1,69 @@
+{
+  "slug": "brighton-the-touchline-take-on-the-result-2026-12-17",
+  "title": "Brighton: the Touchline Take on the result",
+  "body": "Sky Sports has a match story involving Brighton [S1]. The headline said it plainly: “Brighton into Conference League last 16 after draw at Panathinaikos” [S1]. For context, Sky Sports also ran: “Brighton slip to Monaco draw after 85 seconds of madness” [S2].\n\nFor context, The Guardian also ran: “‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons” [S3]. In our Football-Data.co.uk results, Brighton have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 2 scored and 4 conceded [ST1].\n\nThat is the sort of afternoon that changes the mood around a dressing room. There is no hiding from a scoreline, and this one will be picked apart all week. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-monaco/report/577959",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Brighton into Conference League last 16 after draw at Panathinaikos. Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Brighton slip to Monaco draw after 85 seconds of madness. Brighton let a two-goal lead slip as substitute Edan Diop inspired Monaco to an incredible 2-2 draw at the Amex.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-monaco/report/577959"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "The Guardian: ‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons. Greece striker has overcome disciplinary issues to help side to third in the Premier League – and on Thursday he takes on his boyhood club’s bitter rivals Panathinaikos. Adapting to life in a new country is never easy, especially when you are a teenage striker who has arrived in the Premier League with the expectation of a nation on your shoulders. Charalampos Kostoulas is the first to admit it has been a steep learning curve since he joined Brighton for an initial £30m last summer.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 4 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-17T22:53:04+00:00",
+  "draft_id": "ba9894938a",
+  "story_ids": [
+    "f28ee99a1658"
+  ],
+  "mode": "template",
+  "revision": 1
+}
