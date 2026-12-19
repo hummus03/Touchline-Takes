@@ -1,0 +1,82 @@
+{
+  "slug": "preview-nottingham-forest-v-everton-who-has-the-edge-2026-12-19",
+  "title": "Preview: Nottingham Forest v Everton, who has the edge?",
+  "body": "Nottingham Forest host Everton in the Premier League on 2026-12-20 [F1]. The Touchline Takes Analyst model gives Nottingham Forest a 39% chance of winning, the draw 31% and Everton 30% [M1]. In our Football-Data.co.uk results, Nottingham Forest have 1 win, 3 draws and 1 defeat from their last 5 league games: 6 points, 6 scored and 7 conceded [ST1].\n\nIn our Football-Data.co.uk results, Everton have 0 wins, 2 draws and 3 defeats from their last 5 league games: 2 points, 5 scored and 11 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2025-12-30, finished Nottingham Forest 0-2 Everton [ST3]. The latest from The Guardian: “Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea” [S1].\n\nThis is the kind of fixture where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in. The Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Nottingham Forest",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Nottingham Forest v Everton, Premier League, 2026-12-20.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Nottingham Forest win 39%, draw 31%, Everton win 30%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 6 goals scored, 7 conceded (sequence LWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 5 goals scored, 11 conceded (sequence LDLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2025-12-30, Nottingham Forest 0-2 Everton.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea. Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report"
+    }
+  ],
+  "published_at": "2026-12-19T22:16:21+00:00",
+  "draft_id": "6648978445",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
