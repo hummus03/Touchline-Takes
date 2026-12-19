@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-v-hull-city-the-touchline-take-2026-12-19",
+  "title": "Manchester City v Hull City: the Touchline Take",
+  "body": "Manchester City beat Hull City, as reported by The Guardian [S1]. The headline said it plainly: “Haaland double seals Manchester City win against Hull despite Donnarumma howler” [S1]. The names in the frame: Erling Haaland and Sergej Jakirovic [S1].\n\nOne detail from the report stands out: “Erling Haaland’s double came in minutes 42” [S1]. For context, Sky Sports also ran: “Haaland sees off Hull despite scare after Donnarumma error” [S2]. In our Football-Data.co.uk results, Manchester City have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 9 scored and 7 conceded [ST1].\n\nIn our Football-Data.co.uk results, Hull City have 4 wins, 1 draw and 0 defeats from their last 5 league games: 13 points, 10 scored and 3 conceded [ST2].\n\nThat is the sort of afternoon that changes the mood around a dressing room. There is no hiding from a scoreline, and this one will be picked apart all week. The Touchline Take: Manchester City earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Hull City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Haaland double seals Manchester City win against Hull despite Donnarumma howler. Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them four minutes from time via Gianluigi Donnarumma’s latest howler. The Italian goalkeeper fluffed a regulation pass out and instead fed Ilyas Ansah, who accepted the gift to halve the deficit.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Haaland sees off Hull despite scare after Donnarumma error. Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma’s awful error.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 9 goals scored, 7 conceded (sequence DDWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Hull City last 5 league matches in Football-Data.co.uk results: 4 wins, 1 draw, 0 defeats, 13 points, 10 goals scored, 3 conceded (sequence WWDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-19T22:16:08+00:00",
+  "draft_id": "13812b504a",
+  "story_ids": [
+    "5c655d217ccc"
+  ],
+  "mode": "template",
+  "revision": 0
+}
