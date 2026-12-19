@@ -1,0 +1,69 @@
+{
+  "slug": "rangers-the-touchline-take-on-the-refereeing-row-2026-12-19",
+  "title": "Rangers: the Touchline Take on the refereeing row",
+  "body": "BBC Sport has a refereeing story involving Rangers [S1]. The headline said it plainly: “Rangers 'deeply concerned' over Rommens penalty denial” [S1]. The names in the frame: Tuur Rommens [S1].\n\nFor context, BBC Sport also ran: “Hibs & Rangers ready for dry run before Hampden final” [S2]. For context, BBC Sport also ran: “Hibs & Rangers investigated over pyro incidents” [S3]. For context, BBC Sport also ran: “Rangers and Hibs face sanctions over use of flares” [S4].\n\nWhatever the technology, supporters deserve decisions that are consistent and explained. One more weekend, one more refereeing row, and still no clarity for supporters. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Rangers 'deeply concerned' over Rommens penalty denial. Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Hibs & Rangers ready for dry run before Hampden final. Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "BBC Sport: Hibs & Rangers investigated over pyro incidents. Premier Sports Cup finalists Hibernian and Rangers are facing Scottish Professional Football League disciplinary proceedings after recent instances of pyrotechnics use by supporters.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckz7457pqxw8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S4",
+      "kind": "story",
+      "text": "BBC Sport: Rangers and Hibs face sanctions over use of flares. Fans of both clubs were warned not to use pyrotechnics ahead of the Premier Sports Cup final at Hampden.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/ckeq48p5v379o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-19T13:21:18+00:00",
+  "draft_id": "a91f0dabfa",
+  "story_ids": [
+    "94094c5ebd49"
+  ],
+  "mode": "template",
+  "revision": 2
+}
