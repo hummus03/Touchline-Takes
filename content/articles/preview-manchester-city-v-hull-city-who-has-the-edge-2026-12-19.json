@@ -1,0 +1,75 @@
+{
+  "slug": "preview-manchester-city-v-hull-city-who-has-the-edge-2026-12-19",
+  "title": "Preview: Manchester City v Hull City, who has the edge?",
+  "body": "Manchester City host Hull City in the Premier League on 2026-12-19 [F1]. The Touchline Takes Analyst model gives Manchester City a 66% chance of winning, the draw 19% and Hull City 15% [M1]. In our Football-Data.co.uk results, Manchester City have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 9 scored and 7 conceded [ST1].\n\nIn our Football-Data.co.uk results, Hull City have 4 wins, 1 draw and 0 defeats from their last 5 league games: 13 points, 10 scored and 3 conceded [ST2]. The latest from BBC Sport: “Football regulator opens investigation into Hull City” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Manchester City [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Hull City"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Manchester City v Hull City, Premier League, 2026-12-19.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Manchester City win 66%, draw 19%, Hull City win 15%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 9 goals scored, 7 conceded (sequence DDWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Hull City last 5 league matches in Football-Data.co.uk results: 4 wins, 1 draw, 0 defeats, 13 points, 10 goals scored, 3 conceded (sequence WWDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Football regulator opens investigation into Hull City. The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-19T13:21:22+00:00",
+  "draft_id": "7909e8c5b5",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
