@@ -1,0 +1,64 @@
+{
+  "slug": "tottenham-the-touchline-take-on-the-refereeing-row-2026-12-19",
+  "title": "Tottenham: the Touchline Take on the refereeing row",
+  "body": "Sky Sports has a refereeing story involving Tottenham and Liverpool [S1]. The headline said it plainly: “De Zerbi: 'We will wait for the excuse' after Spurs denied penalty” [S1]. The names in the frame: James Maddison and Roberto De Zerbi [S1].\n\nFor context, The Guardian also ran: “‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return” [S2]. In our Football-Data.co.uk results, Tottenham have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 4 conceded [ST1]. In our Football-Data.co.uk results, Liverpool have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 7 scored and 5 conceded [ST2].\n\nEvery row like this sells, but clarity would serve the game far better. Whatever the technology, supporters deserve decisions that are consistent and explained. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: De Zerbi: 'We will wait for the excuse' after Spurs denied penalty. James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: ‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return. Spurs head coach intends to draw on last season’s trauma. Italian praises club after Williams-Barnett signs contract. Tottenham’s trip to Sunderland takes Roberto De Zerbi back to the start. The Italian’s first game as the club’s manager came at the Stadium of Light in April and relegation was on the cards when his new side slipped to a 1-0 defeat . The result left Spurs in the bottom three, two points below West Ham, and De Zerbi has not forgotten the reaction in the dressing room after the final whistle.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 4 conceded (sequence WWDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 5 conceded (sequence WDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-19T22:16:13+00:00",
+  "draft_id": "0a692dd4cc",
+  "story_ids": [
+    "33aab67f72d1"
+  ],
+  "mode": "template",
+  "revision": 0
+}
