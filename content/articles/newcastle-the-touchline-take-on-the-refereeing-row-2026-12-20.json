@@ -1,0 +1,65 @@
+{
+  "slug": "newcastle-the-touchline-take-on-the-refereeing-row-2026-12-20",
+  "title": "Newcastle: the Touchline Take on the refereeing row",
+  "body": "The Guardian has a refereeing story involving Newcastle and Brentford [S1]. The headline said it plainly: “Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card” [S1]. The names in the frame: Caoimhín Kelleher and Keith Andrews [S1].\n\nOne detail from the report stands out: “if Brentford get to half-time with 11 men” [S1]. For context, BBC Sport also ran: “Jaissle's improving Newcastle are Premier League's best away team” [S2]. In our Football-Data.co.uk results, Newcastle have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 8 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Brentford have 3 wins, 2 draws and 0 defeats from their last 5 league games: 11 points, 12 scored and 2 conceded [ST2].\n\nWhatever the technology, supporters deserve decisions that are consistent and explained. One more weekend, one more refereeing row, and still no clarity for supporters. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Newcastle",
+    "Brentford"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card. The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their third defeat of the season and pulled level on points with them. They have won four of their past five and the relegation anxiety that was just beginning to sprout at the start of November has been firmly banished. That turnaround has been based on form away from St James’ Park: no side has picked up more away points this season than Newcastle. “We deliver our best in away matches,” said Matthias Jaissle, “but I can’t find a reason why it’s different from playing at home. In these matches we are turning little things in our direction.”",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Jaissle's improving Newcastle are Premier League's best away team. Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 8 goals scored, 4 conceded (sequence DWWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 12 goals scored, 2 conceded (sequence WWDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T13:30:13+00:00",
+  "draft_id": "45d653ea87",
+  "story_ids": [
+    "86ae7caa7a4c"
+  ],
+  "mode": "template",
+  "revision": 0
+}
