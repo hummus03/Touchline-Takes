@@ -1,0 +1,82 @@
+{
+  "slug": "preview-aston-villa-v-leeds-united-who-has-the-edge-2026-12-20",
+  "title": "Preview: Aston Villa v Leeds United, who has the edge?",
+  "body": "Aston Villa host Leeds United in the Premier League on 2026-12-26 [F1]. The Touchline Takes Analyst model gives Aston Villa a 45% chance of winning, the draw 30% and Leeds United 25% [M1]. In our Football-Data.co.uk results, Aston Villa have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 13 scored and 6 conceded [ST1].\n\nIn our Football-Data.co.uk results, Leeds United have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 9 scored and 4 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-02-21, finished Aston Villa 1-1 Leeds United [ST3]. The latest from The Guardian: “Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Aston Villa [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Aston Villa",
+    "Leeds United"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Aston Villa v Leeds United, Premier League, 2026-12-26.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Aston Villa win 45%, draw 30%, Leeds United win 25%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 13 goals scored, 6 conceded (sequence DDWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 9 goals scored, 4 conceded (sequence WWLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-02-21, Aston Villa 1-1 Leeds United.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Vertical Aston Villa put down a marker and make life hard for Paris Saint-Germain | Nick Ames. Aston Villa had the inspirational John McGinn leading the way as depleted PSG show signs of weakness. Just short of the half-hour on a breezy, rumbustious night that should have sent smiles beaming into the early December air, John McGinn sent Maghnes Akliouche halfway back to Parc des Princes with a mesmerising turn and glide that opened up the pitch.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league"
+    }
+  ],
+  "published_at": "2026-12-20T22:32:27+00:00",
+  "draft_id": "e53cfcbbc5",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
