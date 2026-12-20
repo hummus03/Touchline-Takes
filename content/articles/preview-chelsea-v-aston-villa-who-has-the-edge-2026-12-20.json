@@ -1,0 +1,82 @@
+{
+  "slug": "preview-chelsea-v-aston-villa-who-has-the-edge-2026-12-20",
+  "title": "Preview: Chelsea v Aston Villa, who has the edge?",
+  "body": "Chelsea host Aston Villa in the Premier League on 2026-12-21 [F1]. The Touchline Takes Analyst model gives Chelsea a 32% chance of winning, the draw 20% and Aston Villa 48% [M1]. In our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 11 scored and 11 conceded [ST1].\n\nIn our Football-Data.co.uk results, Aston Villa have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 13 scored and 6 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-03-04, finished Aston Villa 1-4 Chelsea [ST3]. The latest from The Guardian: “Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead” [S1].\n\nThis is the kind of fixture where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in. The Touchline Take: back Aston Villa [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Aston Villa"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Chelsea v Aston Villa, Premier League, 2026-12-21.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Chelsea win 32%, draw 20%, Aston Villa win 48%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 11 goals scored, 11 conceded (sequence LLWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 13 goals scored, 6 conceded (sequence DDWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-03-04, Aston Villa 1-4 Chelsea.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead. For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After squandering three points in stoppage time at Chelsea on Wednesday, here they threw away a 3-0 half-time lead, Aston Villa snatching a point with almost the last kick of the game. In midweek, they led with 93 minutes and 48 seconds showing on the Stamford Bridge clocks, and here with 94 minutes and 56 seconds gone.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report"
+    }
+  ],
+  "published_at": "2026-12-20T22:32:23+00:00",
+  "draft_id": "b03a1a0215",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
