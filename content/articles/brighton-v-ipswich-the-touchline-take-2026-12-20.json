@@ -1,0 +1,65 @@
+{
+  "slug": "brighton-v-ipswich-the-touchline-take-2026-12-20",
+  "title": "Brighton v Ipswich: the Touchline Take",
+  "body": "The game between Brighton and Ipswich ended 4-0, as reported by Sky Sports [S1]. The headline said it plainly: “Brighton thrash Ipswich to end O'Neil's tenure” [S1]. The names in the frame: Gary O'Neil [S1].\n\nFor context, Sky Sports also ran: “Ipswich sack manager O'Neil” [S2]. In our Football-Data.co.uk results, Brighton have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 2 scored and 4 conceded [ST1]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 11 conceded [ST2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The Touchline Take: Brighton earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Brighton",
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Brighton thrash Ipswich to end O'Neil's tenure. Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich sack manager O'Neil. Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 4 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 11 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T22:32:06+00:00",
+  "draft_id": "9c19f20c77",
+  "story_ids": [
+    "f4c55900d8d1"
+  ],
+  "mode": "template",
+  "revision": 0
+}
