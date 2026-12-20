@@ -1,0 +1,64 @@
+{
+  "slug": "tottenham-the-touchline-take-on-the-refereeing-row-2026-12-20",
+  "title": "Tottenham: the Touchline Take on the refereeing row",
+  "body": "BBC Sport has a refereeing story involving Tottenham and Liverpool [S1]. The headline said it plainly: “Spurs crying out for a goalscorer - and a penalty” [S1]. The names in the frame: Dominic Solanke [S1].\n\nFor context, BBC Sport also ran: “Why Spurs should have been given a penalty in Liverpool loss” [S2]. In our Football-Data.co.uk results, Tottenham have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 4 conceded [ST1]. In our Football-Data.co.uk results, Liverpool have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 7 scored and 5 conceded [ST2].\n\nEvery row like this sells, but clarity would serve the game far better. Whatever the technology, supporters deserve decisions that are consistent and explained. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Spurs crying out for a goalscorer - and a penalty. Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Why Spurs should have been given a penalty in Liverpool loss. Why Spurs should have been given a penalty in Liverpool loss",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 4 conceded (sequence WWDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 5 conceded (sequence WDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T13:30:01+00:00",
+  "draft_id": "33a0504964",
+  "story_ids": [
+    "4a158e24604d"
+  ],
+  "mode": "template",
+  "revision": 0
+}
