@@ -1,0 +1,57 @@
+{
+  "slug": "ipswich-the-touchline-take-on-the-dugout-2026-12-20",
+  "title": "Ipswich: the Touchline Take on the dugout",
+  "body": "BBC Sport has a dugout story involving Ipswich [S1]. The headline said it plainly: “Ipswich sack manager O'Neil after just six months” [S1]. The names in the frame: Gary O'Neil [S1].\n\nFor context, Sky Sports also ran: “Ipswich sack manager O'Neil” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 11 conceded [ST1].\n\nThe sack is the easiest lever to pull and the hardest one to get right. The next appointment matters far more than the timing of this one. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Ipswich sack manager O'Neil after just six months. Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich sack manager O'Neil. Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 11 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T22:32:19+00:00",
+  "draft_id": "f8b7193f45",
+  "story_ids": [
+    "a18addb38213"
+  ],
+  "mode": "template",
+  "revision": 0
+}
