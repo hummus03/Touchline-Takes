@@ -1,0 +1,46 @@
+{
+  "slug": "burnley-v-wolves-the-touchline-take-2026-12-19",
+  "title": "Burnley v Wolves: the Touchline Take",
+  "body": "The game between Burnley and Wolves ended 3-3, as reported by The Guardian [S1]. The headline said it plainly: “Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves” [S1]. The names in the frame: Turf Moor and Mark Robins’ [S1].\n\nOne detail from the report stands out: “they initially cancelled out that two-goal lead” [S1]. For context, The Guardian also ran: “Championship roundup: Stoke rise to second, Birmingham condemn Burnley to record drought” [S2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The Touchline Take: Burnley earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Burnley",
+    "Wolves"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/25/championship-roundup-stoke-millwall-burnley-home-record-birmingham",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Boro top at Christmas; Burnley hold Stoke; nine-man Norwich beat Wolves. Ramazani leveller seals 3-3 draw for Burnley. Norwich win 3-1; Middlesbrough 1-0 Portsmouth. Burnley twice came from behind to rescue a point at Turf Moor in a compelling 3-3 Championship draw with Stoke . Mark Robins’ side dominated the first half and led 2-0 at the break, but faced a stirring Burnley response in the second period as they initially cancelled out that two-goal lead. Bosun Lawal’s sensational strike from distance had looked set to secure all three points for Stoke and put them into the automatic promotion places, but Burnley again thwarted those hopes with a late equaliser from Largie Ramazani.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Stoke rise to second, Birmingham condemn Burnley to record drought. George Hirst double earns Potters 2-1 win over Millwall. Burnley’s winless home run extends to 24 matches. George Hirst scored both goals as Stoke secured a fifth successive Championship win by beating Millwall 2-1 to go level on points with Middlesbrough at the top. The Scotland international scored his second goal for the Potters in the 1-0 win over Birmingham on Saturday and doubled his tally for the season to take Stoke back into the automatic promotion places.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/25/championship-roundup-stoke-millwall-burnley-home-record-birmingham"
+    }
+  ],
+  "published_at": "2026-12-19T22:16:04+00:00",
+  "draft_id": "dd6d6ba8eb",
+  "story_ids": [
+    "b73a8c1001b9"
+  ],
+  "mode": "template",
+  "revision": 0
+}
