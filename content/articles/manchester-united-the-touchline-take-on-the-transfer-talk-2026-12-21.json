@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-21",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "The Guardian has a transfer story involving Manchester United and Arsenal [S1]. The headline said it plainly: “Manchester United target January move for Ollie Watkins in fight to avoid drop” [S1]. The names in the frame: Ollie Watkins and Maurico Pochettino [S1].\n\nOne detail from the report stands out: “Striker currently on a deal worth £280,000 per week” [S1]. For context, Sky Sports also ran: “Arsenal edge thriller to leave Man Utd bottom at Christmas” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 5 scored and 13 conceded [ST1].\n\nIn our Football-Data.co.uk results, Arsenal have 1 win, 4 draws and 0 defeats from their last 5 league games: 7 points, 10 scored and 7 conceded [ST2].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Manchester United target January move for Ollie Watkins in fight to avoid drop. Striker currently on a deal worth £280,000 per week. Arsenal believed to retain an interest in England man. Ollie Watkins is a target for Manchester United in January though there is recognition at the club that a deal for the Al-Hilal striker may prove difficult to conclude. Maurico Pochettino is intent on strengthening his squad in the transfer window next month as he fights to stave off relegation. After the 3-2 defeat at Arsenal on Sunday, United will be bottom on Christmas Day for the first time since 1936 – a campaign that ended in a drop to the second tier.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Arsenal edge thriller to leave Man Utd bottom at Christmas. Arsenal left Manchester United bottom of the table at Christmas for the first time since 1936 with a 3-2 win at the Emirates Stadium.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 5 goals scored, 13 conceded (sequence LLLWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 1 win, 4 draws, 0 defeats, 7 points, 10 goals scored, 7 conceded (sequence DDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-21T16:56:47+00:00",
+  "draft_id": "e4299afa55",
+  "story_ids": [
+    "d1c1809c2bd2"
+  ],
+  "mode": "template",
+  "revision": 0
+}
