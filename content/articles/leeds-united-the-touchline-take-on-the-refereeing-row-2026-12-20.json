@@ -1,0 +1,65 @@
+{
+  "slug": "leeds-united-the-touchline-take-on-the-refereeing-row-2026-12-20",
+  "title": "Leeds United: the Touchline Take on the refereeing row",
+  "body": "Sky Sports has a refereeing story involving Leeds United and Fulham [S1]. The headline said it plainly: “Leeds late show sinks 10-man Fulham as VAR takes centre-stage” [S1]. For context, The Guardian also ran: “Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run” [S2].\n\nIn our Football-Data.co.uk results, Leeds United have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 9 scored and 4 conceded [ST1]. In our Football-Data.co.uk results, Fulham have 0 wins, 3 draws and 2 defeats from their last 5 league games: 3 points, 5 scored and 8 conceded [ST2].\n\nEvery row like this sells, but clarity would serve the game far better. Whatever the technology, supporters deserve decisions that are consistent and explained. The Touchline Take: consistency, please. That is all anyone asks.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Leeds United",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Leeds late show sinks 10-man Fulham as VAR takes centre-stage. Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fifth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run. As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 9 goals scored, 4 conceded (sequence WWLWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 3 draws, 2 defeats, 3 points, 5 goals scored, 8 conceded (sequence DLDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T13:30:06+00:00",
+  "draft_id": "ca41c0aa7c",
+  "story_ids": [
+    "35f6455491e1"
+  ],
+  "mode": "template",
+  "revision": 0
+}
