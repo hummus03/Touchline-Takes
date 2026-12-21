@@ -1,0 +1,65 @@
+{
+  "slug": "nottingham-forest-v-everton-the-touchline-take-2026-12-20",
+  "title": "Nottingham Forest v Everton: the Touchline Take",
+  "body": "Everton beat Nottingham Forest, as reported by The Guardian [S1]. The headline said it plainly: “Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton” [S1]. The names in the frame: For David Moyes and Thierno Barry [S1].\n\nOne detail from the report stands out: “a 500th Premier League match in charge of Everton ended in exasperation” [S1]. For context, The Guardian also ran: “Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure” [S2]. In our Football-Data.co.uk results, Nottingham Forest have 1 win, 3 draws and 1 defeat from their last 5 league games: 6 points, 6 scored and 7 conceded [ST1].\n\nIn our Football-Data.co.uk results, Everton have 0 wins, 2 draws and 3 defeats from their last 5 league games: 2 points, 5 scored and 11 conceded [ST2].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: Everton earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Nottingham Forest",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton. For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the final minute of normal time, Thierno Barry failed to feast on the rebound of a powerful Tyrique George effort. By that point, Forest were clinging on and Everton trying to make up for lost time. A few minutes earlier James Garner struck a post in search of an equaliser after Harrison Armstrong, a player courted by Forest in the summer and part of a lesser-spotted half-time triple substitution, scored his first Everton goal to ensure a grandstand finish. Forest ultimately triumphed courtesy of strikes by Dan Ndoye and Liam Delap, who was forced off through cramp, to leave Everton short of festive cheer despite on Thursday advancing to the Carabao Cup semi-finals .",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure. The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat of the Cod Army’s heroics when they dumped out Arsenal in the last round . If the focus was on Fleetwood in the buildup, Everton were able to ruin the party with limited notice to reach the semi-finals of a major competition for the first time since 2016.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 6 goals scored, 7 conceded (sequence LWDDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 5 goals scored, 11 conceded (sequence LDLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-20T22:32:15+00:00",
+  "draft_id": "af24faf025",
+  "story_ids": [
+    "26f3e78cdc4a"
+  ],
+  "mode": "template",
+  "revision": 0
+}
