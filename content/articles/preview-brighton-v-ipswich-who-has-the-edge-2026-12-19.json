@@ -1,0 +1,82 @@
+{
+  "slug": "preview-brighton-v-ipswich-who-has-the-edge-2026-12-19",
+  "title": "Preview: Brighton v Ipswich, who has the edge?",
+  "body": "Brighton host Ipswich in the Premier League on 2026-12-20 [F1]. The Touchline Takes Analyst model gives Brighton a 75% chance of winning, the draw 18% and Ipswich 7% [M1]. In our Football-Data.co.uk results, Brighton have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 2 scored and 4 conceded [ST1].\n\nIn our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 11 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2025-01-16, finished Ipswich 0-2 Brighton [ST3]. The latest from BBC Sport: “How dad's embarrassment was making of Gross at Brighton” [S1].\n\nExpect nerves early and a lot more freedom once the first goal goes in. Form matters, but big games have a habit of ignoring the spreadsheet. The Touchline Take: back Brighton [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Brighton",
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Brighton v Ipswich, Premier League, 2026-12-20.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Brighton win 75%, draw 18%, Ipswich win 7%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 2 goals scored, 4 conceded (sequence LLDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 11 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2025-01-16, Ipswich 0-2 Brighton.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: How dad's embarrassment was making of Gross at Brighton. Pascal Gross says his dad 'embarrassment' at him looking for free-kicks played an important part in him becoming the player he is today at Brighton.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egnw0y0d0o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-19T22:16:17+00:00",
+  "draft_id": "45b9631213",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
