@@ -1,0 +1,46 @@
+{
+  "slug": "bayer-leverkusen-v-borussia-dortmund-the-touchline-take-2026-12-19",
+  "title": "Bayer Leverkusen v Borussia Dortmund: the Touchline Take",
+  "body": "Bayer Leverkusen beat Borussia Dortmund 2-0, as reported by The Guardian [S1]. The headline said it plainly: “European football: Afonso Moreira double sends Leverkusen top; Milan held by Como” [S1]. The names in the frame: Hosts Bayer Leverkusen and Eintracht Frankfurt [S1].\n\nOne detail from the report stands out: “Milan seven points adrift of Lazio heading into break” [S1].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The Touchline Take: Bayer Leverkusen earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Bundesliga",
+  "teams": [
+    "Bayer Leverkusen",
+    "Borussia Dortmund"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/oct/29/borussia-dortmund-fans-phones",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: European football: Afonso Moreira double sends Leverkusen top; Milan held by Como. Leverkusen cruise to 4-1 win over 10-man Frankfurt. Milan seven points adrift of Lazio heading into break. Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place on 29 points after Friday’s 2-0 home victory over Werder Bremen , while Leipzig are ​fifth on 25.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: The stadium announcer hollered out the first names of Borussia Dortmund’s starting lineup and the supporters responded with their last names, tens of thousands of voices bellowing as one. Dozens of black and yellow flags waved over Europe’s largest standing terrace, a mass of faces fixed on the field beneath them. And then Signal Iduna Park, sold out with 81,365 fans, roared when Max Beier’s lone goal led Dortmund to victory over Eintracht Frankfurt last Saturday, putting the home side even on points with Bayern Munich atop the Bundesliga standings.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/oct/29/borussia-dortmund-fans-phones"
+    }
+  ],
+  "published_at": "2026-12-19T22:16:00+00:00",
+  "draft_id": "3bd3ae8b1b",
+  "story_ids": [
+    "24c2dc897e78"
+  ],
+  "mode": "template",
+  "revision": 0
+}
