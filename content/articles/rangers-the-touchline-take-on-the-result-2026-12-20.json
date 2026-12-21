@@ -1,0 +1,57 @@
+{
+  "slug": "rangers-the-touchline-take-on-the-result-2026-12-20",
+  "title": "Rangers: the Touchline Take on the result",
+  "body": "Sky Sports has a match story involving Rangers [S1]. The headline said it plainly: “Sutton: Rangers the team to beat in title race” [S1]. For context, BBC Sport also ran: “Top at Christmas - are McInnes' Rangers finally the real deal?” [S2].\n\nFor context, The Guardian also ran: “Rangers thump Hearts at home to render title race a strictly Glasgow affair” [S3].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Sutton: Rangers the team to beat in title race. \"Today was as strong a performance as I've seen from them but we're not even halfway through the season.\"",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Top at Christmas - are McInnes' Rangers finally the real deal?. Rangers dismantled Hearts at Ibrox for a 17th win in 19 games - are they the team to beat in the Scottish Premiership title race?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62eedw4x7r8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "The Guardian: Rangers thump Hearts at home to render title race a strictly Glasgow affair. Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now the legitimate favourites for the title. Similarities between this Rangers team and the Hearts side that McInnes guided to within minutes of the championship in May are obvious.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
+    }
+  ],
+  "published_at": "2026-12-20T22:32:11+00:00",
+  "draft_id": "763c80a06a",
+  "story_ids": [
+    "602503dd21e4"
+  ],
+  "mode": "template",
+  "revision": 1
+}
