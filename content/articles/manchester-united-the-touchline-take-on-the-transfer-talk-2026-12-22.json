@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-22",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Manchester United and Liverpool [S1]. The headline said it plainly: “Man Utd want Espanyol's Fernandez - Tuesday's gossip” [S1]. The names in the frame: Roberto Fernandez and Rio Ngumoha [S1].\n\nFor context, BBC Sport also ran: “Man Utd to resurrect Hall interest - Tuesday's gossip” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1]. In our Football-Data.co.uk results, Liverpool have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 5 scored and 6 conceded [ST2].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91x7nz85jo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd want Espanyol's Fernandez - Tuesday's gossip. Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd to resurrect Hall interest - Tuesday's gossip. Manchester United may struggle to prise defender Lewis Hall from Newcastle, Arsenal midfielder Martin Zubimendi is pondering his future, Chelsea eye a double swoop for Barcelona duo, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6d91x7nz85jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 5 goals scored, 6 conceded (sequence DWLDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T01:34:31+00:00",
+  "draft_id": "7408effab2",
+  "story_ids": [
+    "1a6a97aca00a"
+  ],
+  "mode": "template",
+  "revision": 0
+}
