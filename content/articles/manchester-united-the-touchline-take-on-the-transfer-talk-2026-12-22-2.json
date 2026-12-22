@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-22-2",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Manchester United and Aston Villa [S1]. The headline said it plainly: “Man Utd target Watkins has 'no interest' in Premier League return” [S1]. The names in the frame: Ollie Watkins [S1].\n\nFor context, BBC Sport also ran: “Why is Crystal Palace v Man United at 7pm on Sunday?” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1]. In our Football-Data.co.uk results, Aston Villa have 3 wins, 2 draws and 0 defeats from their last 5 league games: 11 points, 15 scored and 6 conceded [ST2].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd target Watkins has 'no interest' in Premier League return. Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Why is Crystal Palace v Man United at 7pm on Sunday?. Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 15 goals scored, 6 conceded (sequence DWDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T15:05:23+00:00",
+  "draft_id": "ed9aed8a3f",
+  "story_ids": [
+    "ac4a2bf4d414"
+  ],
+  "mode": "template",
+  "revision": 0
+}
