@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-v-aston-villa-the-touchline-take-2026-12-22",
+  "title": "Chelsea v Aston Villa: the Touchline Take",
+  "body": "Aston Villa beat Chelsea 2-0, as reported by Sky Sports [S1]. The headline said it plainly: “Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red” [S1]. The names in the frame: Joao Gomes [S1].\n\nOne detail from the report stands out: “Alysson scored twice before having his red card controversially overturned” [S1]. For context, BBC Sport also ran: “One rushed and one overturned - Aston Villa's red card chaos” [S2]. In our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 10 scored and 9 conceded [ST1].\n\nIn our Football-Data.co.uk results, Aston Villa have 3 wins, 2 draws and 0 defeats from their last 5 league games: 11 points, 15 scored and 6 conceded [ST2].\n\nIt was the kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will. The Touchline Take: Aston Villa earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Aston Villa"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red. Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: One rushed and one overturned - Aston Villa's red card chaos. They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 10 goals scored, 9 conceded (sequence LWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 15 goals scored, 6 conceded (sequence DWDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T01:34:22+00:00",
+  "draft_id": "e608fba0c8",
+  "story_ids": [
+    "2864047fd248"
+  ],
+  "mode": "template",
+  "revision": 0
+}
