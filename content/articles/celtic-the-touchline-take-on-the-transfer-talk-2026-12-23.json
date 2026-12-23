@@ -1,0 +1,69 @@
+{
+  "slug": "celtic-the-touchline-take-on-the-transfer-talk-2026-12-23",
+  "title": "Celtic: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Celtic [S1]. The headline said it plainly: “Celtic's Trusty attracting MLS interest - gossip” [S1]. For context, BBC Sport also ran: “Hassan removes Celtic mentions from social media - gossip” [S2].\n\nFor context, BBC Sport also ran: “Celtic consider move for midfielder Ashour - gossip” [S3]. For context, BBC Sport also ran: “Celtic not considering Hassan sale - gossip” [S4].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Celtic's Trusty attracting MLS interest - gossip. Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Hassan removes Celtic mentions from social media - gossip. Celtic winger removes Celtic mentions from social media as veteran former Dundee United player finds new club.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2jne58qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "BBC Sport: Celtic consider move for midfielder Ashour - gossip. Celtic linked with Egypt midfielder as Rangers prepare to offload striker...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6lymzn0lx02o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S4",
+      "kind": "story",
+      "text": "BBC Sport: Celtic not considering Hassan sale - gossip. Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-23T14:58:06+00:00",
+  "draft_id": "e2b0a1bb74",
+  "story_ids": [
+    "40faa56301ba"
+  ],
+  "mode": "template",
+  "revision": 2
+}
