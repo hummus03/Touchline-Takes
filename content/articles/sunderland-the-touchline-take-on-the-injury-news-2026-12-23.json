@@ -1,0 +1,57 @@
+{
+  "slug": "sunderland-the-touchline-take-on-the-injury-news-2026-12-23",
+  "title": "Sunderland: the Touchline Take on the injury news",
+  "body": "BBC Sport has an injury update involving Sunderland [S1]. The headline said it plainly: “Sunderland's Brobbey suffers 'significant' injury setback” [S1]. The names in the frame: Brian Brobbey [S1].\n\nFor context, The Guardian also ran: “Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait” [S2]. In our Football-Data.co.uk results, Sunderland have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 6 scored and 8 conceded [ST1].\n\nThis is where squad depth gets tested, and that is where seasons are quietly decided. This is exactly the kind of blow that exposes a thin bench. The Touchline Take: how the squad copes will define the next month.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Sunderland's Brobbey suffers 'significant' injury setback. Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait. The Magpies have not won a league Tyne-Wear derby since 2011 but will be favourites when they host Le Bris’s injury-hit side. After spending much of his life based within a long goal-kick of Brittany’s coastline Regis Le Bris, is said to be a pretty decent surfer. Sunderland’s manager has certainly spent sufficient time on enough beaches to know that a closeout wave spells big trouble.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 8 conceded (sequence LLWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-23T23:45:36+00:00",
+  "draft_id": "a3eccac73c",
+  "story_ids": [
+    "18c2fd6e7c26"
+  ],
+  "mode": "template",
+  "revision": 0
+}
