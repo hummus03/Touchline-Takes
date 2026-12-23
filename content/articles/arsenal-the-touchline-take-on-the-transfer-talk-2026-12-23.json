@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-the-touchline-take-on-the-transfer-talk-2026-12-23",
+  "title": "Arsenal: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Arsenal [S1]. The headline said it plainly: “Northampton sign son of former Arsenal midfielder Edu” [S1]. The names in the frame: Luigi Gaspar [S1].\n\nFor context, BBC Sport also ran: “Arsenal midfielder Rice commits to new long-term contract” [S2]. In our Football-Data.co.uk results, Arsenal have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 11 scored and 7 conceded [ST1].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Northampton sign son of former Arsenal midfielder Edu. Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal midfielder Rice commits to new long-term contract. Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 11 goals scored, 7 conceded (sequence DDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-23T23:45:32+00:00",
+  "draft_id": "4428b6e3fb",
+  "story_ids": [
+    "ca798d487bb2"
+  ],
+  "mode": "template",
+  "revision": 0
+}
