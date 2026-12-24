@@ -1,0 +1,64 @@
+{
+  "slug": "arsenal-the-touchline-take-on-the-transfer-talk-2026-12-24",
+  "title": "Arsenal: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Arsenal and Chelsea [S1]. The headline said it plainly: “Arsenal back in for Vinicius Jr - Friday's gossip” [S1]. The names in the frame: Vinicius Jr and Louis Page [S1].\n\nFor context, BBC Sport also ran: “The Arsenal youngster stepping out of his comfort zone to make a name for himself” [S2]. In our Football-Data.co.uk results, Arsenal have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 11 scored and 7 conceded [ST1]. In our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 10 scored and 9 conceded [ST2].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal back in for Vinicius Jr - Friday's gossip. Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: The Arsenal youngster stepping out of his comfort zone to make a name for himself. BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 11 goals scored, 7 conceded (sequence DDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 10 goals scored, 9 conceded (sequence LWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-24T23:33:35+00:00",
+  "draft_id": "12ca5a3d88",
+  "story_ids": [
+    "6c288983b457"
+  ],
+  "mode": "template",
+  "revision": 0
+}
