@@ -1,0 +1,57 @@
+{
+  "slug": "ipswich-the-touchline-take-on-the-dugout-2026-12-24",
+  "title": "Ipswich: the Touchline Take on the dugout",
+  "body": "Sky Sports has a dugout story involving Ipswich [S1]. The headline said it plainly: “Ipswich fail to reach agreement with England's Barry as new head coach” [S1]. The names in the frame: Anthony Barry [S1].\n\nFor context, BBC Sport also ran: “Barry to remain with England as Ipswich move off” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 13 conceded [ST1].\n\nThe next appointment matters far more than the timing of this one. Every board loves a fresh start; fans just want a plan that survives a bad month. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich fail to reach agreement with England's Barry as new head coach. Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Barry to remain with England as Ipswich move off. Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 13 conceded (sequence DLLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-24T14:54:33+00:00",
+  "draft_id": "cd474eb4e6",
+  "story_ids": [
+    "93181d8b4828"
+  ],
+  "mode": "template",
+  "revision": 0
+}
