@@ -1,0 +1,82 @@
+{
+  "slug": "preview-everton-v-sunderland-who-has-the-edge-2026-12-22",
+  "title": "Preview: Everton v Sunderland, who has the edge?",
+  "body": "Everton host Sunderland in the Premier League on 2026-12-26 [F1]. The Touchline Takes Analyst model gives Everton a 42% chance of winning, the draw 26% and Sunderland 32% [M1]. In our Football-Data.co.uk results, Everton have 0 wins, 2 draws and 3 defeats from their last 5 league games: 2 points, 6 scored and 9 conceded [ST1].\n\nIn our Football-Data.co.uk results, Sunderland have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 6 scored and 8 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-05-17, finished Everton 1-3 Sunderland [ST3]. The latest from The Guardian: “Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Everton",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Everton v Sunderland, Premier League, 2026-12-26.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Everton win 42%, draw 26%, Sunderland win 32%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 6 goals scored, 9 conceded (sequence DLDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 8 conceded (sequence LLWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-17, Everton 1-3 Sunderland.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton. For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the final minute of normal time, Thierno Barry failed to feast on the rebound of a powerful Tyrique George effort. By that point, Forest were clinging on and Everton trying to make up for lost time.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
+    }
+  ],
+  "published_at": "2026-12-22T01:34:35+00:00",
+  "draft_id": "020deab050",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
