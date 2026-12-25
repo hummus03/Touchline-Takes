@@ -1,0 +1,57 @@
+{
+  "slug": "bayern-munich-the-touchline-take-on-the-transfer-talk-2026-12-21",
+  "title": "Bayern Munich: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Bayern Munich and Liverpool [S1]. The headline said it plainly: “Bayern confident of Ngumoha deal - Monday's gossip” [S1]. The names in the frame: Rio Ngumoha and Nick Woltemade [S1].\n\nFor context, BBC Sport also ran: “Bayern still want Ngumoha deal - Wednesday's gossip” [S2]. In our Football-Data.co.uk results, Liverpool have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 7 scored and 5 conceded [ST1].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Bundesliga",
+  "teams": [
+    "Bayern Munich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Bayern confident of Ngumoha deal - Monday's gossip. Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Bayern still want Ngumoha deal - Wednesday's gossip. Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 5 conceded (sequence WDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-21T16:56:57+00:00",
+  "draft_id": "04a7516790",
+  "story_ids": [
+    "aa0da559d39c"
+  ],
+  "mode": "template",
+  "revision": 0
+}
