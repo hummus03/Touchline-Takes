@@ -1,0 +1,64 @@
+{
+  "slug": "ipswich-the-touchline-take-on-the-dugout-2026-12-22",
+  "title": "Ipswich: the Touchline Take on the dugout",
+  "body": "The Guardian has a dugout story involving Ipswich and Brighton [S1]. The headline said it plainly: “England assistant Anthony Barry in talks to become Ipswich manager” [S1]. The names in the frame: Gary O’Neil and Anthony Barry [S1].\n\nOne detail from the report stands out: “the Football Association to rubber-stamp the 40-year-old’s first senior managerial role” [S1]. For context, Sky Sports also ran: “Ipswich sack manager O'Neil” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 13 conceded [ST1].\n\nIn our Football-Data.co.uk results, Brighton have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 2 conceded [ST2].\n\nEvery board loves a fresh start; fans just want a plan that survives a bad month. The sack is the easiest lever to pull and the hardest one to get right. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: England assistant Anthony Barry in talks to become Ipswich manager. Barry closes in on first senior managerial role. Gary O’Neil was sacked after 4-0 loss by Brighton. Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premier League season. Talks are understood to be ongoing between Ipswich, Barry and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role. Should all parties reach agreement Barry will replace Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton brought up 10 games without a win for the relegation strugglers. They are 19th in the top flight, although only a point from safety, and better was expected after a hefty summer spend of around £200m.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich sack manager O'Neil. Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 13 conceded (sequence DLLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 2 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T23:53:17+00:00",
+  "draft_id": "2f3c45f8a5",
+  "story_ids": [
+    "b6e6210528cf"
+  ],
+  "mode": "template",
+  "revision": 0
+}
