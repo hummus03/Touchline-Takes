@@ -1,0 +1,64 @@
+{
+  "slug": "sunderland-the-touchline-take-on-the-transfer-talk-2026-12-22",
+  "title": "Sunderland: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Sunderland and Manchester United [S1]. The headline said it plainly: “Sunderland want Amad return - Wednesday's gossip” [S1]. The names in the frame: Amad Diallo and Victor Osimhen [S1].\n\nFor context, BBC Sport also ran: “Osimhen keen on Man Utd move - Saturday's gossip” [S2]. In our Football-Data.co.uk results, Sunderland have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 6 scored and 8 conceded [ST1]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST2].\n\nThe smart money is on patience: rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with care. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj1924wyeo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Sunderland want Amad return - Wednesday's gossip. Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Osimhen keen on Man Utd move - Saturday's gossip. Victor Osimhen is keen on a move to Manchester United, Aston Villa are interested in Amad Diallo and Ivan Toney is a target for Crystal Palace, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj1924wyeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 6 goals scored, 8 conceded (sequence LLWDD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T23:53:26+00:00",
+  "draft_id": "64594a3a7c",
+  "story_ids": [
+    "107c4d23f079"
+  ],
+  "mode": "template",
+  "revision": 0
+}
