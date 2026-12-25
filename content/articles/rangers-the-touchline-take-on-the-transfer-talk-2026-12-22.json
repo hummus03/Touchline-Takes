@@ -1,0 +1,69 @@
+{
+  "slug": "rangers-the-touchline-take-on-the-transfer-talk-2026-12-22",
+  "title": "Rangers: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Rangers [S1]. The headline said it plainly: “Rangers rule out Raskin sale in January - gossip” [S1]. For context, BBC Sport also ran: “Rangers plan January exit for Cifuentes - gossip” [S2].\n\nFor context, BBC Sport also ran: “Rangers explore return for Cerny - gossip” [S3]. For context, BBC Sport also ran: “Rangers midfielder Neil set for two months out - gossip” [S4].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv0llwzn5542o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jeqweg7j2eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq702kr3xd38o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Rangers rule out Raskin sale in January - gossip. Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv0llwzn5542o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Rangers plan January exit for Cifuentes - gossip. Rangers plan January exit for midfielder as Hibs captain speaks of \"shame\" after 4-0 home loss.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jeqweg7j2eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "BBC Sport: Rangers explore return for Cerny - gossip. Two familiar wingers linked with Rangers returns in January as SFA redraft proposals to address youth development crisis...",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq702kr3xd38o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S4",
+      "kind": "story",
+      "text": "BBC Sport: Rangers midfielder Neil set for two months out - gossip. Rangers midfielder Dan Neil is set for a spell on the sidelines after his cup final injury, while Leeds United continue to track Celtic star Camilo Duran.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxzd967z0vj3o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-22T15:05:30+00:00",
+  "draft_id": "2511c840bc",
+  "story_ids": [
+    "b8d4b3563c07"
+  ],
+  "mode": "template",
+  "revision": 2
+}
