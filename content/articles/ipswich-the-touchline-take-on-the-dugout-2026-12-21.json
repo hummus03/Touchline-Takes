@@ -1,0 +1,64 @@
+{
+  "slug": "ipswich-the-touchline-take-on-the-dugout-2026-12-21",
+  "title": "Ipswich: the Touchline Take on the dugout",
+  "body": "The Guardian has a dugout story involving Ipswich and Fulham [S1]. The headline said it plainly: “Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone” [S1]. The names in the frame: Gary O’Neil [S1].\n\nOne detail from the report stands out: “Ipswich without a win in 10 matches” [S1]. For context, BBC Sport also ran: “No win in nine - can O'Neil save big-spending Ipswich?” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 11 conceded [ST1].\n\nIn our Football-Data.co.uk results, Fulham have 0 wins, 3 draws and 2 defeats from their last 5 league games: 3 points, 5 scored and 8 conceded [ST2].\n\nThe sack is the easiest lever to pull and the hardest one to get right. The next appointment matters far more than the timing of this one. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone. Ipswich without a win in 10 matches. Garcia, Pereira and Corberán among contenders. Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly to life in the Premier League after returning last season by winning three of their first six games. But they have not won since a 2-1 victory over Fulham on 10 October and dropped to 19th on Sunday after a disastrous 4-0 defeat at Brighton , a fourth consecutive loss in the top flight.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: No win in nine - can O'Neil save big-spending Ipswich?. Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 11 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 3 draws, 2 defeats, 3 points, 5 goals scored, 8 conceded (sequence DLDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-21T16:56:43+00:00",
+  "draft_id": "78f0961167",
+  "story_ids": [
+    "f51d269d1b7d"
+  ],
+  "mode": "template",
+  "revision": 0
+}
