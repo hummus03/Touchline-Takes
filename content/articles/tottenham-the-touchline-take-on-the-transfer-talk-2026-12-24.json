@@ -1,0 +1,57 @@
+{
+  "slug": "tottenham-the-touchline-take-on-the-transfer-talk-2026-12-24",
+  "title": "Tottenham: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Tottenham [S1]. The headline said it plainly: “Richarlison departs Spurs to join Trabzonspor in £10m deal” [S1]. For context, BBC Sport also ran: “Tottenham agree to sell Richarlison to Trabzonspor” [S2].\n\nIn our Football-Data.co.uk results, Tottenham have 1 win, 2 draws and 2 defeats from their last 5 league games: 5 points, 5 scored and 6 conceded [ST1].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Richarlison departs Spurs to join Trabzonspor in £10m deal. Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Tottenham agree to sell Richarlison to Trabzonspor. Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 5 goals scored, 6 conceded (sequence WDDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-24T14:54:37+00:00",
+  "draft_id": "dd240bf067",
+  "story_ids": [
+    "01db07c171ec"
+  ],
+  "mode": "template",
+  "revision": 0
+}
