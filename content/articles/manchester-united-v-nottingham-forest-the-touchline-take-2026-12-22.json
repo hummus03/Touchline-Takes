@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-united-v-nottingham-forest-the-touchline-take-2026-12-22",
+  "title": "Manchester United v Nottingham Forest: the Touchline Take",
+  "body": "The Guardian has a match story involving Manchester United and Nottingham Forest [S1]. The headline said it plainly: “Manchester United, take heart: the teams bottom on Christmas Day who beat the drop” [S1]. The names in the frame: Christmas Day and Mauricio Pochettino [S1].\n\nOne detail from the report stands out: “Only four clubs in United’s dire position have escaped relegation” [S1]. For context, The Guardian also ran: “Manchester United bottom of Premier League at Christmas after Arsenal resist barrage” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1].\n\nIn our Football-Data.co.uk results, Nottingham Forest have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 8 scored and 6 conceded [ST2].\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. It was the kind of game that tells you more about character than about tactics. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Nottingham Forest"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Manchester United, take heart: the teams bottom on Christmas Day who beat the drop. Only four clubs in United’s dire position have escaped relegation – and this is how they did it. Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points on Christmas Day – and you have 11. So there’s hope! Here is a recap of those four survival stories, which Mauricio Pochettino could perhaps pin to the dressing‑room wall for United’s clash against Nottingham Forest on Sunday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Manchester United bottom of Premier League at Christmas after Arsenal resist barrage. Manchester United will be bottom of the table on Christmas Day and history shows that only four teams during the Premier League era have avoided relegation from this desperate position. Yet anybody who watched their second-half performance here will know there remains hope for them. United trailed 3-1 four minutes after the restart when Kai Havertz exposed their defensive frailties for the umpteenth time.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/arsenal-manchester-united-premier-league-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 8 goals scored, 6 conceded (sequence WDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-22T01:34:26+00:00",
+  "draft_id": "c4fe478435",
+  "story_ids": [
+    "100c892c175b"
+  ],
+  "mode": "template",
+  "revision": 0
+}
