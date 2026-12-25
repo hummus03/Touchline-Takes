@@ -1,0 +1,57 @@
+{
+  "slug": "tottenham-the-touchline-take-on-the-transfer-talk-2026-12-21",
+  "title": "Tottenham: the Touchline Take on the transfer talk",
+  "body": "The Guardian has a transfer story involving Tottenham [S1]. The headline said it plainly: “Tottenham agree €10m deal with Trabzonspor for sale of Richarlison” [S1]. One detail from the report stands out: “Deal to Turkish club would include €2m in add-ons” [S1].\n\nFor context, BBC Sport also ran: “Tottenham agree to sell Richarlison to Trabzonspor” [S2]. In our Football-Data.co.uk results, Tottenham have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 4 conceded [ST1].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Tottenham agree €10m deal with Trabzonspor for sale of Richarlison. Brazil forward has been out in cold since start of season. Deal to Turkish club would include €2m in add-ons. Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil forward to accept the move, although he could have other options and would prefer to stay in the Premier League. What the talks with Trabzonspor have established is the figure at which the club are prepared to do business for a player who has been out in the cold since the beginning of the season.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Tottenham agree to sell Richarlison to Trabzonspor. Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 4 conceded (sequence WWDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-21T16:56:52+00:00",
+  "draft_id": "22f64f8cb6",
+  "story_ids": [
+    "2faa5e507b43"
+  ],
+  "mode": "template",
+  "revision": 0
+}
