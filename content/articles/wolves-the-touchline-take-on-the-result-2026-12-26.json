@@ -1,0 +1,45 @@
+{
+  "slug": "wolves-the-touchline-take-on-the-result-2026-12-26",
+  "title": "Wolves: the Touchline Take on the result",
+  "body": "The Guardian has a match story involving Wolves [S1]. The headline said it plainly: “Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea” [S1]. The names in the frame: Kim Hellberg and Ben Brereton Díaz [S1].\n\nOne detail from the report stands out: “eight-goal thriller at Portsmouth” [S1]. For context, The Guardian also ran: “Championship roundup: Boro go top with win at Preston; Wolves held by Millwall” [S2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Wolves"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea. Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea. Birmingham win away; eight-goal thriller at Portsmouth. Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downward header after getting on the end of a fine cross from Jordan Ayew. Hellberg said: “We weren’t good enough in creating chances. We just didn’t create enough. [But] we missed a lot of players. We’ve had two weeks now of absolute chaos with players disappearing all the time for different reasons on the day before a game.”",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: Boro go top with win at Preston; Wolves held by Millwall. Preston 1-3 Middlesbrough; Wolves 1-1 Millwall. Stoke edge West Brom; West Ham earn welcome win. Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale, putting Boro top of the Championship. Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored their second from just outside the area in the 52nd minute.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom"
+    }
+  ],
+  "published_at": "2026-12-26T22:51:03+00:00",
+  "draft_id": "4eddf136be",
+  "story_ids": [
+    "3bf51027d21e"
+  ],
+  "mode": "template",
+  "revision": 0
+}
