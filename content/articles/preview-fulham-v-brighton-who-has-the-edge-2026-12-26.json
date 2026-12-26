@@ -1,0 +1,82 @@
+{
+  "slug": "preview-fulham-v-brighton-who-has-the-edge-2026-12-26",
+  "title": "Preview: Fulham v Brighton, who has the edge?",
+  "body": "Fulham host Brighton in the Premier League on 2026-12-26 [F1]. The Touchline Takes Analyst model gives Fulham a 17% chance of winning, the draw 25% and Brighton 58% [M1]. In our Football-Data.co.uk results, Fulham have 0 wins, 2 draws and 3 defeats from their last 5 league games: 2 points, 4 scored and 10 conceded [ST1].\n\nIn our Football-Data.co.uk results, Brighton have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 6 scored and 2 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-01-24, finished Fulham 2-1 Brighton [ST3]. The latest from Sky Sports: “Lewis-Potter shines as Brentford cruise to win at Fulham” [S1].\n\nThis is the kind of fixture where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in. The Touchline Take: back Brighton [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Fulham",
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Fulham v Brighton, Premier League, 2026-12-26.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Fulham win 17%, draw 25%, Brighton win 58%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 4 goals scored, 10 conceded (sequence LDDLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 6 goals scored, 2 conceded (sequence LDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-01-24, Fulham 2-1 Brighton.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Lewis-Potter shines as Brentford cruise to win at Fulham. Keane Lewis-Potter impressed in front of watching England boss Thomas Tuchel as Brentford secured a comfortable 2-0 victory over Fulham.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588"
+    }
+  ],
+  "published_at": "2026-12-26T14:16:10+00:00",
+  "draft_id": "e9a70df058",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
