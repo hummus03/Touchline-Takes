@@ -1,0 +1,57 @@
+{
+  "slug": "west-ham-the-touchline-take-on-the-result-2026-12-26",
+  "title": "West Ham: the Touchline Take on the result",
+  "body": "Sky Sports has a match story involving West Ham [S1]. The headline said it plainly: “West Ham latest: Parker sees positives despite draw with Norwich” [S1]. For context, BBC Sport also ran: “Are West Ham's top-two hopes over before Christmas?” [S2].\n\nFor context, Sky Sports also ran: “Why is Championship cheat code Parker finding life tough at West Ham?” [S3].\n\nThat is the sort of afternoon that changes the mood around a dressing room. There is no hiding from a scoreline, and this one will be picked apart all week. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "West Ham"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: West Ham latest: Parker sees positives despite draw with Norwich. West Ham latest: Parker sees positives despite draw with Norwich",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Are West Ham's top-two hopes over before Christmas?. Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S3",
+      "kind": "story",
+      "text": "Sky Sports: Why is Championship cheat code Parker finding life tough at West Ham?. The hope was that relegation would at least give West Ham the opportunity to reset, enjoy some winning football and, ideally, bounce straight back stronger. The reality, however, is proving rather different.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems"
+    }
+  ],
+  "published_at": "2026-12-26T22:51:08+00:00",
+  "draft_id": "891e532d9a",
+  "story_ids": [
+    "cc980b247215"
+  ],
+  "mode": "template",
+  "revision": 1
+}
