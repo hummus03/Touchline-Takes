@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-v-newcastle-the-touchline-take-2026-12-26",
+  "title": "Manchester City v Newcastle: the Touchline Take",
+  "body": "Manchester City beat Newcastle, as reported by The Guardian [S1]. The headline said it plainly: “Doku earns Manchester City win at Newcastle after another Donnarumma howler” [S1]. The names in the frame: For Gianluigi Donnarumma and Jacob Murphy [S1].\n\nFor context, BBC Sport also ran: “Manchester City say their defence is irrefutable - this is their argument” [S2]. In our Football-Data.co.uk results, Manchester City have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 10 scored and 7 conceded [ST1]. In our Football-Data.co.uk results, Newcastle have 4 wins, 0 draws and 1 defeat from their last 5 league games: 12 points, 10 scored and 3 conceded [ST2].\n\nThere is no hiding from a scoreline, and this one will be picked apart all week. It was the kind of game that tells you more about character than about tactics. The Touchline Take: Manchester City earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Newcastle"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Doku earns Manchester City win at Newcastle after another Donnarumma howler. For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has become a diverting subplot. Not that it can be much fun for poor Donnarumma, whose inexplicable first-half decision to throw the ball to Jacob Murphy left him to watch in horror as the Newcastle winger chipped him to equalise, albeit briefly, ensuring the Italian’s name would dominate post-match conversation.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Manchester City say their defence is irrefutable - this is their argument. BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 10 goals scored, 7 conceded (sequence DWDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Newcastle last 5 league matches in Football-Data.co.uk results: 4 wins, 0 draws, 1 defeat, 12 points, 10 goals scored, 3 conceded (sequence WWLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-26T22:50:55+00:00",
+  "draft_id": "c7693752a5",
+  "story_ids": [
+    "9ee4322b2615"
+  ],
+  "mode": "template",
+  "revision": 0
+}
