@@ -1,0 +1,65 @@
+{
+  "slug": "ipswich-v-brentford-the-touchline-take-2026-12-26",
+  "title": "Ipswich v Brentford: the Touchline Take",
+  "body": "The Guardian has a match story involving Ipswich and Brentford [S1]. The headline said it plainly: “Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford” [S1]. The names in the frame: Sone Aluko and Gary O’Neil [S1].\n\nOne detail from the report stands out: “It was the first time in 36 top-flight encounters Ipswich had not conceded” [S1]. For context, Sky Sports also ran: “Ipswich sack manager O'Neil” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 13 conceded [ST1].\n\nIn our Football-Data.co.uk results, Brentford have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 9 scored and 6 conceded [ST2].\n\nThat is the sort of afternoon that changes the mood around a dressing room. There is no hiding from a scoreline, and this one will be picked apart all week. The Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich",
+    "Brentford"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford. Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late winning goal when a header from Issa Diop hit the crossbar.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich sack manager O'Neil. Gary O'Neil has been sacked as Ipswich manager in the wake of Sunday’s 4-0 loss to Brighton.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 13 conceded (sequence DLLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 9 goals scored, 6 conceded (sequence WDDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-26T22:50:59+00:00",
+  "draft_id": "23fc65a9c9",
+  "story_ids": [
+    "1d2a83daa626"
+  ],
+  "mode": "template",
+  "revision": 0
+}
