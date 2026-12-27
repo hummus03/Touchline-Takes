@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-the-touchline-take-on-the-injury-news-2026-12-27",
+  "title": "Chelsea: the Touchline Take on the injury news",
+  "body": "The Guardian has an injury update involving Chelsea and Coventry City [S1]. The headline said it plainly: “João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry” [S1]. The names in the frame: For João Pedro and Xabi Alonso [S1].\n\nOne detail from the report stands out: “the No 9 was grounded by a knee injury” [S1]. For context, Sky Sports also ran: “Joao Pedro hat-trick guides Chelsea to win at Coventry” [S2]. In our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 10 scored and 9 conceded [ST1].\n\nIn our Football-Data.co.uk results, Coventry City have 1 win, 1 draw and 3 defeats from their last 5 league games: 4 points, 4 scored and 13 conceded [ST2].\n\nThis is exactly the kind of blow that exposes a thin bench. Nobody wins anything in the treatment room, but plenty of seasons are lost there. The Touchline Take: how the squad copes will define the next month.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Coventry City"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry. For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian had put on a clinic in finishing, scoring with all three of his shots on target – but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Joao Pedro hat-trick guides Chelsea to win at Coventry. Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 10 goals scored, 9 conceded (sequence LWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 4 goals scored, 13 conceded (sequence LWLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-27T22:57:08+00:00",
+  "draft_id": "cd65a2b39a",
+  "story_ids": [
+    "f18ae081277f"
+  ],
+  "mode": "template",
+  "revision": 0
+}
