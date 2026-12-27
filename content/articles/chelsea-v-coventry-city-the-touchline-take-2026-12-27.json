@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-v-coventry-city-the-touchline-take-2026-12-27",
+  "title": "Chelsea v Coventry City: the Touchline Take",
+  "body": "Chelsea beat Coventry City 3-1, as reported by Sky Sports [S1]. The headline said it plainly: “Joao Pedro hat-trick guides Chelsea to win at Coventry” [S1]. The names in the frame: Joao Pedro [S1].\n\nFor context, The Guardian also ran: “João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry” [S2]. In our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 10 scored and 9 conceded [ST1]. In our Football-Data.co.uk results, Coventry City have 1 win, 1 draw and 3 defeats from their last 5 league games: 4 points, 4 scored and 13 conceded [ST2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room. The Touchline Take: Chelsea earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Coventry City"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Joao Pedro hat-trick guides Chelsea to win at Coventry. Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry. For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 10 goals scored, 9 conceded (sequence LWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 4 goals scored, 13 conceded (sequence LWLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-27T22:57:04+00:00",
+  "draft_id": "7d4deebba0",
+  "story_ids": [
+    "7f9cd4d1a2d6"
+  ],
+  "mode": "template",
+  "revision": 0
+}
