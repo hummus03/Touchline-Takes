@@ -1,0 +1,58 @@
+{
+  "slug": "manchester-united-the-touchline-take-on-the-transfer-talk-2026-12-27",
+  "title": "Manchester United: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Manchester United and Barcelona [S1]. The headline said it plainly: “Man Utd and Barcelona eye Mateta - Sunday's gossip” [S1]. The names in the frame: Alejandro Balde [S1].\n\nFor context, BBC Sport also ran: “Man Utd target defender Simakan - Friday's gossip” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1].\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If this one goes through, it says plenty about where the club thinks it is heading. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Barcelona"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd and Barcelona eye Mateta - Sunday's gossip. Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd target defender Simakan - Friday's gossip. Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-27T14:39:48+00:00",
+  "draft_id": "fb38b77a19",
+  "story_ids": [
+    "006c45e2fa90"
+  ],
+  "mode": "template",
+  "revision": 0
+}
