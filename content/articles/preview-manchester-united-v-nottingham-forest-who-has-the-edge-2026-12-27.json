@@ -1,0 +1,82 @@
+{
+  "slug": "preview-manchester-united-v-nottingham-forest-who-has-the-edge-2026-12-27",
+  "title": "Preview: Manchester United v Nottingham Forest, who has the edge?",
+  "body": "Manchester United host Nottingham Forest in the Premier League on 2026-12-27 [F1]. The Touchline Takes Analyst model gives Manchester United a 41% chance of winning, the draw 21% and Nottingham Forest 38% [M1]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1].\n\nIn our Football-Data.co.uk results, Nottingham Forest have 2 wins, 3 draws and 0 defeats from their last 5 league games: 9 points, 8 scored and 6 conceded [ST2]. The last meeting in our Football-Data.co.uk results, on 2026-05-17, finished Manchester United 3-2 Nottingham Forest [ST3]. The latest from The Guardian: “Manchester United’s tussle with Forest a ‘must-win’, says Pochettino” [S1].\n\nExpect nerves early and a lot more freedom once the first goal goes in. Form matters, but big games have a habit of ignoring the spreadsheet. The Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Nottingham Forest"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Manchester United v Nottingham Forest, Premier League, 2026-12-27.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Manchester United win 41%, draw 21%, Nottingham Forest win 38%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 8 goals scored, 6 conceded (sequence WDDDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-17, Manchester United 3-2 Nottingham Forest.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Manchester United’s tussle with Forest a ‘must-win’, says Pochettino. Bottom club must build momentum, says head coach. ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as United aim to build momentum going into a busy period of fixtures.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league"
+    }
+  ],
+  "published_at": "2026-12-27T14:40:00+00:00",
+  "draft_id": "60b50ef905",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
