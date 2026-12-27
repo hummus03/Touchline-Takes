@@ -1,0 +1,75 @@
+{
+  "slug": "preview-coventry-city-v-chelsea-who-has-the-edge-2026-12-27",
+  "title": "Preview: Coventry City v Chelsea, who has the edge?",
+  "body": "Coventry City host Chelsea in the Premier League on 2026-12-27 [F1]. The Touchline Takes Analyst model gives Coventry City a 30% chance of winning, the draw 18% and Chelsea 52% [M1]. In our Football-Data.co.uk results, Coventry City have 1 win, 1 draw and 3 defeats from their last 5 league games: 4 points, 4 scored and 13 conceded [ST1].\n\nIn our Football-Data.co.uk results, Chelsea have 2 wins, 1 draw and 2 defeats from their last 5 league games: 7 points, 10 scored and 9 conceded [ST2]. The latest from BBC Sport: “Rogers and Palmer shine against former club - Man City v Chelsea player ratings” [S1].\n\nForm matters, but big games have a habit of ignoring the spreadsheet. This is the kind of fixture where one moment of quality settles everything. The Touchline Take: back Chelsea [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Coventry City",
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Coventry City v Chelsea, Premier League, 2026-12-27.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Coventry City win 30%, draw 18%, Chelsea win 52%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 4 goals scored, 13 conceded (sequence LWLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 10 goals scored, 9 conceded (sequence LWWDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Rogers and Palmer shine against former club - Man City v Chelsea player ratings. How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-27T14:39:56+00:00",
+  "draft_id": "e88216f01d",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
