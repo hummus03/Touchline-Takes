@@ -1,0 +1,57 @@
+{
+  "slug": "bayern-munich-the-touchline-take-on-the-transfer-talk-2026-12-26",
+  "title": "Bayern Munich: the Touchline Take on the transfer talk",
+  "body": "BBC Sport has a transfer story involving Bayern Munich and Manchester United [S1]. The headline said it plainly: “Alexander-Arnold linked with Bayern move - Saturday's gossip” [S1]. The names in the frame: Trent Alexander-Arnold and Jarell Quansah [S1].\n\nFor context, BBC Sport also ran: “Bayern want Spurs winger Moore - Monday's gossip” [S2]. In our Football-Data.co.uk results, Manchester United have 1 win, 0 draws and 4 defeats from their last 5 league games: 3 points, 7 scored and 12 conceded [ST1].\n\nIf this one goes through, it says plenty about where the club thinks it is heading. The smart money is on patience: rushed deals rarely age well. The Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Bayern Munich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Alexander-Arnold linked with Bayern move - Saturday's gossip. Trent Alexander-Arnold linked with a move to Bayern Munich, Manchester United target Jarell Quansah and Tottenham join the race to sign Inter striker Marcus Thuram.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Bayern want Spurs winger Moore - Monday's gossip. Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 1 win, 0 draws, 4 defeats, 3 points, 7 goals scored, 12 conceded (sequence LLWLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-26T14:16:01+00:00",
+  "draft_id": "3f59d443c7",
+  "story_ids": [
+    "7e785f319f45"
+  ],
+  "mode": "template",
+  "revision": 0
+}
