@@ -1,0 +1,75 @@
+{
+  "slug": "preview-hull-city-v-leeds-united-who-has-the-edge-2026-12-28",
+  "title": "Preview: Hull City v Leeds United, who has the edge?",
+  "body": "Hull City host Leeds United in the Premier League on 2026-12-29 [F1]. The Touchline Takes Analyst model gives Hull City a 37% chance of winning, the draw 33% and Leeds United 31% [M1]. In our Football-Data.co.uk results, Hull City have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 9 scored and 5 conceded [ST1].\n\nIn our Football-Data.co.uk results, Leeds United have 3 wins, 1 draw and 1 defeat from their last 5 league games: 10 points, 8 scored and 3 conceded [ST2]. The latest from BBC Sport: “Football regulator opens investigation into Hull City” [S1].\n\nExpect nerves early and a lot more freedom once the first goal goes in. Form matters, but big games have a habit of ignoring the spreadsheet. The Touchline Take: too close to call, and the draw is very much in play.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Hull City",
+    "Leeds United"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Hull City v Leeds United, Premier League, 2026-12-29.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Hull City win 37%, draw 33%, Leeds United win 31%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Hull City last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 9 goals scored, 5 conceded (sequence WDWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 8 goals scored, 3 conceded (sequence WLWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Football regulator opens investigation into Hull City. The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-28T17:55:42+00:00",
+  "draft_id": "3121f4a440",
+  "story_ids": [],
+  "mode": "template",
+  "revision": 0
+}
