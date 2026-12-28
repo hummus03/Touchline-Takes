@@ -1,0 +1,64 @@
+{
+  "slug": "ipswich-the-touchline-take-on-the-dugout-2026-12-28",
+  "title": "Ipswich: the Touchline Take on the dugout",
+  "body": "The Guardian has a dugout story involving Ipswich and Brentford [S1]. The headline said it plainly: “Ipswich in advanced talks with Carlos Corberán over becoming head coach” [S1]. The names in the frame: West Brom and Anthony Barry [S1].\n\nOne detail from the report stands out: “who was fired on 20 December” [S1]. For context, The Guardian also ran: “Ipswich pull plug on Anthony Barry move and resume search for new manager” [S2]. In our Football-Data.co.uk results, Ipswich have 0 wins, 1 draw and 4 defeats from their last 5 league games: 1 points, 3 scored and 13 conceded [ST1].\n\nIn our Football-Data.co.uk results, Brentford have 2 wins, 2 draws and 1 defeat from their last 5 league games: 8 points, 9 scored and 6 conceded [ST2].\n\nEvery board loves a fresh start; fans just want a plan that survives a bad month. The sack is the easiest lever to pull and the hardest one to get right. The Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Ipswich in advanced talks with Carlos Corberán over becoming head coach. Former West Brom manager wanted as O’Neil’s successor. Negotiations with Anthony Barry collapsed last week. Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replace Gary O’Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday’s home game against Brentford.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Ipswich pull plug on Anthony Barry move and resume search for new manager. Club were not convinced Tuchel’s No 2 wanted the job. Vítor Pereira and Carlos Corberán back in the running. Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton . However the club have decided to pursue other options after becoming uncertain that Barry wanted to move to Portman Road.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 3 goals scored, 13 conceded (sequence DLLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 9 goals scored, 6 conceded (sequence WDDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-28T17:55:28+00:00",
+  "draft_id": "c4b73332c7",
+  "story_ids": [
+    "05f31c0d7392"
+  ],
+  "mode": "template",
+  "revision": 0
+}
