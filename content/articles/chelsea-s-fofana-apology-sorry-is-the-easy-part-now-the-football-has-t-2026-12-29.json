@@ -1,0 +1,57 @@
+{
+  "slug": "chelsea-s-fofana-apology-sorry-is-the-easy-part-now-the-football-has-t-2026-12-29",
+  "title": "Chelsea's Fofana apology: sorry is the easy part, now the football has to talk",
+  "body": "Wesley Fofana has apologised to Chelsea supporters for a controversial interview he gave to a YouTuber last month [S1][S2]. The defender said that staying quiet afterwards was a \"mistake to stay quiet\" [S1], which tells you he knew the silence had made things worse.\n\nSky Sports ran the same story with the defender admitting his message was wrong [S2]. Both outlets chose the apology as their headline [S1][S2], which shows the row had travelled well beyond the fanbase.\n\nThe apology is the easy part. The side's form gives them a reasonable platform. Chelsea have won three of their last five league games, drawn one and lost one, collecting ten points from a WWDLW run [ST1]. They have scored eleven and conceded seven in that spell [ST1].\n\nThose numbers suggest a side capable of moving on, but the defensive return is the bit the manager will want tidied up. A defender who speaks publicly carries that off-pitch noise into every matchday, so the job now is to keep the focus on the football and let the results do the talking.\n\nThe Touchline Take: a sincere apology, but the real answer will come on the pitch, so keep an eye on it.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: 'Mistake to stay quiet' - Fofana apologises to Chelsea fans. Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: 'My message was wrong': Fofana apologises to Chelsea fans over interview. Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 11 goals scored, 7 conceded (sequence WWDLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T15:52:04+00:00",
+  "draft_id": "a33c463449",
+  "story_ids": [
+    "938faca9a337"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
