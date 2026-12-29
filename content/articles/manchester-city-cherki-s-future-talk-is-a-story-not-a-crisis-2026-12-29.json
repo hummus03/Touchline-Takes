@@ -1,0 +1,45 @@
+{
+  "slug": "manchester-city-cherki-s-future-talk-is-a-story-not-a-crisis-2026-12-29",
+  "title": "Manchester City: Cherki's future talk is a story, not a crisis",
+  "body": "Cherki's future at Manchester City is back in the headlines, with the papers reporting that he is considering his position at the club [S1]. It is the sort of transfer noise that can dominate a week, and it deserves a closer look than a quick scroll.\n\nThe source is a Sky Sports roundup of Tuesday's newspaper stories and transfer rumours, and the headline is the main hook [S1]. Beyond that, the evidence gives us little to build on. There are no details on his reasons or any firm interest elsewhere [S1], so anything louder than the headline is speculation dressed up as news.\n\nThe form around the story matters. In their last five league matches the side have won three, drawn two and lost none, collecting 11 points [ST1]. They have scored 10 and conceded six, with the results running WDDWW [ST1]. Those numbers describe a team that is not in freefall, which makes any talk of a player's exit feel more like a question of ambition than of stability.\n\nThat is the real test for the club. A squad that is winning without having to chase games can afford to listen to rumours, but it cannot afford to let a player's restlessness become a distraction. The best response is to keep the dressing room focused and let the football do the talking.\n\nThe Touchline Take: one to keep an eye on, but don't mistake a newspaper roundup for a done deal.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Papers: Cherki considering his Man City future. The top stories and transfer rumours from Tuesday's newspapers...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 10 goals scored, 6 conceded (sequence WDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T02:31:39+00:00",
+  "draft_id": "54b5949294",
+  "story_ids": [
+    "1f937e2b8ed4"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
