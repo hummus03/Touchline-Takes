@@ -1,0 +1,45 @@
+{
+  "slug": "tottenham-s-dorrington-talk-is-noise-until-the-window-shuts-2026-12-29",
+  "title": "Tottenham's Dorrington talk is noise until the window shuts",
+  "body": "Tottenham centre-back Alfie Dorrington is reportedly poised to leave, with Hibernian said to be interested [S1]. The story is filed as gossip, so nothing here is a done deal [S1]. Talk like this tends to move fast, so keep expectations loose.\n\nThe same report says Besiktas still want Nicolas Raskin but are looking to offload Vaclav Cerny [S1]. That is a two-way shuffle, and it is how squads are usually reshaped rather than simply thinned out.\n\nThe form backdrop matters. Across the last five league matches, Tottenham have won one, drawn two and lost two, scoring four and conceding six, with the run reading DDLLW [ST1]. A leaky back line and a patchy run argue for calm, not a panic sale at the back.\n\nThe smart money is on patience.\n\nIf a centre-back does leave, it says plenty about where the club thinks it is heading.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: 'Hibs eye Tottenham centre-back Dorrington' - gossip. Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 4 goals scored, 6 conceded (sequence DDLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T15:51:54+00:00",
+  "draft_id": "abce638583",
+  "story_ids": [
+    "94870cdf70df"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
