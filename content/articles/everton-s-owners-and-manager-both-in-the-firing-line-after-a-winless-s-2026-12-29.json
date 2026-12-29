@@ -1,0 +1,57 @@
+{
+  "slug": "everton-s-owners-and-manager-both-in-the-firing-line-after-a-winless-s-2026-12-29",
+  "title": "Everton's owners and manager both in the firing line after a winless slide",
+  "body": "Everton are in another storm, and BBC Sport places much of the blame on absent owners [S1]. It is easy to point upstairs, but the side still have to win football matches, and the results are not hiding the problem.\n\nBBC chief football writer Phil McNulty argues that the manager cannot escape responsibility [S1]. The Guardian reports that critics are demanding change and that the thinnest squad in the Premier League exposes a long line of inadequate owners [S2]. Fans booed the side after a failure to beat Fulham at Hill Dickinson Stadium [S2]. Both sides of the argument have a point, and that is what makes this so messy.\n\nThe form backs up the anger. Over the last five league matches, Everton have won none, drawn one and lost four, collecting a single point [ST1]. They have scored five and conceded ten, with the run reading LDLLL [ST1]. Those are not the numbers of a team that is unlucky. They are the numbers of a team that has lost its shape and its confidence at the same time.\n\nThe next test is a home match against Sunderland on Boxing Day, when the manager returns to the touchline with relations with his critics more strained than ever [S2]. Pressure of this kind does not get solved with a press conference. It gets solved with results, and the squad needs to show it can produce them before the stands turn fully hostile.\n\nThe Touchline Take: the boardroom may be the root cause, but the dugout will feel the heat first, and that is where this story will be decided.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Everton owners at heart of crisis - but Moyes must also take blame. Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: David Moyes grapples with dysfunctional club as dark clouds gather at Everton. Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners. When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 10 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T02:31:44+00:00",
+  "draft_id": "41e825938a",
+  "story_ids": [
+    "c56f5a0545b0"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
