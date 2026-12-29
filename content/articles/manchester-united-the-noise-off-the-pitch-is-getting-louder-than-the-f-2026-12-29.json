@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-united-the-noise-off-the-pitch-is-getting-louder-than-the-f-2026-12-29",
+  "title": "Manchester United: the noise off the pitch is getting louder than the football",
+  "body": "Manchester United are struggling this season, and the criticism is now spilling into the media [S1]. Former midfielder Paul Pogba wants ex-players to stop tearing into the current squad in public while the club is going through this rough spell [S1].\n\nAnother voice has joined the debate. Mauricio Pochettino has told everyone connected with the club to drop the negativity and the damaging atmosphere around it [S2]. When a former player and a current head coach make the same complaint from different corners, the mood itself has become part of the trouble.\n\nThe results give that complaint some weight, though not the whole story. In their last five league matches, Manchester United have won two, lost three and collected six points, scoring nine and conceding eight [ST1]. The sequence reads LWLLW, so the wins are there, but the defeats are stacking up and the recent run has been ragged at both ends [ST1].\n\nNobody gets a free pass for those results, and the side cannot hide behind the mood music while the table keeps talking. The complaint is fair, but on its own it is not a defence.\n\nThe Touchline Take: one to keep an eye on, because the next few results will decide whether this noise fades or gets louder.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Pogba urges legends to stop 'killing' Man Utd in media. Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Pochettino: We need to stop being toxic at Man Utd. Mauricio Pochettino has called on everyone at Manchester United to \"stop being toxic\".",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13618521/man-utd-boss-mauricio-pochettino-wants-to-rid-old-trafford-of-toxic-thinking-and-create-different-reality"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 9 goals scored, 8 conceded (sequence LWLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T15:52:09+00:00",
+  "draft_id": "4397841201",
+  "story_ids": [
+    "c3a1b9fe36ef"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
