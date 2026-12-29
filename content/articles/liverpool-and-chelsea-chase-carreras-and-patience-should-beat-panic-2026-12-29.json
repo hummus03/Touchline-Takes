@@ -1,0 +1,65 @@
+{
+  "slug": "liverpool-and-chelsea-chase-carreras-and-patience-should-beat-panic-2026-12-29",
+  "title": "Liverpool and Chelsea Chase Carreras, and Patience Should Beat Panic",
+  "body": "Liverpool and Chelsea are both circling Real Madrid left-back Alvaro Carreras, according to BBC Sport's Tuesday gossip column [S1]. Liverpool have also opened talks for Monaco midfielder Lamine Camara [S2].\n\nChelsea are keen on RB Leipzig winger Antonio Nusa, but Leipzig do not plan to sell him [S2]. Elsewhere, Manchester United winger Amad Diallo is attracting interest from AC Milan and Atletico Madrid [S1], and Richarlison would welcome a move from Tottenham to Manchester United [S2].\n\nThe recent form adds some colour. Liverpool have eight points from their last five league matches, with two wins, two draws and a defeat, scoring five and conceding six [ST1]. Chelsea have ten points from the same span, with three wins, one draw and a defeat, scoring 11 and conceding seven [ST2]. On that evidence, the side with the sharper attack has less need to chase names, and the other has more reason to act.\n\nThe smart money is on patience, because rushed deals rarely age well. Talk is cheap until the paperwork is signed, so the sensible move is to treat every rumour with suspicion.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Liverpool",
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Liverpool & Chelsea eye Carreras - Tuesday's gossip. Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Chelsea in race for Nusa - Friday's gossip. Chelsea are keen on Antonio Nusa but RB Leipzig do not plan to sell the winger, Richarlison would welcome switching Tottenham for Manchester United, Liverpool open talks for Monaco midfielder Lamine Camara, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 5 goals scored, 6 conceded (sequence WLDWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 11 goals scored, 7 conceded (sequence WWDLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-29T02:31:34+00:00",
+  "draft_id": "f795fc4633",
+  "story_ids": [
+    "f097fd37ca41"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
