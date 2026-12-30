@@ -1,0 +1,75 @@
+{
+  "slug": "coventry-city-v-brentford-brentford-look-the-side-to-back-but-expect-a-2026-12-30",
+  "title": "Coventry City v Brentford: Brentford look the side to back, but expect a messy night",
+  "body": "Coventry City host Brentford in the Premier League on 2026-12-30 [F1], and the numbers lean clearly one way before a ball is kicked. Brentford have drawn 1-1 with Manchester City in the Premier League, and BBC Sport's player ratings picked out Anderson and Igor Thiago from that game [S1].\n\nThe recent form is the backbone of this preview. Coventry have four points from their last five league games, with one win, one draw and three defeats, scoring five and conceding 13 [ST1]. Brentford have six points from the same number of games, with one win, three draws and one defeat, scoring five and conceding six [ST2].\n\nThe model puts Coventry at a 17% chance of winning, the draw at 24% and Brentford at 59% [M1]. The gap in goals conceded, 13 against six [ST1][ST2], is the most telling part of that picture. A side that has been leaking goals needs a calm start, and that is the hardest thing to find when the pressure is on.\n\nForm matters, but big games have a habit of ignoring the spreadsheet. Expect nerves early and a lot more freedom once the first goal goes in, because whoever scores first will be playing with a clearer plan. The tighter back line has the better base to work from, and on this evidence that belongs to the visitors.\n\nThe Touchline Take: back the visitors [M1], but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Coventry City",
+    "Brentford"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Coventry City v Brentford, Premier League, 2026-12-30.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Coventry City win 17%, draw 24%, Brentford win 59%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Coventry City last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 5 goals scored, 13 conceded (sequence WLLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 5 goals scored, 6 conceded (sequence DDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City. How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-30T00:50:49+00:00",
+  "draft_id": "be119f235b",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
