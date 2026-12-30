@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-city-0-0-everton-rulli-rescues-a-point-in-a-flat-stalemate-2026-12-30",
+  "title": "Manchester City 0-0 Everton: Rulli Rescues a Point in a Flat Stalemate",
+  "body": "Manchester City and Everton could only manage a goalless draw, and Everton were the better side on the day [S1].\n\nThe point belongs to Geronimo Rulli, who replaced Gianluigi Donnarumma and kept the scoreline level [S1]. Donnarumma's form is already a talking point, with BBC Sport asking why he is struggling and what City should do about it [S2]. Tony Pulis was quoted on how he would handle a goalkeeper making as many mistakes as Donnarumma has this season [S2].\n\nThe form numbers tell the same story. City have 3 wins, 2 draws and 0 defeats from their last five league games, collecting 11 points from 10 goals scored and 6 conceded [ST1]. Everton have 0 wins, 1 draw and 4 defeats in that spell, with just 1 point, 5 goals scored and 10 conceded [ST2].\n\nThe uncomfortable detail for the hosts is the goalkeeping. A squad with that kind of pedigree should not need a change in goal to rescue a result, and the frustration will linger all week. A stand-in saving the day is a fine story for a stand-in, but it is a poor answer for a side with title-level ambitions. The mood in that dressing room will be shaped by how quickly they can fix the problem, not by the fact that they avoided defeat.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester City",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Rulli earns Man City draw with Everton after replacing Donnarumma. Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Why Donnarumma is struggling - and what Man City should do. Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 10 goals scored, 6 conceded (sequence WDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 10 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-30T00:50:24+00:00",
+  "draft_id": "9e4b02ff09",
+  "story_ids": [
+    "2fbe34afbbe0"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
