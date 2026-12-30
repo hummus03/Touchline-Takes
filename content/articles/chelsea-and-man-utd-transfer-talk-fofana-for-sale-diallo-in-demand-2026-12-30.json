@@ -1,0 +1,64 @@
+{
+  "slug": "chelsea-and-man-utd-transfer-talk-fofana-for-sale-diallo-in-demand-2026-12-30",
+  "title": "Chelsea and Man Utd transfer talk: Fofana for sale, Diallo in demand",
+  "body": "Chelsea are reportedly open to selling Wesley Fofana, and Manchester United's Amad Diallo is also in demand [S1]. That is the sort of rumour-mill noise that can look harmless until a deal actually lands on the desk.\n\nEverton are reported to lead the race for Espanyol's Roberto Fernandez, according to the same roundup [S1]. Meanwhile, Manchester United are prepared to let Diallo go next month if a sale would free up funds to strengthen Mauricio Pochettino's squad [S2].\n\nThe recent form adds some weight to the noise. Chelsea have collected three wins, one draw and one defeat from their last five league games, returning 10 points from 11 goals scored and 7 conceded [ST1]. Manchester United's last five have been harder going, with two wins and three defeats, 6 points, and 9 goals scored against 8 conceded [ST2].\n\nOn that evidence, the side with the stronger recent run has far less reason to panic-sell. The smart money is on patience, because rushed deals rarely age well, and a hasty sale usually looks worse by the end of the season.\n\nThe Touchline Take: a sale that goes through says plenty about where the club thinks it is heading, so judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Chelsea open to selling Fofana - Wednesday's gossip. Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd transfer stance could open door to Amad exit. Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 11 goals scored, 7 conceded (sequence WWDLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 9 goals scored, 8 conceded (sequence LWLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-30T00:50:39+00:00",
+  "draft_id": "f607694315",
+  "story_ids": [
+    "ee7024bd8836"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
