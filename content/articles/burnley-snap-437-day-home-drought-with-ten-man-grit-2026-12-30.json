@@ -1,0 +1,57 @@
+{
+  "slug": "burnley-snap-437-day-home-drought-with-ten-man-grit-2026-12-30",
+  "title": "Burnley Snap 437-Day Home Drought With Ten-Man Grit",
+  "body": "Burnley finally won a home league game, beating Lincoln 1-0 [S1]. Sky framed it as their first home win of 2026, arriving at the last possible moment [S2].\n\nThe match turned on a red card. Captain Josh Cullen was sent off, leaving the side with ten men [S1]. Max Alleyne, a 21-year-old on loan from Manchester City, scored the only goal in the 66th minute, his first league goal in his career [S1]. He drove in from the edge of the area after Adam Reach failed to deal with Oliver Sonne's left-wing cross [S1].\n\nThe loan player's parent club is in sharp form. Manchester City have won three, drawn two and lost none of their last five league games, collecting 11 points from a sequence reading WDDWW, with 10 goals scored and 6 conceded [ST1]. A side in that shape is hard to hold off, and a loanee who has learned under that level of consistency brings something useful back to the team that borrowed him.\n\nElsewhere in the division, the picture is grim for the other side in the frame. Preston remain bottom despite a 6-0 thrashing of West Brom [S1]. Big wins don't fix a table on their own, and the lesson is that one result rarely settles a relegation fight.\n\nStill, a ten-man side winning at home after more than a year of waiting deserves credit, not just a footnote. The side showed nerve when it had no right to expect it, and the goal came from the kind of cross-box mistake that good teams punish. The Touchline Take: a scrappy win, but one that could be the start of something, so keep watching.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Burnley"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Championship roundup: 10-man Burnley end 437-day wait for home league win. Clarets win at home in 2026 at final time of asking. Preston still bottom despite thrashing West Brom 6-0. Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne’s left-wing cross with any conviction.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Burnley finally win their first home game of 2026 at the last time of asking. Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 10 goals scored, 6 conceded (sequence WDDWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-30T15:18:16+00:00",
+  "draft_id": "cf8bf7a5aa",
+  "story_ids": [
+    "ed204f265b71"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
