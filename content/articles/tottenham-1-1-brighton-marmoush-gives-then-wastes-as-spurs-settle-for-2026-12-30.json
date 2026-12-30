@@ -1,0 +1,65 @@
+{
+  "slug": "tottenham-1-1-brighton-marmoush-gives-then-wastes-as-spurs-settle-for-2026-12-30",
+  "title": "Tottenham 1-1 Brighton: Marmoush Gives, Then Wastes, as Spurs Settle for a Point",
+  "body": "Omar Marmoush put Tottenham ahead, then fluffed a clear chance that should have settled it [S1].\n\nThe chances kept coming at both ends. Pedro Porro struck a post when clean through in the final minutes, and the match was described as entertaining, with Brighton labelled high-flying [S1]. Tottenham's week also included a 1-1 draw with Fulham, where Lucas Bergvall's deflected strike salvaged a point with Maddison rested [S2].\n\nThe form table tells a sharper story. Tottenham have collected 5 points from their last five league matches, with 1 win, 2 draws and 2 defeats, scoring 4 and conceding 6 [ST1]. Brighton have 11 points from the same span, with 3 wins, 2 draws and no defeats, scoring 10 and conceding just 1 [ST2]. Those figures show one side building momentum and the other leaking goals at the back.\n\nHere is the uncomfortable part for the home side. Momentum like that does not come back on its own; it has to be earned again, and soon.\n\nThe Touchline Take: a point apiece, and nobody fully satisfied.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Tottenham",
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Marmoush scores but wasteful Spurs draw with Brighton. Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Spurs miss Maddison in draw with Fulham. Lucas Bergvall's deflected strike earned Spurs a 1-1 draw with Fulham on a night Roberto De Zerbi opted to rest key man James Maddison.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-fulham/report/559573"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Tottenham last 5 league matches in Football-Data.co.uk results: 1 win, 2 draws, 2 defeats, 5 points, 4 goals scored, 6 conceded (sequence DDLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 10 goals scored, 1 conceded (sequence DDWWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-30T00:50:34+00:00",
+  "draft_id": "90421223de",
+  "story_ids": [
+    "25e14bd87486"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
