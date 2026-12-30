@@ -1,0 +1,65 @@
+{
+  "slug": "everton-and-man-utd-circle-stones-but-everton-s-slide-makes-them-look-2026-12-30",
+  "title": "Everton and Man Utd Circle Stones, but Everton's Slide Makes Them Look Vulnerable",
+  "body": "Everton and Manchester United are both reportedly keen on Stones, according to Sky Sports' roundup of Wednesday's newspapers [S1]. The report is about interest, not a completed deal [S1].\n\nSky ran it alongside another item from the same daily round-up, which reports that Poch is set to appoint Man Utd's first-ever female coach [S2]. That is a separate story, but it shows how crowded the rumour mill has become around the club.\n\nThe form tables tell the sharper story. Everton have one point from their last five league games, with no wins, one draw and four defeats, scoring five and conceding ten, in a run reading LDLLL [ST1]. Manchester United have six points from the same number of matches, with two wins, three defeats, nine goals scored and eight conceded, in a sequence of LWLLW [ST2].\n\nThe side with the worse record should be the one doing the chasing, and a team shipping goals at that rate needs reinforcements more than headlines. Any club linked with a player while its defence is leaking this badly should be asked hard questions about priorities.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Everton",
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613427/man-utd-boss-mauricio-pochettino-to-appoint-clubs-first-ever-female-coach-paper-talk",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Papers: Everton and Man Utd keen on Stones. The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Papers: Poch to appoint Man Utd's first-ever female coach. The top stories and transfer rumours from Wednesday's newspapers...",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613427/man-utd-boss-mauricio-pochettino-to-appoint-clubs-first-ever-female-coach-paper-talk"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 10 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 9 goals scored, 8 conceded (sequence LWLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-30T15:18:21+00:00",
+  "draft_id": "e23d33cdcf",
+  "story_ids": [
+    "fdad9f9fcb5b"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
