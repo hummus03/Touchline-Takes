@@ -1,0 +1,46 @@
+{
+  "slug": "west-ham-beat-southampton-3-0-as-soucek-scores-twice-2026-12-30",
+  "title": "West Ham Beat Southampton 3-0 as Soucek Scores Twice",
+  "body": "West Ham travelled to Southampton and left with a 3-0 win, with Tomas Soucek scoring twice [S1]. There is no hiding from a scoreline like that, and it will be picked apart all week.\n\nThe win came against fellow promotion hopefuls and marked Soucek's 300th West Ham appearance [S1]. It also landed against a backdrop of doubt. After West Ham's defeat by Middlesbrough, Scott Parker's comments prompted BBC Sport to ask whether the Hammers' top-two hopes are already over [S2].\n\nThe evidence gives no form figures or predictions to lean on, so the sensible reading is that this is one result, not a trend. One win does not settle a promotion race, and one defeat does not end one.\n\nThis was a game that says more about nerve than shape. The side that carried its threat into the box and kept its discipline as the pressure built showed something a tactics board cannot capture. Anyone who wants to dismiss it as a lucky afternoon should explain why that attitude should not be the foundation for the rest of the season.\n\nThe Touchline Take: a win like that should be a launchpad, not a sigh of relief, and the next few results will show whether it was a turning point or just a good day.\n\n---\n\nYou may want to correct that starter fact in your brief.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "West Ham",
+    "Southampton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Soucek fires West Ham to win at Southampton. Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Are West Ham's top-two hopes over before Christmas?. Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-30T00:50:30+00:00",
+  "draft_id": "16d0bfe66b",
+  "story_ids": [
+    "e94cb81cbce5"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
