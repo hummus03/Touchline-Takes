@@ -1,0 +1,82 @@
+{
+  "slug": "fulham-v-arsenal-the-numbers-favour-the-visitors-but-expect-a-messy-ni-2026-12-30",
+  "title": "Fulham v Arsenal: the numbers favour the visitors, but expect a messy night",
+  "body": "Fulham host Arsenal in the Premier League on 2026-12-30 [F1]. The hosts arrive in poor form, and the visitors look like the side to back.\n\nThe fixture also comes with a reminder of the past. Peter Storey, who died aged 81, has been remembered by the club he served as a player [S1]. He made 501 appearances for Arsenal from 1965 and was part of the Bertie Mee side that won the league and FA Cup in 1971 [S1]. He won 19 England caps and ended his playing career at Fulham [S1]. It is a nice thread to pull, even if the football itself will be decided by who is in form.\n\nAnd the form is lopsided. Fulham have taken 2 points from their last five league games, with no wins, 2 draws and 3 defeats, conceding 12 [ST1]. Arsenal have collected 9 points from the same span, with 2 wins, 3 draws and no defeats, and have conceded only 6 [ST2]. The last meeting, on 2026-05-02, ended Arsenal 3-0 Fulham [ST3]. Our model puts the hosts' chance of winning at 8%, the draw at 18% and the visitors' win at 74% [M1]. Those figures point in one direction.\n\nStill, the spreadsheet is not the whole story. Expect nerves early on, and a lot more freedom once the first goal goes in, because that is when a tight game opens up and the mistakes start to pile up. Big occasions have a habit of ignoring form, and the side that handles the chaos best usually walks away with the points.\n\nThe Touchline Take: back the away side, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Fulham",
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/17/peter-storey-arsenal-england-dies-aged-81",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Fulham v Arsenal, Premier League, 2026-12-30.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Fulham win 8%, draw 18%, Arsenal win 74%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 3 goals scored, 12 conceded (sequence DDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 10 goals scored, 6 conceded (sequence DDWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-02, Arsenal 3-0 Fulham.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Peter Storey, Arsenal Double winner and England international, dies aged 81. Storey made 501 appearances for Arsenal from 1965. He got 19 England caps and finished career at Fulham. Arsenal have paid tribute to Peter Storey, a key member of their 1971 Double-winning team, after the death of the former England midfielder at the age of 81. Storey was part of the Bertie Mee team that secured the First Division title and FA Cup in a season that remains one of the most celebrated in Arsenal’s history and played 501 times for the club. That places him eighth on their appearances list.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/nov/17/peter-storey-arsenal-england-dies-aged-81"
+    }
+  ],
+  "published_at": "2026-12-30T00:50:43+00:00",
+  "draft_id": "744b995e28",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 2
+}
