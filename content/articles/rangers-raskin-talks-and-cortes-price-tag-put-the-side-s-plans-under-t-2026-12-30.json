@@ -1,0 +1,45 @@
+{
+  "slug": "rangers-raskin-talks-and-cortes-price-tag-put-the-side-s-plans-under-t-2026-12-30",
+  "title": "Rangers: Raskin talks and Cortes price tag put the side's plans under the microscope",
+  "body": "Rangers are reportedly preparing a new contract offer for Nicolas Raskin [S1].\n\nElsewhere, Gornik Zabrze are working to turn the on-loan Celtic midfielder Paulo Bernardo into a permanent signing [S1]. Rangers have also reportedly set a new asking price for Cortes [S2], and some of their players are attracting interest [S2]. Two Hearts players have played down the transfer talk surrounding them [S2], which is a reminder that a lot of this is still rumour rather than movement.\n\nThe evidence offers no form figures or projections to test these stories against, so everything here is reported intent, not proven business. That gap matters. Without hard numbers, fans are left reading tea leaves in the press.\n\nThe smart money is on patience. A contract offer and an asking price are opening positions, not finished deals, and rushed business rarely ages well. The side should be judged on who actually signs and who stays, not on who is being chased in the papers this week.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Rangers set to offer Raskin new deal - Gossip. Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Rangers set new asking price for Cortes - gossip. Rangers players attract interest as Hearts duo play down transfer talk.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjzx9n3v2enwo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-30T15:18:06+00:00",
+  "draft_id": "bbf4db937c",
+  "story_ids": [
+    "8f43b93a1340"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
