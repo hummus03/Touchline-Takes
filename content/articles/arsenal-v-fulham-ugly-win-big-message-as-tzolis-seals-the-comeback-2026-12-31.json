@@ -1,0 +1,65 @@
+{
+  "slug": "arsenal-v-fulham-ugly-win-big-message-as-tzolis-seals-the-comeback-2026-12-31",
+  "title": "Arsenal v Fulham: Ugly Win, Big Message as Tzolis Seals the Comeback",
+  "body": "Arsenal edged past Fulham 2-1, with Tzolis sealing the comeback [S1]. It was not a pretty afternoon, and the side did not pretend otherwise.\n\nThe win kept the pressure on at the top, where Arsenal are still six points clear [S1][S2]. The Guardian's read was that the champions are not playing at their most fluent but keep coming back for more [S1].\n\nThe form guide tells a similar story. Arsenal's last five league matches brought two wins, three draws and no defeats, with nine points from ten goals scored and six conceded [ST1]. Fulham's last five produced two draws and three defeats, with two points from three goals scored and twelve conceded [ST2]. On that evidence, one side has stopped losing while the other has stopped scoring.\n\nThis was the kind of game that tells you more about character than about tactics. A team grinding out a result when the performance is not quite there is learning something no press conference can teach. Results like this shape a season far more than any manager's words ever will.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Fulham"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Tzolis seals comeback as scattergun Arsenal edge out battling Fulham. The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from the champions. And that statement was: we’re not really that good, but we will keep coming. And we are for now better than the rest of you, even with only two engines functioning and a small fire in the galley area.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Arsenal thrash Bournemouth to go six points clear. Arsenal moved six points clear at the top of the Premier League as Martin Odegaard scored twice in a 4-1 win over Bournemouth.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/arsenal-vs-bournemouth/report/559584"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 10 goals scored, 6 conceded (sequence DDWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Fulham last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 3 goals scored, 12 conceded (sequence DDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T00:32:11+00:00",
+  "draft_id": "cc8b45cccc",
+  "story_ids": [
+    "722a3bc0f074"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
