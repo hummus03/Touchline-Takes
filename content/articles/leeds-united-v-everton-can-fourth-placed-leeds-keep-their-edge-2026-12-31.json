@@ -1,0 +1,82 @@
+{
+  "slug": "leeds-united-v-everton-can-fourth-placed-leeds-keep-their-edge-2026-12-31",
+  "title": "Leeds United v Everton: Can Fourth-Placed Leeds Keep Their Edge?",
+  "body": "Leeds United host Everton in the Premier League on 2027-01-01 [F1], and the hosts arrive higher up the table. Leeds have climbed to fourth, the highest they have been at this point of a campaign since 2002 [S1]. Everton, by contrast, have been short of results lately [ST2].\n\nThe BBC has framed the mood around Leeds with 'Passports out for Farke', a piece on why their supporters are daring to think about Europe [S1]. The last meeting offers little guidance either way, finishing Everton 1-1 Leeds United on 2026-01-26 [ST3].\n\nThe recent numbers are where the gap really shows. Leeds have collected 7 points from their last five league games, with two wins, one draw and two defeats, scoring 5 and conceding 5 in the sequence LWDWL [ST1]. Everton have one point from the same number of games, with no wins, one draw and four defeats, scoring 5 and conceding 10 in the sequence LDLLL [ST2].\n\nThe Touchline Takes Analyst model makes the home side the favourite at 49%, with a draw at 29% and the away side at 22% [M1]. Those figures are a lean, not a guarantee, and the side with the better run of results should not assume the spreadsheet will settle this. Form matters, but big games have a habit of ignoring it. The side that concedes first will have the harder night, and the one that handles the early nerves better will be the one that gets the most out of the freedom that follows.\n\nExpect nerves early and a lot more freedom once the first goal goes in.\n\nThe Touchline Take: back the home side, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Leeds United",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Leeds United v Everton, Premier League, 2027-01-01.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Leeds United win 49%, draw 29%, Everton win 22%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 2 wins, 1 draw, 2 defeats, 7 points, 5 goals scored, 5 conceded (sequence LWDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 5 goals scored, 10 conceded (sequence LDLLL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-01-26, Everton 1-1 Leeds United.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: 'Passports out for Farke' - why Leeds fans are dreaming of Europe. Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-31T00:32:25+00:00",
+  "draft_id": "e880235de0",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 2
+}
