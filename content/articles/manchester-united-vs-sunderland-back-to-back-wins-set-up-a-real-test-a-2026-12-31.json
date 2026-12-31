@@ -1,0 +1,65 @@
+{
+  "slug": "manchester-united-vs-sunderland-back-to-back-wins-set-up-a-real-test-a-2026-12-31",
+  "title": "Manchester United vs Sunderland: Back-to-Back Wins Set Up a Real Test at Arsenal",
+  "body": "Manchester United have won two matches in a row after beating Sunderland [S1]. Momentum is fragile in a season that has gone sideways, and this result gives the side something solid to build on before a trip to the top of the table.\n\nThe wider picture was just as eye-catching. Arsenal moved six points clear, while Liverpool produced a stunning comeback [S1]. Into that noise came the forward's claim that self-doubt is behind a nightmare season, and his insistence that the club are \"completely capable\" of upsetting Arsenal at the Emirates on Sunday [S2].\n\nOver their last five league matches, Manchester United have 3 wins, no draws and 2 defeats, taking 9 points from 10 goals scored and 6 conceded [ST1]. Sunderland have 2 wins, 2 draws and 1 defeat in the same span, with 8 points from 7 scored and 6 conceded [ST2]. Those numbers say the side has been streaky rather than steady: a win, a wobble, then wins again. The other side's figures look just as tidy on paper, so nothing about this run should be taken for granted.\n\nHere is the take: the scoreline will be picked apart all week, but the lesson is about character, not tactics. The real test is whether the mindset the forward describes can survive a trip to the league leaders, and whether the manager can turn talk of capability into points.\n\nThe Touchline Take: they earned this one, and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Sunderland"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd beat Sunderland for back-to-back wins. Arsenal go six points clear & Liverpool produce stunning comeback",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Cunha: Mindset is holding Man Utd back - but we can beat Arsenal. Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 10 goals scored, 6 conceded (sequence WLLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Sunderland last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 6 conceded (sequence WDDWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T15:25:32+00:00",
+  "draft_id": "571953a376",
+  "story_ids": [
+    "445e9941dd0f"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
