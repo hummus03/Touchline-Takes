@@ -1,0 +1,65 @@
+{
+  "slug": "chelsea-v-ipswich-chelsea-s-control-exposes-a-relegation-side-in-freef-2026-12-31",
+  "title": "Chelsea v Ipswich: Chelsea's control exposes a relegation side in freefall",
+  "body": "Chelsea won at Ipswich with a dominant performance, Caicedo scoring twice and Rogers and João Pedro also getting on the scoresheet [S1]. There is no hiding from a scoreline, and this one will be picked apart all week.\n\nThe wider picture is bleaker for the home side. Sone Aluko is in caretaker charge, Anthony Barry turned down the job, and talks with Carlos Corberán have not yet produced a deal [S1]. Two years ago to the day, Ipswich had beaten Chelsea to celebrate their only home league win of a doomed campaign, so the parallel is hard to ignore [S1].\n\nThe form table tells the same story. Chelsea have won three, drawn one and lost one of their last five league games, taking 10 points and scoring 11 while conceding seven [ST1]. Ipswich have collected one point from five, with no wins, four defeats and a single goal scored, having conceded 11 [ST2]. Their run reads LLLLD, which is not a blip but a collapse [ST2].\n\nThe real issue is not one bad afternoon. It was the kind of game that tells you more about character than tactics, and this group looks like a side that has stopped believing in itself. A caretaker boss and an unfinished search for a manager is a poor environment for anyone trying to dig out of trouble. Better sides punish that kind of uncertainty, and this one did.\n\nThe Touchline Take: Chelsea earned this one [S1], and now they have to back it up.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Chelsea",
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "kind": "story"
+    },
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double. Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’Neil , Ipswich’s managerial vacancy remains open. After Anthony Barry turned down the opportunity, advanced talks with Carlos Corberán are still yet to bear fruit. “Probably at this point, it’s a short turnaround,” Aluko said when asked if he will take the team for the match against Arsenal on Saturday.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "The Guardian: Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone. Ipswich without a win in 10 matches. Garcia, Pereira and Corberán among contenders. Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly to life in the Premier League after returning last season by winning three of their first six games.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 11 goals scored, 7 conceded (sequence WWDLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 1 goal scored, 11 conceded (sequence LLLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T00:32:07+00:00",
+  "draft_id": "1223e26538",
+  "story_ids": [
+    "849ad6847256"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
