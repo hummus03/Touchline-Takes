@@ -1,0 +1,58 @@
+{
+  "slug": "manchester-united-face-bayern-in-the-matanovic-race-and-form-says-caut-2026-12-31",
+  "title": "Manchester United Face Bayern in the Matanovic Race, and Form Says Caution",
+  "body": "Manchester United are reportedly set to go head-to-head with Bayern Munich for striker Igor Matanovic [S1]. Their interest in Borussia Dortmund defender Nico Schlotterbeck has also surfaced in the gossip columns [S2].\n\nAround the same market, Nottingham Forest are trying to land wingback Maxi Araujo, while Dortmund are keen on Jeremie Frimpong, who is on loan from Liverpool [S1]. Arsenal have not yet started contract talks with Kai Havertz and Martin Odegaard [S2].\n\nThe recent results should make everyone pause. In their last five league matches, United have won two, lost three and collected six points [ST1]. They have scored nine and conceded eight, with a sequence of LWLLW [ST1]. That is a side finding the net with some regularity while leaking almost as much at the other end, and a glamour name will not fix a back line in that condition.\n\nThe smart money is on patience.\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United",
+    "Bayern Munich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd to battle Bayern for Matanovic - Thursday's gossip. Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd target Schlotterbeck move - Thursday's gossip. Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 9 goals scored, 8 conceded (sequence LWLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T00:32:21+00:00",
+  "draft_id": "6b2419aebc",
+  "story_ids": [
+    "23a81e635136"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
