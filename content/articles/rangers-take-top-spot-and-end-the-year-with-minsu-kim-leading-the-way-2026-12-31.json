@@ -1,0 +1,45 @@
+{
+  "slug": "rangers-take-top-spot-and-end-the-year-with-minsu-kim-leading-the-way-2026-12-31",
+  "title": "Rangers take top spot and end the year with Minsu Kim leading the way over Dundee",
+  "body": "Rangers finished the year on top of the table, beating Dundee 3-0 [S1]. Dundee were already down to ten men when the game was decided [S1], so the scoreline tells you a lot about who controlled the match.\n\nThe star was Minsu Kim, who scored his sixth goal in six games [S1]. The win also stretched Rangers' winning run to 11 games [S1]. BBC Sport reported that Derek McInnes said Rangers should not feel any anxiety about going top of the Premiership [S2]. That is a bold thing to say to a squad on a run like this, and it is the sort of line a manager uses when he believes his players will not flinch.\n\nThe numbers back that belief. A run of this length does not happen by accident, and the goal return from one player shows the attack is working without relying on a single moment of luck. The side has momentum, and momentum is hard to fake over a long stretch. The only question is whether that confidence survives the first real pressure of the new year.\n\nThe kind of game that tells you more about character than about tactics. Results like this shape a season far more than any press conference ever will, and the side should be judged on how it handles the weight of leading the table.\n\nThe Touchline Take: file this one under unfinished business.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnqxvy34wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Minsu shines as table-topping Rangers beat Dundee to extend winning run. Minsu Kim scored his sixth goal in six games as Rangers ended the year in style with a 3-0 victory over 10-man Dundee to extend their winning run to 11 games.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/rangers-vs-dundee/report/558457"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: McInnes tempers 'anxiety' as Rangers seek top spot. Rangers should not experience any anxiety about the prospect of going top of the Premiership as they look to extend their winning run, says Derek McInnes.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnqxvy34wo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-31T00:32:16+00:00",
+  "draft_id": "69c0ac66cc",
+  "story_ids": [
+    "f56fd07e4f8f"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
