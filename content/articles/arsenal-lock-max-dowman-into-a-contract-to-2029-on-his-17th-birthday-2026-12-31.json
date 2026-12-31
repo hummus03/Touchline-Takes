@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-lock-max-dowman-into-a-contract-to-2029-on-his-17th-birthday-2026-12-31",
+  "title": "Arsenal lock Max Dowman into a contract to 2029 on his 17th birthday",
+  "body": "Max Dowman signed his first professional contract with Arsenal on his 17th birthday [S1], and BBC Sport covered the same move [S2]. It is a fitting date for a teenager who has been making headlines.\n\nThe deal runs until June 2029, with an option to extend for two more years [S1]. Fifa rules stop under-18s from signing a professional contract longer than three years, and the terms were agreed last January but could not be signed until he turned 17 [S1]. That sequence shows a club keeping its word while still following the rules.\n\nThey have three wins, two draws and no defeats from their last five matches [ST1]. A side on that run can afford to be patient with a young talent rather than panic-buying the next one.\n\nThe teenager says he wants to make more history with the team and called what he has achieved so far \"crazy\" [S1]. The smart money is on patience, because rushed deals rarely age well. A long contract with clear terms protects everyone involved, and the player gets time to grow without being thrown into the deep end.\n\nTalk is cheap until the paperwork is signed, so every rumour in this window deserves suspicion.\n\nThe Touchline Take: this is a sensible piece of business, but the real verdict belongs to the end of the window, not to signing day.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start. Dowman signs first professional deal on 17th birthday. He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an initial deal until June 2029, with an option to extend for another two years. Under Fifa regulations, players under 18 are not permitted to sign a professional contract for longer than three years. Agreement for the deal was reached last January but it couldn’t be signed until he turned 17.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal's Dowman signs first professional contract. Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 6 conceded (sequence DWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T15:25:42+00:00",
+  "draft_id": "039e170f71",
+  "story_ids": [
+    "e05c678208a9"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
