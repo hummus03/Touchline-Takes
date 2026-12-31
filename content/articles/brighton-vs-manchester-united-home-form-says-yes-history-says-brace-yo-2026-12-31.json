@@ -1,0 +1,82 @@
+{
+  "slug": "brighton-vs-manchester-united-home-form-says-yes-history-says-brace-yo-2026-12-31",
+  "title": "Brighton vs Manchester United: Home Form Says Yes, History Says Brace Yourself",
+  "body": "Brighton host Manchester United in the Premier League on 2027-01-02 [F1], and the stakes go beyond three points. For the home side, it is a chance to prove their recent form is no fluke. For the visitors, it is a chance to stop a slide.\n\nBBC Sport has been asking whether Manchester United are this season's Tottenham [S1]. The comparison stings because Tottenham survived an unthinkable relegation last season, rescued on the final day [S1]. The last meeting, on 2026-05-24, finished Brighton 0-3 Manchester United [ST3], and the visitors will not have forgotten that.\n\nBrighton have 3 wins and 2 draws from their last five league games, with 11 points, 10 scored and only 1 conceded [ST1]. Manchester United have 2 wins and 3 defeats in the same span, with 6 points, 9 scored and 8 conceded [ST2]. Our model gives Brighton a 55% chance of winning, the draw 29% and Manchester United 16% [M1]. That is a clear tilt toward the home side, and the defensive record is the main reason to trust it.\n\nStill, form only tells half the story. Big games have a habit of ignoring the spreadsheet, and the side that feels the pressure more is often the one that blinks first. Expect nerves early, then a lot more freedom once the first goal goes in. Whoever scores first will likely be the one who gets to play the game they want.\n\nThe Touchline Take: back the home side, but do not be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Brighton",
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj4gndepk312o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Brighton v Manchester United, Premier League, 2027-01-02.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Brighton win 55%, draw 29%, Manchester United win 16%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 10 goals scored, 1 conceded (sequence DDWWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 2 wins, 0 draws, 3 defeats, 6 points, 9 goals scored, 8 conceded (sequence LWLLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-24, Brighton 0-3 Manchester United.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Are Manchester United this season's Tottenham?. Tottenham escaped an unthinkable Premier League relegation last season on the final day, but are Manchester United in danger of being the new Spurs?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj4gndepk312o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2026-12-31T00:32:29+00:00",
+  "draft_id": "f4c8643f73",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 0
+}
