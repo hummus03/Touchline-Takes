@@ -1,0 +1,57 @@
+{
+  "slug": "leeds-united-farke-s-new-deal-to-2029-is-a-signal-not-a-silver-bullet-2026-12-31",
+  "title": "Leeds United: Farke's new deal to 2029 is a signal, not a silver bullet",
+  "body": "Daniel Farke has agreed a new contract that keeps him at Leeds United until the summer of 2029. [S1][S2]\n\nSky Sports and BBC Sport both carried the news, and the BBC framed it as extending his stay at the club. [S1][S2] This is a contract story rather than a player move, so it says more about who is running the team than about who is arriving.\n\nThe recent results give the decision some backing. Leeds have taken three wins, one draw and one defeat from their last five league matches, collecting 10 points, scoring 10 and conceding 3, in the sequence WDWLW. [ST1] That is a side winning more than it loses and keeping its shape at the back. It is the kind of run that earns a manager the benefit of the doubt, though one good stretch does not settle the bigger questions.\n\nHere is the opinion. Fans love a headline, but a long contract is only useful if the football matches it. Every rumour that follows should be treated with care until it is backed by paperwork and results.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Leeds United"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Farke signs new Leeds contract. Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Farke signs new Leeds deal until 2029. Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 3 conceded (sequence WDWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2026-12-31T15:25:37+00:00",
+  "draft_id": "f2b5fbd9b5",
+  "story_ids": [
+    "9302b537a0b8"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
