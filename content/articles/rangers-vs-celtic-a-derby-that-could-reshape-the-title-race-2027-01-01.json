@@ -1,0 +1,46 @@
+{
+  "slug": "rangers-vs-celtic-a-derby-that-could-reshape-the-title-race-2027-01-01",
+  "title": "Rangers vs Celtic: A Derby That Could Reshape the Title Race",
+  "body": "Rangers and Celtic meet in the first Old Firm game of 2027, and a Rangers win could be a serious step towards ending Celtic's grip on the Premiership [S1]. Sky Sports is wrapping the fixture in manager thoughts, RefCam footage, key stats and a score predictor [S1].\n\nRangers arrive off a dramatic comeback, having edged Aberdeen in a five-goal thriller that also trimmed Celtic's lead at the top [S2]. They now sit a single point off Celtic after fighting back against an Aberdeen side that looked rejuvenated [S2]. Sky Sports ran that result under a headline about cutting Celtic's lead, which tells you where the attention is [S2].\n\nThe numbers that matter are the five goals and that single point [S2]. Neither settles anything alone, but together they suggest the margin is thin enough to flip in one afternoon, and that is why this meeting carries more weight than a routine league game.\n\nA gap this tight rewards nerve more than polish. A side that can come from behind in a wild match has shown it can handle chaos, and a derby asks for exactly that. Every board loves a fresh start, and supporters just want a plan that survives a bad month. The sack is the easiest lever to pull and the hardest one to pull well, and the noise around a big game makes the mistake even more tempting.\n\nThe Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers",
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/rangers-vs-aberdeen/report/578619",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Rangers vs Celtic: Manager thoughts, RefCam, key stats, score predictor & more!. An Old Firm clash never needs any extra hype, but Rangers could take a huge step towards ending Celtic's Premiership dominance by winning the first meeting of 2027.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13627098/rangers-vs-celtic-predict-the-score-as-old-firm-meet-in-scottish-premiership-for-the-first-time-in-2027"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Rangers edge Aberdeen in five-goal thriller to cut Celtic's Premiership lead. Rangers are just one point behind in the Premiership title race after a dramatic fightback against a rejuvenated Aberdeen.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/rangers-vs-aberdeen/report/578619"
+    }
+  ],
+  "published_at": "2027-01-01T00:48:40+00:00",
+  "draft_id": "a401bbab96",
+  "story_ids": [
+    "3cef0492ffb4"
+  ],
+  "mode": "llm",
+  "revision": 2
+}
