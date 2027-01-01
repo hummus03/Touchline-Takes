@@ -1,0 +1,58 @@
+{
+  "slug": "real-madrid-land-jj-gabriel-as-manchester-united-bank-the-fee-and-a-se-2027-01-01",
+  "title": "Real Madrid land JJ Gabriel as Manchester United bank the fee and a sell-on clause",
+  "body": "Real Madrid are set to sign 16-year-old forward JJ Gabriel, and Manchester United are collecting a compensation fee believed to be above the £300,000 Fifa-regulation figure [S1]. Sky Sports reports the two clubs have reached agreement on the deal [S2].\n\nThe forward walked out on United in September, having signed for their academy in 2022 [S1]. Madrid have confirmed he is joining their academy [S1]. United did not want to lose him, but once it was clear he was determined to leave, they moved to make the process as smooth as possible [S1].\n\nThe form guide adds a wrinkle. Over their last five league matches, United have won three, lost two and picked up nine points, scoring 10 and conceding six [ST1]. The sequence reads WLLWW, which points to a side finding its feet after a rocky spell [ST1]. A team on that run can afford to be pragmatic about a teenager who has already made up his mind, but it cannot afford to treat every departure as an acceptable loss.\n\nIt is also a quiet admission that keeping a determined teenager was never going to happen. The bigger question is whether the academy is producing enough players that the club wants to keep, and a single deal cannot answer that.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "La Liga",
+  "teams": [
+    "Real Madrid",
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause. Forward cut ties with United in September. Madrid confirm 16-year-old joining their academy. Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September. United did not want to lose the forward, who signed for the academy in 2022, but once it became clear he was determined to depart they acted to ensure the process was as smooth as possible.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel. Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 10 goals scored, 6 conceded (sequence WLLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T15:54:20+00:00",
+  "draft_id": "b6b26f48c2",
+  "story_ids": [
+    "905fb9097c76"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
