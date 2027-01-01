@@ -1,0 +1,57 @@
+{
+  "slug": "brighton-keep-their-nerve-as-solly-march-heads-to-charlton-2027-01-01",
+  "title": "Brighton keep their nerve as Solly March heads to Charlton",
+  "body": "Brighton have lost a former winger, with Charlton Athletic signing Solly March on a short-term deal [S1]. On paper it is a small piece of business, but it lands in a window where every exit and rumour gets picked over.\n\nBBC Sport treated the move as its Brighton transfer story [S1]. Sky Sports ran a separate update in which Bloom says Hurzeler is not leaving for a long time [S2]. Those two stories point in different directions, and the one that matters most is the one about who stays in charge.\n\nThe form backs up a calm reading. Over the last five league matches, Brighton have picked up three wins and two draws without a defeat, collecting 11 points from the sequence DWWWD while scoring 11 and conceding 2 [ST1]. Results like that do not scream for a panic buy, and a side winning this steadily has little reason to chase the noise.\n\nThe smart money is on patience, because rushed deals rarely age well. Talk is cheap until the paperwork is signed, so treat every rumour with a pinch of salt. Nobody remembers the gossip from deadline week. They remember what the squad looks like at the end of the season.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Brighton"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Charlton sign former Brighton winger March. Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Brighton latest: Hurzeler not leaving for a long time, says Bloom. Brighton latest: Hurzeler not leaving for a long time, says Bloom",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 2 conceded (sequence DWWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T15:54:15+00:00",
+  "draft_id": "6ebcf85dd3",
+  "story_ids": [
+    "d007ec3a4127"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
