@@ -1,0 +1,65 @@
+{
+  "slug": "arsenal-s-alex-scott-chase-a-rumour-worth-watching-not-believing-2027-01-01",
+  "title": "Arsenal's Alex Scott chase: a rumour worth watching, not believing",
+  "body": "Arsenal are reportedly set to rival Chelsea for Alex Scott, according to BBC Sport's Friday gossip round-up [S1]. The same column says RB Leipzig have pushed up their asking price for Antonio Nusa [S1]. A separate BBC piece puts the winger's possible cost at £66m, a fee Arsenal could have to pay [S2].\n\nThe wider gossip is busy too. Real Betis have turned down a Chelsea bid for Jose Morante [S2], and Bayern Munich have officially informed Liverpool of their interest in Rio Ngumoha [S1].\n\nOn the pitch, Arsenal's last five league matches have brought three wins and two draws with no defeats, 11 points from 11 goals scored and 6 conceded [ST1]. Chelsea have 10 points from their last five, with 13 scored and 6 conceded, and one defeat in that run [ST2]. Both sides have been hard to beat, but Chelsea have been the more potent attack of the two [ST1][ST2].\n\nForm like that gives a club the confidence to chase players, and it also raises the stakes. A good run makes a big spend look sensible, but it does not make a rumour true.\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care. If a deal like this does go through, it says plenty about where the manager believes the project is heading.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Chelsea"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kgn532gxo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal to rival Chelsea for Scott - Friday's gossip. Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal target Nusa could cost £66m - Sunday's gossip. Arsenal could have to pay £66m for RB Leipzig's Antonio Nusa, Real Betis reject Chelsea's bid for Jose Morante, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6e9kgn532gxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 6 conceded (sequence DWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Chelsea last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 13 goals scored, 6 conceded (sequence WDLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T00:48:49+00:00",
+  "draft_id": "0b10c485e9",
+  "story_ids": [
+    "770dc0e85c49"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
