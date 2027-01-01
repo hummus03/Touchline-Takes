@@ -1,0 +1,65 @@
+{
+  "slug": "aston-villa-and-liverpool-tyrone-mings-red-card-sparks-appeal-and-fres-2027-01-01",
+  "title": "Aston Villa and Liverpool: Tyrone Mings' red card sparks appeal and fresh VAR anger",
+  "body": "Aston Villa have gone to the Football Association to challenge Tyrone Mings' red card, the dismissal that turned a two-goal lead into a 5-2 defeat to Liverpool on Wednesday [S1]. The referee, Andy Madley, sent him off after a video review, judging his first-half tackle on Alexis Mac Allister to be serious foul play [S1].\n\nThe video assistant referee, Matt Donohue, told Madley that Mings caught Mac Allister \"on the shin, with studs\" and that it was a straight leg [S1]. Unai Emery is unhappy with what he sees as inconsistent VAR decisions [S1]. BBC Sport framed it as a sliding-doors moment, saying the red card helped Liverpool to an improbable comeback while their persistent flaws remain a worry [S2].\n\nThe form guide adds a sting. Villa's last five league matches brought three wins, a draw and a defeat, with 10 points, 15 goals scored and 8 conceded [ST1]. Liverpool's last five brought two wins, two draws and a defeat, with 8 points, 8 scored and 7 conceded [ST2]. Villa had the better points haul over that stretch [ST1][ST2], so losing from that position makes the sending-off even harder to swallow.\n\nWhatever the technology, supporters deserve decisions that are consistent and explained. Another weekend, another refereeing row, and still no clarity for the people paying to watch. A red card that can flip a match should come with a reason anyone can follow, not a shrug and a replay. The manager's complaint is not sour grapes. It is the question every fan in the stadium is asking. That is all anyone asks.\n\nThe Touchline Take: a match-changing red card needs a clear, consistent explanation, and right now nobody has given one.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Aston Villa",
+    "Liverpool"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game. Defender sent off for foul on Alexis Mac Allister in 5-2 loss. Unai Emery unhappy with perceived VAR inconsistencies. Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ first-half tackle on Alexis Mac Allister serious foul play. Villa were leading 2-0 when Mings was sent off after a video review. The video assistant referee, Matt Donohue, advised Madley that Mings caught Mac Allister “on the shin, with studs. Straight leg, serious foul play.”",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: A sliding-doors moment - so will the real Liverpool now stand up?. Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Aston Villa last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 15 goals scored, 8 conceded (sequence DWWWL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Liverpool last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 8 goals scored, 7 conceded (sequence LDWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T15:54:28+00:00",
+  "draft_id": "9d344d997f",
+  "story_ids": [
+    "c0da21534d95"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
