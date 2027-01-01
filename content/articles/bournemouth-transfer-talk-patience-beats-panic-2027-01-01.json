@@ -1,0 +1,45 @@
+{
+  "slug": "bournemouth-transfer-talk-patience-beats-panic-2027-01-01",
+  "title": "Bournemouth Transfer Talk: Patience Beats Panic",
+  "body": "BBC Sport has put Bournemouth in the transfer spotlight through a former player, with veteran striker Brett Pitman at the centre of the story [S1]. The headline describes him as a homegrown ex-Bournemouth striker who has signed for Jersey Bulls [S1].\n\nThe detail matters because the deal is short-term, so it is a small move rather than a statement signing [S1]. Nothing in the evidence links it to a wider overhaul, so anyone reading it as a sign of major changes is getting ahead of the facts. The story is a reminder of how quickly a name from the past can make headlines.\n\nThe form is the real issue. In their last five league matches, Bournemouth have one win, one draw and three defeats, collecting 4 points [ST1]. They have scored 4 and conceded 8 in that run [ST1], and the sequence reads LLDLW [ST1]. That is a side leaking goals and struggling to turn pressure into points. Those numbers point to problems at both ends of the pitch, not a squad that needs a panic buy.\n\nThe smart money is on patience. Any rumour should be treated with care until the paperwork is signed and the player is actually on the training ground. Fans who demand instant reinforcements should ask whether the problem is really a lack of names or a lack of shape and composure.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Bournemouth"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Jersey sign homegrown ex-Bournemouth striker Pitman. Jersey Bulls sign veteran striker Brett Pitman on a short-term basis.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Bournemouth last 5 league matches in Football-Data.co.uk results: 1 win, 1 draw, 3 defeats, 4 points, 4 goals scored, 8 conceded (sequence LLDLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T15:54:24+00:00",
+  "draft_id": "01e09db5da",
+  "story_ids": [
+    "74f35afb8371"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
