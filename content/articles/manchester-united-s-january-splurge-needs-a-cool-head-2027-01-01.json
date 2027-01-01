@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-s-january-splurge-needs-a-cool-head-2027-01-01",
+  "title": "Manchester United's January Splurge Needs a Cool Head",
+  "body": "Manchester United are being linked with a January overhaul, with the Guardian reporting that a move for Quansah or Stones is under consideration [S1]. The noise is loud, but the actual business is still unclear.\n\nThe shortlist includes Igor Matanovic, whose goals are driving Freiburg's title charge, though Bayern Munich are also interested in the Croatia striker [S1]. Sky Sports reports that Mauricio Pochettino is expected to be backed in the window as the club try to fix a disappointing start [S2]. Home wins over Nottingham Forest and Sunderland were apparently not enough to convince Pochettino that the squad needs no major investment this month [S1].\n\nThe form numbers give that argument some weight. United's last five league games brought three wins, two defeats, nine points, ten goals scored and six conceded [ST1]. Forest have picked up six points from their last five, with one win, three draws and one defeat [ST2]. Neither record screams crisis, and neither suggests a side so far adrift that it must spend its way out.\n\nThat is the real point. When results are mixed, the temptation is to buy a headline name and hope the problem disappears. The smart money is on patience, because rushed deals rarely age well, and panic signings made under pressure often cost more than they return. A club with a squad that is close should fix the gaps it can prove, not chase every name in the gossip columns.\n\nTalk is cheap until the paperwork is signed, so treat every rumour with care.\n\nThe Touchline Take: judge the business when the window shuts, not before.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613260/man-utd-transfer-news-calvin-bassey-and-jarrad-branthwaite-among-targets-with-mauricio-pochettino-set-to-be-backed-in-january",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "The Guardian: Football transfer rumours: Manchester United to move for Quansah or Stones?. Today’s rumours will take a cup o’ kindness yet. Transfer window: all the deals from Europe’s top five leagues. Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Sunderland weren’t quite enough to convince Mauricio Pochettino that his squad doesn’t need major investment this month. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s title charge. Sadly for Poch – and Freiburg’s title charge – Bayern Munich are also interested in the Croatia striker.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Man Utd expected to back Poch in January transfer window. Manchester United head coach Mauricio Pochettino is expected to be backed in the January transfer window as the club aim to address their disappointing start to the season.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13613260/man-utd-transfer-news-calvin-bassey-and-jarrad-branthwaite-among-targets-with-mauricio-pochettino-set-to-be-backed-in-january"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 10 goals scored, 6 conceded (sequence WLLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Nottingham Forest last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 6 goals scored, 7 conceded (sequence DDWLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-01T00:48:44+00:00",
+  "draft_id": "2fac9d1d86",
+  "story_ids": [
+    "caf504879395"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
