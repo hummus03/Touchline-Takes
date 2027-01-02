@@ -1,0 +1,65 @@
+{
+  "slug": "calvert-lewin-haunts-old-club-as-leeds-united-beat-everton-2027-01-02",
+  "title": "Calvert-Lewin Haunts Old Club as Leeds United Beat Everton",
+  "body": "Leeds United beat Everton 3-1 [S1], and Dominic Calvert-Lewin was the standout, shining against his former club [S1]. The margin was comfortable, and the result was never really in doubt [S1].\n\nThe goalkeeper was the other talking point. Jordan Pickford had a poor night [S1], and the report suggests it highlighted why he sits behind James Trafford in England's pecking order [S1]. Calvert-Lewin, meanwhile, has signed a new deal that keeps him at Leeds until the summer of 2029 [S2].\n\nThe form guide backs up the mood. Leeds have won three, drawn one and lost one of their last five league games, collecting 10 points from 10 goals scored and conceding 3 [ST1]. Everton have taken just 2 points from their last five, with no wins, two draws and three defeats, and they have conceded 8 [ST2].\n\nResults like this shape a season far more than any press conference ever will. That is the sort of afternoon that changes the mood around a dressing room, and the side on the wrong end has more to fix than one bad night. The winners now have to prove this was a habit, not a highlight.\n\nThe Touchline Take: This was a statement win, and now the side has to back it up with more of the same.",
+  "article_type": "match_report",
+  "league": "Premier League",
+  "teams": [
+    "Leeds United",
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616913/dominic-calvert-lewis-leeds-striker-signs-new-deal-until-2029-with-premier-league-club",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford. Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Calvert-Lewin signs new Leeds deal. Dominic Calvert-Lewin has signed a new deal at Leeds, keeping him at the club until the summer of 2029.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13616913/dominic-calvert-lewis-leeds-striker-signs-new-deal-until-2029-with-premier-league-club"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 3 conceded (sequence WDWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 4 goals scored, 8 conceded (sequence DLLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T00:48:40+00:00",
+  "draft_id": "b55ac3b6d3",
+  "story_ids": [
+    "9617c4545365"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
