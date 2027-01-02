@@ -1,0 +1,82 @@
+{
+  "slug": "brentford-v-crystal-palace-bees-favoured-but-palace-s-turmoil-could-ma-2027-01-02",
+  "title": "Brentford v Crystal Palace: Bees favoured, but Palace's turmoil could make it messy",
+  "body": "Brentford welcome Crystal Palace to the Premier League on 2027-01-02 [F1], and the visitors arrive after a major change at the top. Palace have moved on from manager Pierre Sage after only 16 matches [S1].\n\nIt rarely signals calm, and it leaves the players with plenty to prove before they settle into a new structure.\n\nThe recent form is the clearest evidence here. Brentford have taken 8 points from their last five league games, with two wins, two draws and one defeat, scoring 7 and conceding 6 [ST1]. Palace have 6 points from the same span, with one win, three draws and one defeat, scoring 8 and conceding 9 [ST2]. Brentford have been the more solid side at the back across those five games [ST1][ST2].\n\nOur model makes the home side 70% favourites, with a draw at 18% and Palace at 12% [M1]. The last meeting, on 2026-05-17, ended 2-2 [ST3], so this is not a fixture where either side has been easy to hold.\n\nThis is the kind of match where one moment of quality settles everything. Expect nerves early and a lot more freedom once the first goal goes in, because whoever breaks the deadlock will suddenly have space to use.\n\nThe Touchline Take: back the home side, but don't be shocked if this gets messy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Brentford",
+    "Crystal Palace"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13606476/pierre-sage-crystal-palace-sack-manager-with-club-bottom-of-premier-league-table-after-10-matches",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Brentford v Crystal Palace, Premier League, 2027-01-02.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Brentford win 70%, draw 18%, Crystal Palace win 12%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brentford last 5 league matches in Football-Data.co.uk results: 2 wins, 2 draws, 1 defeat, 8 points, 7 goals scored, 6 conceded (sequence DWLDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Crystal Palace last 5 league matches in Football-Data.co.uk results: 1 win, 3 draws, 1 defeat, 6 points, 8 goals scored, 9 conceded (sequence DWDDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2026-05-17, Brentford 2-2 Crystal Palace.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Crystal Palace sack Sage. Crystal Palace have sacked manager Pierre Sage after just 16 matches.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13606476/pierre-sage-crystal-palace-sack-manager-with-club-bottom-of-premier-league-table-after-10-matches"
+    }
+  ],
+  "published_at": "2027-01-02T14:40:32+00:00",
+  "draft_id": "0b6ed984c8",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 2
+}
