@@ -1,0 +1,64 @@
+{
+  "slug": "manchester-united-quansah-chatter-is-noise-form-is-the-real-story-2027-01-02",
+  "title": "Manchester United: Quansah Chatter Is Noise, Form Is the Real Story",
+  "body": "Manchester United's name is attached to yet another transfer rumour, but BBC Sport has reported that talk of their interest in England defender Jarell Quansah has been dismissed [S1].\n\nThe same coverage has United going head-to-head with Manchester City for Chelsea defender Malo Gusto [S2]. Elsewhere, Rayan Ait-Nouri is reportedly set to leave City [S1], Harvey Elliott could move to Hull [S1], and Leeds United are pursuing Will Lankshear [S2]. That is a lot of names for one week.\n\nForm tells a sharper story. United have won three and lost two of their last five league matches, collecting nine points from ten goals scored and six conceded, in a WLLWW run [ST1]. City have taken two wins and three draws from the same span, also nine points, with eight scored and six conceded, in a DDWWD run and no defeats [ST2].\n\nSame points, different shape. One side has been swinging between wins and defeats, while the other has been very hard to beat. That is the kind of pattern that tells you more than any gossip column.\n\nThe bigger question is who makes the calls from the dugout, because every board loves a fresh start, and fans only want a plan that survives a bad month. Whoever comes next should be judged on that, not on which defender makes the back pages.\n\nThe Touchline Take: get the next appointment right and this is forgotten.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd's Quansah interest dismissed - Saturday's gossip. England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Man Utd & Man City in Gusto battle - Friday's gossip. Manchester United and Manchester City are going head-to-head for Chelsea defender Malo Gusto and Leeds United pursue Will Lankshear, plus more.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86enlly13o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 10 goals scored, 6 conceded (sequence WLLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester City last 5 league matches in Football-Data.co.uk results: 2 wins, 3 draws, 0 defeats, 9 points, 8 goals scored, 6 conceded (sequence DDWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T00:48:45+00:00",
+  "draft_id": "8199d01bde",
+  "story_ids": [
+    "24fd0fa2da5c"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
