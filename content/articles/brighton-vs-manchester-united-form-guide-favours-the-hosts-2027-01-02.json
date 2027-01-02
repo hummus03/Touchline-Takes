@@ -1,0 +1,65 @@
+{
+  "slug": "brighton-vs-manchester-united-form-guide-favours-the-hosts-2027-01-02",
+  "title": "Brighton vs Manchester United: Form Guide Favours the Hosts",
+  "body": "Brighton faced Manchester United at the Amex, and BBC Sport framed the match as Brighton keeping their Champions League push alive at United's expense [S1]. The same coverage marked a 100th appearance and asked who had looked rusty, so individual performances drew as much attention as the table [S1].\n\nBBC Sport also published player ratings from Arsenal against Manchester United, where Guimaraes was praised for shining while Mount had an off day [S2].\n\nThe form numbers tell the sharper story. Brighton's last five league matches brought three wins, two draws and no defeats, with 11 points from 11 goals scored and two conceded [ST1]. Manchester United's last five brought three wins, no draws and two defeats, with 9 points from 10 goals scored and six conceded [ST2]. Both sides can score, but the hosts' record points to a side that is hard to break down, while the visitors' points to one trading goals.\n\nThat is the real concern for the visitors. A team that lets in goals at that rate cannot afford carelessness when the pressure rises, and the questions for them start at the back before anyone talks about their attack.\n\nThe Touchline Take: a record like this makes the hosts a far tougher test than the name on the other side of the pitch suggests, so keep a close eye on the next meeting.",
+  "article_type": "explainer",
+  "league": "Champions League",
+  "teams": [
+    "Brighton",
+    "Manchester United"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Who shone on 100th appearance and who was rusty? Brighton v Man Utd player ratings. Brighton maintain their Champions League push at Manchester United's expense at the Amex - here's how they rated.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c84ggr56pq2do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings. How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Brighton last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 2 conceded (sequence DWWWD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Manchester United last 5 league matches in Football-Data.co.uk results: 3 wins, 0 draws, 2 defeats, 9 points, 10 goals scored, 6 conceded (sequence WLLWW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T14:40:22+00:00",
+  "draft_id": "a43cbdd0a1",
+  "story_ids": [
+    "82d8459b449d"
+  ],
+  "mode": "llm",
+  "revision": 1
+}
