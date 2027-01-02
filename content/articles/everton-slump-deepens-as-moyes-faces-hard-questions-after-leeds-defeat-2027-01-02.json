@@ -1,0 +1,64 @@
+{
+  "slug": "everton-slump-deepens-as-moyes-faces-hard-questions-after-leeds-defeat-2027-01-02",
+  "title": "Everton Slump Deepens as Moyes Faces Hard Questions After Leeds Defeat",
+  "body": "Everton's winless run now stands at nine league games after a Friday defeat to Leeds United, and supporters are letting the manager know how angry they are [S1]. The real question is whether the side can rediscover its identity before the season slips away.\n\nThe BBC put the dilemma neatly in its headline: \"Moyes 'knows Everton DNA' - but can he stop their slump?\" [S1]. David Moyes has also been questioned about his players' desire after a defeat at Nottingham Forest extended the slide [S2].\n\nThe numbers back up the gloom. In their last five league matches, Everton have taken two points from two draws and three defeats, scoring four and conceding eight [ST1]. Leeds United, by contrast, have collected 10 points from three wins, a draw and a defeat, scoring 10 and conceding just three [ST2]. That is not a blip. It is one side heading in one direction and another heading the opposite way.\n\nThe side look fragile at both ends of the pitch, and a team that concedes this often while struggling to score has no margin for error. More tactical tinkering alone will not solve it either. What is missing is belief and bite, and that has to come from the men in the shirts first.\n\nThe Touchline Take: one to keep a close eye on, because the next result will tell us far more than any headline can.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Everton"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Moyes 'knows Everton DNA' - but can he stop their slump?. Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Moyes questions desire as Everton's season continues to drift. David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Everton last 5 league matches in Football-Data.co.uk results: 0 wins, 2 draws, 3 defeats, 2 points, 4 goals scored, 8 conceded (sequence DLLLD).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Leeds United last 5 league matches in Football-Data.co.uk results: 3 wins, 1 draw, 1 defeat, 10 points, 10 goals scored, 3 conceded (sequence WDWLW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T00:48:49+00:00",
+  "draft_id": "f7f7dd6d8d",
+  "story_ids": [
+    "5f8a8a50c508"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
