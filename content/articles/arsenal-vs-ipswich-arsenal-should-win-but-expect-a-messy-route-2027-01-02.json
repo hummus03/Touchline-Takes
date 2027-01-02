@@ -1,0 +1,82 @@
+{
+  "slug": "arsenal-vs-ipswich-arsenal-should-win-but-expect-a-messy-route-2027-01-02",
+  "title": "Arsenal vs Ipswich: Arsenal Should Win, But Expect a Messy Route",
+  "body": "Arsenal host Ipswich in the Premier League on 2027-01-02 [F1]. Arteta says Bukayo Saka is closing in on a return from injury for the Saturday clash [S1].\n\nThe last meeting between these sides finished Ipswich 0-4 Arsenal, on 2025-04-20 [ST3]. Ipswich's recent league form is poor: no wins, one draw and four defeats from five games, with one point, one goal scored and 13 conceded [ST2]. Arsenal's run is far better, with three wins, two draws, no defeats, 11 points, 11 scored and six conceded from their last five league matches [ST1].\n\nOur model gives Arsenal a 90% chance of winning, a draw at 8% and Ipswich just 2% [M1]. Those are hard figures to argue with, and the recent results back them up. The side with the stronger record should be the clear favourite.\n\nStill, a one-sided forecast does not guarantee a one-sided afternoon. This is the kind of fixture where one moment of quality settles everything. Expect nerves early, then a lot more freedom once the first goal goes in. The side chasing the game has little to lose, and that is exactly when a match like this turns scrappy.\n\nThe Touchline Take: back the home side to win, but do not be shocked if the route there is untidy.",
+  "article_type": "preview",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal",
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "football-data.org",
+      "url": "",
+      "kind": "fixture"
+    },
+    {
+      "name": "Touchline Takes Analyst model",
+      "url": "",
+      "kind": "model"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "fixture",
+      "text": "Fixture: Arsenal v Ipswich, Premier League, 2027-01-02.",
+      "source": "football-data.org",
+      "url": ""
+    },
+    {
+      "id": "M1",
+      "kind": "model",
+      "text": "Touchline Takes Analyst model (logistic regression on Football-Data.co.uk results): Arsenal win 90%, draw 8%, Ipswich win 2%.",
+      "source": "Touchline Takes Analyst model",
+      "url": ""
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 6 conceded (sequence DWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST2",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 1 goal scored, 13 conceded (sequence LLLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "ST3",
+      "kind": "stats",
+      "text": "Last meeting in Football-Data.co.uk results: 2025-04-20, Ipswich 0-4 Arsenal.",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    },
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Arteta: Saka closing in on Arsenal return against Ipswich. Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday"
+    }
+  ],
+  "published_at": "2027-01-02T14:40:36+00:00",
+  "draft_id": "7a428b98de",
+  "story_ids": [],
+  "mode": "llm",
+  "revision": 1
+}
