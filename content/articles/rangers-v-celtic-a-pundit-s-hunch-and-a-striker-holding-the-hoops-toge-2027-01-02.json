@@ -1,0 +1,46 @@
+{
+  "slug": "rangers-v-celtic-a-pundit-s-hunch-and-a-striker-holding-the-hoops-toge-2027-01-02",
+  "title": "Rangers v Celtic: A Pundit's Hunch and a Striker Holding the Hoops Together",
+  "body": "Chris Sutton has said he believes Rangers will beat Celtic, the first time in recent years he has felt that way [S1].\n\nHis reasoning is just as pointed. He says Camilo Duran would be the only Celtic player in a combined XI [S1]. BBC Sport has asked the question from the other side, wondering whether Duran's form is papering over cracks at the club [S2].\n\nDuran's 15-goal haul this season has made him invaluable to a Celtic side fighting for European progression [S2]. That kind of dependence looks brilliant until the striker is shackled. When one forward carries this much of the load, every dropped point gets blamed on the wider squad, and every defensive gap gets exposed under a full-blooded derby crowd.\n\nThey are decided by who wants the ball in a dangerous moment, who wins the second challenge, and who stays composed when the noise turns hostile. Those are questions of character, not tactics. The side that can answer them with more than one goalscorer has the better argument.\n\nThis prediction is still a hunch, and hunches are cheap until ninety minutes prove them.\n\nThe Touchline Take: A pundit's belief is a prediction, not a result, so the pressure now sits with whoever takes the field.",
+  "article_type": "match_report",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Rangers",
+    "Celtic"
+  ],
+  "sources": [
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13629324/rangers-vs-celtic-chris-sutton-and-kris-boyd-preview-sundays-old-firm-clash-at-ibrox-live-on-sky-sports",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62klz1wwdn7o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "Sky Sports: Sutton: First time in recent memory I feel Rangers will beat Celtic. Sky Sports’ Chris Sutton admits it is the first time in recent years that he believes Rangers will beat Celtic – and feels striker Camilo Duran would be the only Hoops player to make it into a combined XI.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13629324/rangers-vs-celtic-chris-sutton-and-kris-boyd-preview-sundays-old-firm-clash-at-ibrox-live-on-sky-sports"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: 'Priceless' Duran proves 'the man' but is he papering over cracks at Celtic?. Camilo Duran's 15-goal haul this season has made him an invaluable player for a Celtic side fighting for European progression.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62klz1wwdn7o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2027-01-02T14:40:12+00:00",
+  "draft_id": "50beafb78d",
+  "story_ids": [
+    "1c44decd03d8"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
