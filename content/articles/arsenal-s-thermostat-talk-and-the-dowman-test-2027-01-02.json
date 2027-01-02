@@ -1,0 +1,57 @@
+{
+  "slug": "arsenal-s-thermostat-talk-and-the-dowman-test-2027-01-02",
+  "title": "Arsenal's Thermostat Talk and the Dowman Test",
+  "body": "Arsenal manager Mikel Arteta has given one midfielder the job of thermostat for the side [S1]. That is a heavy label, and it tells you the manager sees this player as the one who controls the temperature when matches turn ugly.\n\nThe same manager has also called teenager Max Dowman a \"special talent\" whom the club \"need to use\" in their bid to retain the Premier League [S2]. BBC Sport covered both comments [S1][S2], which puts two very different messages in the same week: one about steadying the dressing room, the other about trusting youth.\n\nThe form backs up the calm message. Arsenal's last five league matches have brought three wins, two draws and no defeats, a sequence of DWWDW that has earned 11 points [ST1]. In that run they have scored 11 and conceded 6 [ST1]. That is a solid base for a side chasing a title, and it suggests the steadiness the manager is describing is showing on the pitch.\n\nThere is more to this than the headline suggests. The real test is whether the side can keep that calm core while also giving a teenager the freedom to change a big game. If they can do both, the conversation shifts from talking points to trophies.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Arsenal"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Key man Rice is Arsenal's 'thermostat', says Arteta. Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Arsenal must use 'special talent' Dowman - Arteta. Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Arsenal last 5 league matches in Football-Data.co.uk results: 3 wins, 2 draws, 0 defeats, 11 points, 11 goals scored, 6 conceded (sequence DWWDW).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T00:48:54+00:00",
+  "draft_id": "faccf172b1",
+  "story_ids": [
+    "c79faa76d387"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
