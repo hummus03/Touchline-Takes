@@ -1,0 +1,57 @@
+{
+  "slug": "ipswich-hand-benitez-the-dugout-fresh-start-or-fresh-trouble-2027-01-02",
+  "title": "Ipswich Hand Benitez the Dugout: Fresh Start or Fresh Trouble?",
+  "body": "Ipswich have appointed Rafael Benitez as their manager on a deal running until the summer of 2029 [S1][S2]. BBC Sport filed the news as a dugout story [S1], and Sky Sports ran the same appointment [S2].\n\nThe change comes after a rough run. Across their last five league matches, they have taken one point from a draw and four defeats, scoring once and conceding 13, with the sequence reading LLLDL [ST1]. Those are not the numbers of a side that is merely unlucky. They are the numbers of a side that has stopped finding answers.\n\nEvery board loves a fresh start. A new man arrives, the noise drops for a week, and everyone pretends the problems have been handed to someone else. Fans do not need a honeymoon. They need a plan that survives a bad month, because bad months are coming whoever sits in the dugout.\n\nThe sack is the easiest lever to pull and the hardest to get right. The real test here is not the opening press conference. It is what the club does when the next three results go badly and the easy answer is sitting on the desk.\n\nThe Touchline Take: get the next appointment right and this mess gets forgotten, but one more lurch like the last five and nobody will remember the dugout photo.",
+  "article_type": "explainer",
+  "league": "Premier League",
+  "teams": [
+    "Ipswich"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
+      "kind": "story"
+    },
+    {
+      "name": "Football-Data.co.uk results",
+      "url": "",
+      "kind": "stats"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: Benitez appointed as Ipswich boss. Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "Sky Sports: Ipswich appoint Benitez as manager. Ipswich have appointed Rafa Benitez as their new manager.",
+      "source": "Sky Sports",
+      "url": "https://www.skysports.com/football/news/12040/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking"
+    },
+    {
+      "id": "ST1",
+      "kind": "stats",
+      "text": "Ipswich last 5 league matches in Football-Data.co.uk results: 0 wins, 1 draw, 4 defeats, 1 point, 1 goal scored, 13 conceded (sequence LLLDL).",
+      "source": "Football-Data.co.uk results",
+      "url": ""
+    }
+  ],
+  "published_at": "2027-01-02T14:40:17+00:00",
+  "draft_id": "4fbc8cdd6c",
+  "story_ids": [
+    "f017d7370652"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
