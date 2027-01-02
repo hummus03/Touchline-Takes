@@ -1,0 +1,46 @@
+{
+  "slug": "celtic-face-rangers-without-key-men-as-duran-stays-put-2027-01-02",
+  "title": "Celtic Face Rangers Without Key Men as Duran Stays Put",
+  "body": "Celtic go into their third Old Firm derby of the season without some of their big names, and their manager has admitted as much [S1]. The job in front of them is to end Rangers' unbeaten run [S1].\n\nThe manager says the depleted side will put their \"absolute heart and soul\" into that task [S1]. Rangers are part of the transfer chatter too, because Oskar Fallenius, who has been linked with them, will be a free agent this month [S2].\n\nThere are no form numbers or predictions in the evidence to lean on, so this is a story about personnel and noise. When a side is already missing players, any talk of a sale hanging over the squad is unhelpful. The head coach's job becomes about keeping everyone focused on the game, not the gossip.\n\nThe transfer stories are the easy bit to write about. The harder question is whether the bench and the replacements can hold up under a derby's pressure. What counts is whether the players who step in can deliver it on the day.\n\nThis is a match where the absences matter more than the headlines. The side that wins will be the one whose fill-ins stand up when it counts.\n\nThe Touchline Take: one to keep an eye on.",
+  "article_type": "explainer",
+  "league": "Scottish Premiership",
+  "teams": [
+    "Celtic",
+    "Rangers"
+  ],
+  "sources": [
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    },
+    {
+      "name": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss",
+      "kind": "story"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "S1",
+      "kind": "story",
+      "text": "BBC Sport: With 'big players missing', can Celtic halt in-form Rangers?. Celtic manager Martin O'Neill says he is going into the third Old Firm derby of the season with \"some big players missing\", but his depleted side will put their \"absolute heart and soul\" into trying to end Rangers' unbeaten run.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3008yn90g8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": "S2",
+      "kind": "story",
+      "text": "BBC Sport: Duran going nowhere, says Celtic's O'Neill - gossip. Celtic manager Martin O'Neill rejects any suggestion Camilo Duran could be sold in January, while Rangers-linked Oskar Fallenius will be a free agent this month.",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxyvdgzmdyn3o?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "published_at": "2027-01-02T14:40:27+00:00",
+  "draft_id": "cf0ecb7f66",
+  "story_ids": [
+    "551a37f27fa3"
+  ],
+  "mode": "llm",
+  "revision": 0
+}
